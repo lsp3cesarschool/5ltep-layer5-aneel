@@ -59,7 +59,7 @@
    "evaluated_at": "2026-11-12T15:02:05+00:00",
    "current": true,
    "facts": {
-    "observations": 35,
+    "observations": 32,
     "critical_in_window": 0,
     "entity": "https://dadosabertos.aneel.gov.br/dataset/7cd37711-c998-453b-abf6-ebd6144d0565#6916b81fd53d"
    },
@@ -139,22 +139,22 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-11-28T07:33:56.120398+00:00",
+   "generated_at": "2026-11-29T07:08:12.037233+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/layer4.json",
      "commit": {
-      "sha": "155c19d11c1e23c76faadea19778bf63e5af200c",
-      "date": "2026-11-28T07:33:56Z"
+      "sha": "c10aa923d484882ecbb3877c082426ad2848ad56",
+      "date": "2026-11-29T07:08:12Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "6ef3fb2f269583745c45fd730b4e4e2dce20031e",
-      "date": "2026-11-28T12:05:45Z"
+      "sha": "1638e2d5dcdb7c6d3d9a0d7544b65ab6b93f67c8",
+      "date": "2026-11-29T12:18:47Z"
      }
     },
     {
@@ -214,19 +214,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-11-28T14:07:39+00:00",
+ "generated_at": "2026-11-29T14:10:11+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-aneel",
-  "commit": "64c1883e74827b547fa2c3249ebfdbf446d5c63e",
-  "run_id": "46153035566"
+  "commit": "3a56563e5b50ed8fee15840917d51930c523b5fb",
+  "run_id": "46271318894"
  },
  "ficha": {
-  "id": "sha256:051f9c17177acdebd1760856af29c2c4a5ad98ff4d63d532a1ce47b83d8561ca",
+  "id": "sha256:3143fda4589bbce4e53c3c5357b1db92b6b2695ae5b1dc399d9c75b96f3db1fb",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=transmissao-e-distribuicao",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-aneel/main/docs/data/fichas/transmissao-e-distribuicao.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'transmissao-e-distribuicao' (ANEEL), 2026-11-28, sha256:051f9c17177acdeb…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=transmissao-e-distribuicao",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'transmissao-e-distribuicao' (ANEEL), 2026-11-28, sha256:051f9c17177acdeb…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=transmissao-e-distribuicao"
+   "en": "5L-TEP Layer 5 record of 'transmissao-e-distribuicao' (ANEEL), 2026-11-29, sha256:3143fda4589bbce4…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=transmissao-e-distribuicao",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'transmissao-e-distribuicao' (ANEEL), 2026-11-29, sha256:3143fda4589bbce4…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=transmissao-e-distribuicao"
   }
  }
 }
