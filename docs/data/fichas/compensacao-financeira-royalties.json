@@ -59,7 +59,7 @@
    "evaluated_at": "2026-11-12T15:02:05+00:00",
    "current": true,
    "facts": {
-    "observations": 32,
+    "observations": 29,
     "critical_in_window": 0,
     "entity": "https://dadosabertos.aneel.gov.br/dataset/39fc299f-26ad-456a-a756-2845ca69568e#fb413a4aa805"
    },
@@ -139,22 +139,22 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-11-29T07:08:12.037233+00:00",
+   "generated_at": "2026-11-30T07:57:10.658250+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/layer4.json",
      "commit": {
-      "sha": "c10aa923d484882ecbb3877c082426ad2848ad56",
-      "date": "2026-11-29T07:08:12Z"
+      "sha": "8db1cd8f25941d62fef0d8e35e675c558b819d82",
+      "date": "2026-11-30T07:57:11Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "1638e2d5dcdb7c6d3d9a0d7544b65ab6b93f67c8",
-      "date": "2026-11-29T12:18:47Z"
+      "sha": "1a0441a2f6158d963a211d974b5c017cca3e5e40",
+      "date": "2026-11-30T14:08:23Z"
      }
     },
     {
@@ -214,19 +214,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-11-29T14:10:11+00:00",
+ "generated_at": "2026-11-30T16:49:53+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-aneel",
-  "commit": "3a56563e5b50ed8fee15840917d51930c523b5fb",
-  "run_id": "46271318894"
+  "commit": "2775a45c41a40960479f581089852ea7a2f499ac",
+  "run_id": "46466362380"
  },
  "ficha": {
-  "id": "sha256:70d4f00e6930126f405f0b5eb7cc17328345e31f67a3370f4b03d1eb8ed6e396",
+  "id": "sha256:9422d31f0ccf3d2b64983b8a3aeba566f0df075227aa29b34221dae165e1b5a0",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=compensacao-financeira-royalties",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-aneel/main/docs/data/fichas/compensacao-financeira-royalties.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'compensacao-financeira-royalties' (ANEEL), 2026-11-29, sha256:70d4f00e6930126f…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=compensacao-financeira-royalties",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'compensacao-financeira-royalties' (ANEEL), 2026-11-29, sha256:70d4f00e6930126f…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=compensacao-financeira-royalties"
+   "en": "5L-TEP Layer 5 record of 'compensacao-financeira-royalties' (ANEEL), 2026-11-30, sha256:9422d31f0ccf3d2b…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=compensacao-financeira-royalties",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'compensacao-financeira-royalties' (ANEEL), 2026-11-30, sha256:9422d31f0ccf3d2b…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=compensacao-financeira-royalties"
   }
  }
 }
