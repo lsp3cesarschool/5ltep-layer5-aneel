@@ -12,10 +12,8 @@
  "qs": {
   "kind": "none",
   "factor": 1.0,
-  "coverage": 0.2,
-  "valid_layers": [
-   "L4"
-  ],
+  "coverage": 0,
+  "valid_layers": [],
   "integrity": [],
   "band": null
  },
@@ -60,13 +58,13 @@
    "signals": []
   },
   "L4": {
-   "status": "valid",
-   "reason": null,
+   "status": "expired",
+   "reason": "summary_too_old",
    "rate": 1.0,
    "evaluated_at": "2026-11-12T15:02:05+00:00",
-   "current": true,
+   "current": null,
    "facts": {
-    "observations": 29,
+    "observations": 26,
     "critical_in_window": 0,
     "entity": "https://dadosabertos.aneel.gov.br/dataset/dcdff65d-d173-4d2e-a3b9-84eec7702f06#9d7515c8b961"
    },
@@ -187,22 +185,22 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-11-30T07:57:10.658250+00:00",
+   "generated_at": "2026-12-01T01:48:38.771707+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/layer4.json",
      "commit": {
-      "sha": "8db1cd8f25941d62fef0d8e35e675c558b819d82",
-      "date": "2026-11-30T07:57:11Z"
+      "sha": "b035ec2db28b253ce992e8f448e4092cf9bc9ff3",
+      "date": "2026-12-01T01:48:39Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "1a0441a2f6158d963a211d974b5c017cca3e5e40",
-      "date": "2026-11-30T14:08:23Z"
+      "sha": "86dbbfe0ca180fa7240195f0db5446737daec279",
+      "date": "2026-12-01T21:44:00Z"
      }
     },
     {
@@ -262,19 +260,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-11-30T16:49:53+00:00",
+ "generated_at": "2026-12-01T23:45:29+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-aneel",
-  "commit": "2775a45c41a40960479f581089852ea7a2f499ac",
-  "run_id": "46466362380"
+  "commit": "18e324b1439285c235a416c48b198a530cb5fb4f",
+  "run_id": "46772748232"
  },
  "ficha": {
-  "id": "sha256:d77e3d446f8a25442bcabcb9ac4cb2ae79afe1bedbdc13bf5869706d1a6d89db",
+  "id": "sha256:96e5522c666ee35c68fc9de16cfb9e2128012fa0788b8ce6a4c26d3a0bef8e19",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=atendimento-ocorrencias-emergenciais",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-aneel/main/docs/data/fichas/atendimento-ocorrencias-emergenciais.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'atendimento-ocorrencias-emergenciais' (ANEEL), 2026-11-30, sha256:d77e3d446f8a2544…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=atendimento-ocorrencias-emergenciais",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'atendimento-ocorrencias-emergenciais' (ANEEL), 2026-11-30, sha256:d77e3d446f8a2544…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=atendimento-ocorrencias-emergenciais"
+   "en": "5L-TEP Layer 5 record of 'atendimento-ocorrencias-emergenciais' (ANEEL), 2026-12-01, sha256:96e5522c666ee35c…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=atendimento-ocorrencias-emergenciais",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'atendimento-ocorrencias-emergenciais' (ANEEL), 2026-12-01, sha256:96e5522c666ee35c…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=atendimento-ocorrencias-emergenciais"
   }
  }
 }
