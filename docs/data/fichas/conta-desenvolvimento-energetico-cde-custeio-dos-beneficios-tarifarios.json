@@ -57,7 +57,7 @@
    "evaluated_at": "2026-11-12T15:02:05+00:00",
    "current": null,
    "facts": {
-    "observations": 26,
+    "observations": 22,
     "critical_in_window": 0,
     "entity": "https://dadosabertos.aneel.gov.br/dataset/b3259e81-f581-4595-a9ca-708d911af085#cac9c7967124"
    },
@@ -106,14 +106,14 @@
   "L2": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-11-25T15:00:42+00:00",
+   "generated_at": "2026-12-03T04:21:53+00:00",
    "files": [
     {
      "path": "docs/data/layer2.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer2-aneel/main/docs/data/layer2.json",
      "commit": {
-      "sha": "a81590db54caa4ed7c7bb1558719d13f6f3c31f6",
-      "date": "2026-11-25T15:01:00Z"
+      "sha": "c8b7985011bf18c6914756af6b50e38efed72bf7",
+      "date": "2026-12-03T04:22:10Z"
      }
     }
    ],
@@ -146,22 +146,22 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-01T01:48:38.771707+00:00",
+   "generated_at": "2026-12-02T02:03:15.524933+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/layer4.json",
      "commit": {
-      "sha": "b035ec2db28b253ce992e8f448e4092cf9bc9ff3",
-      "date": "2026-12-01T01:48:39Z"
+      "sha": "1cfb8b915b1a51694df98f0bd0cbe6bdc6106f3e",
+      "date": "2026-12-02T02:03:15Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "86dbbfe0ca180fa7240195f0db5446737daec279",
-      "date": "2026-12-01T21:44:00Z"
+      "sha": "7421b8762a2536be279055021d2100d5c2773c9f",
+      "date": "2026-12-03T02:50:38Z"
      }
     },
     {
@@ -221,19 +221,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-01T23:45:29+00:00",
+ "generated_at": "2026-12-03T04:53:09+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-aneel",
-  "commit": "18e324b1439285c235a416c48b198a530cb5fb4f",
-  "run_id": "46772748232"
+  "commit": "126903598eb5f1a68959026de1024684a75466d4",
+  "run_id": "47038495492"
  },
  "ficha": {
-  "id": "sha256:ba8e3350f8cc7313e72d1f08a1218ba71b8b8482b0a4418a63204ebd3ad98af2",
+  "id": "sha256:8e89d00cbbdc71d1ded052cfb8080c9cdfe45ad181789c8b05c6a2eb33f81cb8",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=conta-desenvolvimento-energetico-cde-custeio-dos-beneficios-tarifarios",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-aneel/main/docs/data/fichas/conta-desenvolvimento-energetico-cde-custeio-dos-beneficios-tarifarios.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'conta-desenvolvimento-energetico-cde-custeio-dos-beneficios-tarifarios' (ANEEL), 2026-12-01, sha256:ba8e3350f8cc7313…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=conta-desenvolvimento-energetico-cde-custeio-dos-beneficios-tarifarios",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'conta-desenvolvimento-energetico-cde-custeio-dos-beneficios-tarifarios' (ANEEL), 2026-12-01, sha256:ba8e3350f8cc7313…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=conta-desenvolvimento-energetico-cde-custeio-dos-beneficios-tarifarios"
+   "en": "5L-TEP Layer 5 record of 'conta-desenvolvimento-energetico-cde-custeio-dos-beneficios-tarifarios' (ANEEL), 2026-12-03, sha256:8e89d00cbbdc71d1…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=conta-desenvolvimento-energetico-cde-custeio-dos-beneficios-tarifarios",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'conta-desenvolvimento-energetico-cde-custeio-dos-beneficios-tarifarios' (ANEEL), 2026-12-03, sha256:8e89d00cbbdc71d1…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=conta-desenvolvimento-energetico-cde-custeio-dos-beneficios-tarifarios"
   }
  }
 }
