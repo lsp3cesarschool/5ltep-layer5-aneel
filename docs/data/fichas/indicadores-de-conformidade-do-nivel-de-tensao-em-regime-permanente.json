@@ -64,7 +64,7 @@
    "evaluated_at": "2026-11-12T15:02:05+00:00",
    "current": null,
    "facts": {
-    "observations": 22,
+    "observations": 21,
     "critical_in_window": 0,
     "entity": "https://dadosabertos.aneel.gov.br/dataset/51f2d7ea-3171-4d22-9115-3384113d01df#7adbb250fb05"
    },
@@ -179,22 +179,22 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-02T02:03:15.524933+00:00",
+   "generated_at": "2026-12-03T06:58:34.525254+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/layer4.json",
      "commit": {
-      "sha": "1cfb8b915b1a51694df98f0bd0cbe6bdc6106f3e",
-      "date": "2026-12-02T02:03:15Z"
+      "sha": "4436ab90eba1875f7873b73c3e964331b9e88723",
+      "date": "2026-12-03T06:58:34Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "7421b8762a2536be279055021d2100d5c2773c9f",
-      "date": "2026-12-03T02:50:38Z"
+      "sha": "b3da3f398a3919d49980048f50cc5cee67f024dd",
+      "date": "2026-12-04T04:39:48Z"
      }
     },
     {
@@ -254,19 +254,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-03T04:53:09+00:00",
+ "generated_at": "2026-12-04T05:52:52+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-aneel",
-  "commit": "126903598eb5f1a68959026de1024684a75466d4",
-  "run_id": "47038495492"
+  "commit": "e280b45decf06b497fe0b0e809422565245c4896",
+  "run_id": "47277087689"
  },
  "ficha": {
-  "id": "sha256:444d2fb326be715384213ee13541b8a8f14bf2804b093b0069ffe82427d084e4",
+  "id": "sha256:f56eb48bfab292275c5a254aca9757af626d5120602ecfc4b49633b03b350dc7",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=indicadores-de-conformidade-do-nivel-de-tensao-em-regime-permanente",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-aneel/main/docs/data/fichas/indicadores-de-conformidade-do-nivel-de-tensao-em-regime-permanente.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'indicadores-de-conformidade-do-nivel-de-tensao-em-regime-permanente' (ANEEL), 2026-12-03, sha256:444d2fb326be7153…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=indicadores-de-conformidade-do-nivel-de-tensao-em-regime-permanente",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'indicadores-de-conformidade-do-nivel-de-tensao-em-regime-permanente' (ANEEL), 2026-12-03, sha256:444d2fb326be7153…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=indicadores-de-conformidade-do-nivel-de-tensao-em-regime-permanente"
+   "en": "5L-TEP Layer 5 record of 'indicadores-de-conformidade-do-nivel-de-tensao-em-regime-permanente' (ANEEL), 2026-12-04, sha256:f56eb48bfab29227…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=indicadores-de-conformidade-do-nivel-de-tensao-em-regime-permanente",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'indicadores-de-conformidade-do-nivel-de-tensao-em-regime-permanente' (ANEEL), 2026-12-04, sha256:f56eb48bfab29227…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=indicadores-de-conformidade-do-nivel-de-tensao-em-regime-permanente"
   }
  }
 }

@@ -64,7 +64,7 @@
    "evaluated_at": "2026-11-12T15:02:05+00:00",
    "current": null,
    "facts": {
-    "observations": 22,
+    "observations": 21,
     "critical_in_window": 0,
     "entity": "https://dadosabertos.aneel.gov.br/dataset/57e4b8b5-a5db-40e6-9901-27ca629d0477#d7f136ddf7b9"
    },
@@ -206,22 +206,22 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-02T02:03:15.524933+00:00",
+   "generated_at": "2026-12-03T06:58:34.525254+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/layer4.json",
      "commit": {
-      "sha": "1cfb8b915b1a51694df98f0bd0cbe6bdc6106f3e",
-      "date": "2026-12-02T02:03:15Z"
+      "sha": "4436ab90eba1875f7873b73c3e964331b9e88723",
+      "date": "2026-12-03T06:58:34Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "7421b8762a2536be279055021d2100d5c2773c9f",
-      "date": "2026-12-03T02:50:38Z"
+      "sha": "b3da3f398a3919d49980048f50cc5cee67f024dd",
+      "date": "2026-12-04T04:39:48Z"
      }
     },
     {
@@ -281,19 +281,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-03T04:53:09+00:00",
+ "generated_at": "2026-12-04T05:52:52+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-aneel",
-  "commit": "126903598eb5f1a68959026de1024684a75466d4",
-  "run_id": "47038495492"
+  "commit": "e280b45decf06b497fe0b0e809422565245c4896",
+  "run_id": "47277087689"
  },
  "ficha": {
-  "id": "sha256:a5bcf4b5ba98695e69a143ad10d68bb134d40f7c717c8d834ed9e4105b108191",
+  "id": "sha256:590f49ca6c2dc1c99e177a26ca1dade554862ed47e48fb43281c5cf7d3e76ac2",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=ralie-relatorio-de-acompanhamento-da-expansao-da-oferta-de-geracao-de-energia-eletrica",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-aneel/main/docs/data/fichas/ralie-relatorio-de-acompanhamento-da-expansao-da-oferta-de-geracao-de-energia-eletrica.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'ralie-relatorio-de-acompanhamento-da-expansao-da-oferta-de-geracao-de-energia-eletrica' (ANEEL), 2026-12-03, sha256:a5bcf4b5ba98695e…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=ralie-relatorio-de-acompanhamento-da-expansao-da-oferta-de-geracao-de-energia-eletrica",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'ralie-relatorio-de-acompanhamento-da-expansao-da-oferta-de-geracao-de-energia-eletrica' (ANEEL), 2026-12-03, sha256:a5bcf4b5ba98695e…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=ralie-relatorio-de-acompanhamento-da-expansao-da-oferta-de-geracao-de-energia-eletrica"
+   "en": "5L-TEP Layer 5 record of 'ralie-relatorio-de-acompanhamento-da-expansao-da-oferta-de-geracao-de-energia-eletrica' (ANEEL), 2026-12-04, sha256:590f49ca6c2dc1c9…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=ralie-relatorio-de-acompanhamento-da-expansao-da-oferta-de-geracao-de-energia-eletrica",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'ralie-relatorio-de-acompanhamento-da-expansao-da-oferta-de-geracao-de-energia-eletrica' (ANEEL), 2026-12-04, sha256:590f49ca6c2dc1c9…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=ralie-relatorio-de-acompanhamento-da-expansao-da-oferta-de-geracao-de-energia-eletrica"
   }
  }
 }
