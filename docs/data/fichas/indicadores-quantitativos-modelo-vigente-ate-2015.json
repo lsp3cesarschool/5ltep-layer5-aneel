@@ -59,7 +59,7 @@
    "evaluated_at": "2026-11-12T15:02:05+00:00",
    "current": true,
    "facts": {
-    "observations": 19,
+    "observations": 17,
     "critical_in_window": 0,
     "entity": "https://dadosabertos.aneel.gov.br/dataset/5a01baab-2890-4675-ad29-809ab364b0b6#5172a5deefb2"
    },
@@ -115,7 +115,7 @@
   "L3": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-11-05T14:08:10+00:00",
+   "generated_at": "2026-12-05T15:27:57+00:00",
    "files": [
     {
      "path": "docs/data/index.json",
@@ -129,8 +129,8 @@
      "path": "results/aneel-autos-infracao/layer3_summary.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer3-aneel/main/results/aneel-autos-infracao/layer3_summary.json",
      "commit": {
-      "sha": "487fd54897c6ffabf0109b9367368935edd35e38",
-      "date": "2026-11-05T14:08:10Z"
+      "sha": "52698c7c5bf26e0f98105588753f2a0f22ddbee9",
+      "date": "2026-12-05T15:27:58Z"
      }
     }
    ],
@@ -139,22 +139,22 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-05T07:28:37.983170+00:00",
+   "generated_at": "2026-12-06T07:15:22.564593+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/layer4.json",
      "commit": {
-      "sha": "e6b43b9696fdc98c5b071da5a414e956fb7c37e9",
-      "date": "2026-12-05T07:28:38Z"
+      "sha": "bcd04a4255a9c432f83ee7cfb541093a650f5b4e",
+      "date": "2026-12-06T07:15:23Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "587c3d9a355801a7fb35dd1e9e02246f4c435dd3",
-      "date": "2026-12-05T12:22:23Z"
+      "sha": "b29189f1dbcd85c8c52fe4765a8d37fa1c9ea632",
+      "date": "2026-12-06T12:19:45Z"
      }
     },
     {
@@ -214,19 +214,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-05T14:16:03+00:00",
+ "generated_at": "2026-12-06T14:20:37+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-aneel",
-  "commit": "f6a173418e59d89eaf1478c9a66b0784ef329ac9",
-  "run_id": "47529540640"
+  "commit": "fb21695c3cce1c457af925eb7d2da03750943a2b",
+  "run_id": "47660261609"
  },
  "ficha": {
-  "id": "sha256:2e7e7b6823cf66afce00366c6e67eda43cf9c6cee1dd4e8dd6cb936fc2eabb8e",
+  "id": "sha256:666a3645e3c70c2d0eb4d2bf2c8f2fa2699fe17c20a7b1a8d75efd4b64fb0f38",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=indicadores-quantitativos-modelo-vigente-ate-2015",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-aneel/main/docs/data/fichas/indicadores-quantitativos-modelo-vigente-ate-2015.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'indicadores-quantitativos-modelo-vigente-ate-2015' (ANEEL), 2026-12-05, sha256:2e7e7b6823cf66af…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=indicadores-quantitativos-modelo-vigente-ate-2015",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'indicadores-quantitativos-modelo-vigente-ate-2015' (ANEEL), 2026-12-05, sha256:2e7e7b6823cf66af…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=indicadores-quantitativos-modelo-vigente-ate-2015"
+   "en": "5L-TEP Layer 5 record of 'indicadores-quantitativos-modelo-vigente-ate-2015' (ANEEL), 2026-12-06, sha256:666a3645e3c70c2d…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=indicadores-quantitativos-modelo-vigente-ate-2015",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'indicadores-quantitativos-modelo-vigente-ate-2015' (ANEEL), 2026-12-06, sha256:666a3645e3c70c2d…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=indicadores-quantitativos-modelo-vigente-ate-2015"
   }
  }
 }
