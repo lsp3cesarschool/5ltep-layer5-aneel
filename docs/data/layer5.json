@@ -1,11 +1,11 @@
 {
  "layer": 5,
  "run": {
-  "generated_at": "2026-12-06T14:20:37+00:00",
+  "generated_at": "2026-12-07T16:54:28+00:00",
   "repository": "lsp3cesarschool/5ltep-layer5-aneel",
   "version": "0.1.0",
-  "commit": "fb21695c3cce1c457af925eb7d2da03750943a2b",
-  "run_id": "47660261609"
+  "commit": "580c6fa927a9f657cdedabd914c8775294b4b204",
+  "run_id": "47872179361"
  },
  "portal": {
   "portal_url": "https://dadosabertos.aneel.gov.br",
@@ -59,7 +59,7 @@
    "reason": null,
    "detail": null,
    "generated_at": "2026-11-09T14:01:30+00:00",
-   "age_days": 27.01,
+   "age_days": 28.12,
    "validity_days": 14.0,
    "expired": true,
    "repository": "lsp3cesarschool/5ltep-layer1-aneel",
@@ -102,7 +102,7 @@
    "reason": null,
    "detail": null,
    "generated_at": "2026-12-03T04:21:53+00:00",
-   "age_days": 3.42,
+   "age_days": 4.52,
    "validity_days": 14.0,
    "expired": false,
    "repository": "lsp3cesarschool/5ltep-layer2-aneel",
@@ -134,7 +134,7 @@
    "reason": null,
    "detail": null,
    "generated_at": "2026-12-05T15:27:57+00:00",
-   "age_days": 0.95,
+   "age_days": 2.06,
    "validity_days": 62.0,
    "expired": false,
    "repository": "lsp3cesarschool/5ltep-layer3-aneel",
@@ -165,8 +165,8 @@
    "status": "ok",
    "reason": null,
    "detail": null,
-   "generated_at": "2026-12-06T07:15:22.564593+00:00",
-   "age_days": 0.3,
+   "generated_at": "2026-12-07T07:50:18.269065+00:00",
+   "age_days": 0.38,
    "validity_days": 0.5,
    "expired": false,
    "repository": "lsp3cesarschool/5ltep-layer4-aneel",
@@ -177,16 +177,16 @@
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/layer4.json",
      "commit": {
-      "sha": "bcd04a4255a9c432f83ee7cfb541093a650f5b4e",
-      "date": "2026-12-06T07:15:23Z"
+      "sha": "d8ed500d03c515a44d45b2d886581870e19f4eea",
+      "date": "2026-12-07T07:50:18Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "b29189f1dbcd85c8c52fe4765a8d37fa1c9ea632",
-      "date": "2026-12-06T12:19:45Z"
+      "sha": "adb14ac436c61841cd1dac7db4bf69f2e48ec8f5",
+      "date": "2026-12-07T13:57:25Z"
      }
     },
     {
@@ -913,7 +913,7 @@
    "reported": 0
   },
   "median_days_to_first_change": 1.0,
-  "rounds_observed": 55
+  "rounds_observed": 56
  },
  "datasets": [
   {
@@ -963,7 +963,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:668d0a3f1a3ceaa72d32c377d0951761f22ec9a1f2f93725d1380bb13786b12d"
+   "ficha_id": "sha256:78d55b6cefb68b1585efdc7eda05458bf27a208bcb580d89253f6c3d885a8ca2"
   },
   {
    "name": "agentes-de-geracao-de-energia-eletrica",
@@ -1014,7 +1014,7 @@
    "finding_kinds": [
     "simultaneous"
    ],
-   "ficha_id": "sha256:cae3db68f8e62ddd84d0113f1d11794fa04cd8016ce4ba8d0feb20d651060857"
+   "ficha_id": "sha256:31ff3d0f0f607ff9bb4044a0532957d1ff6da77dc73e9f694830757c8fae6681"
   },
   {
    "name": "agentes-do-setor-eletrico",
@@ -1065,7 +1065,7 @@
    "finding_kinds": [
     "simultaneous"
    ],
-   "ficha_id": "sha256:4f95f7aaca70a763b75414aecddf64d48683667fe248089d3f1d4f7a55f80997"
+   "ficha_id": "sha256:1a1db3ce4a673b505cd4769b1517de3e76afaa5c9ae044451081911baab7a3c3"
   },
   {
    "name": "atendimento-mmgd-mini-e-micro-geracao-distribuida",
@@ -1116,7 +1116,7 @@
    "finding_kinds": [
     "simultaneous"
    ],
-   "ficha_id": "sha256:8d92a86f5ea2d6c331e817807365ec8f2a44a51728376533987ee12b987ff623"
+   "ficha_id": "sha256:1378de49774bd483a00d17858382100831102e4cae1ef8224fb1aff1712ba860"
   },
   {
    "name": "atendimento-ocorrencias-emergenciais",
@@ -1168,7 +1168,7 @@
     "signal",
     "simultaneous"
    ],
-   "ficha_id": "sha256:9cbc98622a641a2ba88f7dcba54611e16b84f1354c0d48e625d9244f3ddace7b"
+   "ficha_id": "sha256:488568ca570418c783201f9c3cb4c2e68fde51dbafce46d5777aedbf4090d8b9"
   },
   {
    "name": "atos-de-outorgas-de-geracao",
@@ -1219,7 +1219,7 @@
    "finding_kinds": [
     "simultaneous"
    ],
-   "ficha_id": "sha256:3f3585c512d58d50b86017f33a39d7b7065d949276b4c09d58f291f92ea598d9"
+   "ficha_id": "sha256:57e2afad286a723d5d8fb723daa9a152001d03f41765d84413114b31d720ebef"
   },
   {
    "name": "audiencias-e-consultas-publicas",
@@ -1270,7 +1270,7 @@
    "finding_kinds": [
     "simultaneous"
    ],
-   "ficha_id": "sha256:b41e820c3e88d313d932810171ef03a9aa30ae2d9654712e173abf237022a1a0"
+   "ficha_id": "sha256:1d11fe98cdd0b75a23455a75a10023da731d75c6a48417dd613e45aac0904488"
   },
   {
    "name": "auto-de-infracao",
@@ -1331,7 +1331,7 @@
     "signal",
     "simultaneous"
    ],
-   "ficha_id": "sha256:70d60f49e3698e394a6096df568e5c9645ff219b8df22a678336e728802294a2"
+   "ficha_id": "sha256:d5d89eb246f88d0daa39b039eda96699133e84e70cd339d07b5b8206b5f1fc6f"
   },
   {
    "name": "autos-de-infracao-cadastrados-pelas-areas-de-fiscalizacao-modelo-vigente-ate-2015",
@@ -1380,7 +1380,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:df6ccb572c3cd2b06ed700afedd11f795c09f0e62760a5209eaebedc2295d06e"
+   "ficha_id": "sha256:453d82fdc110d20c81bf9aedc87cc56f53b94b49065bcf511ca12fde31a2da29"
   },
   {
    "name": "bandeiras-tarifarias",
@@ -1431,7 +1431,7 @@
    "finding_kinds": [
     "simultaneous"
    ],
-   "ficha_id": "sha256:d079a3977cc83401264cb50bd7135ea26d936c5b086d79c15273a74c9934d1c0"
+   "ficha_id": "sha256:1bbfcb14dae205daad8f026a43f49145983b653c32b76943a25d0b913e82cb5a"
   },
   {
    "name": "base-de-dados-geografica-da-distribuidora-bdgd",
@@ -1480,7 +1480,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:fc39ac8d0a3c1395c3300b9746c87bac7a4c472746c493a7201c5161f503e04b"
+   "ficha_id": "sha256:25cff94cb956d28bec0c0a35c1a26bea14e9f5836a6dade791fd8fc359be0291"
   },
   {
    "name": "beneficiarios-da-cde",
@@ -1531,7 +1531,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:5b2c08a21831fb0b0c33a9a676f3ea640aedc78a7bec967f81e2da0ea2b0c576"
+   "ficha_id": "sha256:a933c7573ab66c17e159bf695c7a3f4e323c536da96a2fbece43f04b14ee0069"
   },
   {
    "name": "bpr-banco-de-precos-de-referencia-linha-de-transmissao",
@@ -1582,7 +1582,7 @@
    "finding_kinds": [
     "simultaneous"
    ],
-   "ficha_id": "sha256:3e190c1ca7cc1f2331450cb0e2660763175eb92aeb53312a32354b5c1ee159ef"
+   "ficha_id": "sha256:a902831bf760bba188fe787ed90a1884d61b096f818c90f86436a44d9450a024"
   },
   {
    "name": "bpr-banco-de-precos-de-referencia-subestacao",
@@ -1633,7 +1633,7 @@
    "finding_kinds": [
     "simultaneous"
    ],
-   "ficha_id": "sha256:000ef835f222d38ccd5a4cf054c539e91e3857b00fb580eb5e5f5d9885db9cee"
+   "ficha_id": "sha256:f195f242629f1b3675f954f1ecb9bf1b740d309e24be1abdaf8a4d5e3569de22"
   },
   {
    "name": "capacidade-instalada-por-unidade-da-federacao",
@@ -1682,7 +1682,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:16dcaac748853b8b6d3d4b201f5945076799556ea3bb27e223c16c110c4da372"
+   "ficha_id": "sha256:49ebbde1d22c3ed3ee6e3a748e959d6b7c247696b8f88b2229800646f8657349"
   },
   {
    "name": "cfurh",
@@ -1734,7 +1734,7 @@
     "signal",
     "simultaneous"
    ],
-   "ficha_id": "sha256:373c5817d0f81f5b87b61f2aad90915db4607875ecbd63acac5befa3f5cefed4"
+   "ficha_id": "sha256:1dd7b324e600d53cfd88a5360c62b2b7823bd359834fa9207310bd8468ca8764"
   },
   {
    "name": "compensacao-financeira-royalties",
@@ -1783,7 +1783,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:1eb33d62ca10395e7930ae2ab2dfdf7bf9e4fedeb0ca372a776079e1d02447ca"
+   "ficha_id": "sha256:6b6a9a622621d98dd7b4f9e0007d2baa7984c34b51e17dfff308c611a15b3674"
   },
   {
    "name": "componentes-tarifarias",
@@ -1834,7 +1834,7 @@
    "finding_kinds": [
     "simultaneous"
    ],
-   "ficha_id": "sha256:54d3a48fb97f6536c5c67bff762f32c66fbf1d02151b58dc0c3da539738fa4ff"
+   "ficha_id": "sha256:0054bdcbe518815b580a76a835df86756a0caad51030e28db0e1a7582560b2a0"
   },
   {
    "name": "composicao-societaria-polimero",
@@ -1883,7 +1883,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:480db5331c1c1c892d87c1e4ae38d361f2e23df93402429d8034551fe2a6f505"
+   "ficha_id": "sha256:8a073af3f0bad1b97722cfc0b7d3cc31fd8357e0aa5b7f38367fcfda83eb2f27"
   },
   {
    "name": "conta-desenvolvimento-energetico-cde-custeio-dos-beneficios-tarifarios",
@@ -1934,7 +1934,7 @@
    "finding_kinds": [
     "simultaneous"
    ],
-   "ficha_id": "sha256:b523bf7db3523acf3a7dd3393bc4c55d133b76138d05604c1284722fd6408fa4"
+   "ficha_id": "sha256:e32e55ee7d62536eb2892b79af2d3bb668e5874cb237719d6ddadb0a017446ce"
   },
   {
    "name": "ctr-curva-de-carga",
@@ -1985,7 +1985,7 @@
    "finding_kinds": [
     "simultaneous"
    ],
-   "ficha_id": "sha256:23631f62c0005635ddadce04d82b3a0e72b82b1e208cef3cc2085936cb52fbf0"
+   "ficha_id": "sha256:2685eafbcc62419532a7d84e4089f9c41d84e3da2229f3be6d92be30a5f5beab"
   },
   {
    "name": "desempenho-das-concessionarias-de-transmissao",
@@ -2034,7 +2034,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:c6debafe59dd404882e5f2fdcd945a44bdac3535df87e9ab40b82517fea908ff"
+   "ficha_id": "sha256:64bce710b856606345349267a7f795b06d3d5f4cf2ffd3ad32bde1f9892dd114"
   },
   {
    "name": "empreendimento-hidreletrico-em-estudo",
@@ -2085,7 +2085,7 @@
    "finding_kinds": [
     "simultaneous"
    ],
-   "ficha_id": "sha256:394dfb36852474b139dc0faf73a09dabdbdf7844627af471dedfa61331a464bd"
+   "ficha_id": "sha256:8ac42ccd79451776b2ed6fe8a7772df64b9624fbbcc503a4242a2f9d82a8bed6"
   },
   {
    "name": "empreendimentos-em-operacao",
@@ -2134,7 +2134,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:bb818a9c4898077b5cb40ade8826abea9297532033839b6f988c2b1bfe18c33f"
+   "ficha_id": "sha256:b7d1fb33c0f6ff0e9522a69c5c669ffc544f156ba7848c6bad5eb391214403f2"
   },
   {
    "name": "evento-situacao-de-emergencia",
@@ -2186,7 +2186,7 @@
     "scope",
     "simultaneous"
    ],
-   "ficha_id": "sha256:702bc0f0d297d19db8a7cce3b7219f1ddfa64d91de84752a6fdc05c2aea8a819"
+   "ficha_id": "sha256:a3ff9dedb270266ccd669f9f2663d6813ab785a2ea44cd9090077c4ba67a3113"
   },
   {
    "name": "fiscalizacao-economica-e-financeira",
@@ -2235,7 +2235,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:5e406bd5d9ae3d3406fd802002bc3d87dd97ca9dd606eb5d54e488aa9ffb26eb"
+   "ficha_id": "sha256:9b34176958bfac37bb44dc6a606aa46d4211c60fd8e94ed8fcc41646a741d055"
   },
   {
    "name": "fsb-fiscalizacao-de-seguranca-de-barragens",
@@ -2286,7 +2286,7 @@
    "finding_kinds": [
     "simultaneous"
    ],
-   "ficha_id": "sha256:fd101ac6c013566f77b2c063a2e8925d5b05e9382d851d9fb894be95ebad27d5"
+   "ficha_id": "sha256:b498885aa9cd12574700b90d0c7c552b2099df323cf38d6bb1164c5473fb19af"
   },
   {
    "name": "gcem-gestao-de-informacoes-de-campos-eletromagneticos",
@@ -2337,7 +2337,7 @@
    "finding_kinds": [
     "simultaneous"
    ],
-   "ficha_id": "sha256:8153bc929afee24fc71e5f268a1d94464beeaa78ef0b6ee98c492124a1805e76"
+   "ficha_id": "sha256:ab1d5121ce9aae1cce3f25f70eab5959a222a6570e720d77ee328a5e2709670c"
   },
   {
    "name": "geracao",
@@ -2386,7 +2386,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:d1b769a1b1708618e7696d5d89e007ebf2be6a87cdfa11d83d009a5f6976b56d"
+   "ficha_id": "sha256:a2da8c649ff041e946231e249f8dc197896778931d1cfab7227b3f7b5c76af09"
   },
   {
    "name": "indger-indicadores-gerenciais-da-distribuicao",
@@ -2437,7 +2437,7 @@
    "finding_kinds": [
     "simultaneous"
    ],
-   "ficha_id": "sha256:53e110c8cdccfe6c70d396ce129ca658ff1da896a5527e6361170695208ff3e4"
+   "ficha_id": "sha256:2b2dfd4a34ffef65cc0548f3d8ac7cc8d07abf2ee0b08b99ed315f45e7ab31ba"
   },
   {
    "name": "indicadores-coletivos-de-continuidade-dec-e-fec",
@@ -2488,7 +2488,7 @@
    "finding_kinds": [
     "simultaneous"
    ],
-   "ficha_id": "sha256:b3d20ad6bdbf5a5abca16afc55ff7fa5c2aa737a921be7f410c27dccbb3a6464"
+   "ficha_id": "sha256:fe3ee02492c6c0785a115b7ef0bdb40940205ec0699a08111dda9e4e5be762c1"
   },
   {
    "name": "indicadores-de-conformidade-do-nivel-de-tensao-em-regime-permanente",
@@ -2540,7 +2540,7 @@
     "signal",
     "simultaneous"
    ],
-   "ficha_id": "sha256:4e7b4ced3438ddb83c3479c32ea4a65deae7f0ee0c25503c270d8255ab9550df"
+   "ficha_id": "sha256:66849f7e403d0ce74570d3298917b1a5fb656abf01bb542be78970bd0ed4ced1"
   },
   {
    "name": "indicadores-de-qualidade-do-atendimento-telefonico",
@@ -2591,7 +2591,7 @@
    "finding_kinds": [
     "simultaneous"
    ],
-   "ficha_id": "sha256:7b2030bb299450e41fc93d51e2ecd7639cfd6220a8683669fcffac35ed262534"
+   "ficha_id": "sha256:54e1a11ab2efe4df47fd4f38ef04915065bff3ff4b5f064d1e5306f5684b979f"
   },
   {
    "name": "indicadores-quantitativos-modelo-vigente-ate-2015",
@@ -2640,7 +2640,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:666a3645e3c70c2d0eb4d2bf2c8f2fa2699fe17c20a7b1a8d75efd4b64fb0f38"
+   "ficha_id": "sha256:a51b550d43f535b32216d796bfb26e10d3c153ee9f73cc2d39f8564c994c56a1"
   },
   {
    "name": "indice-aneel-de-satisfacao-do-consumidor-iasc",
@@ -2689,7 +2689,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:0d004247d43e8fbd54a915c6c5f2dca0219ac12ea59263e34e61083166832686"
+   "ficha_id": "sha256:17133b69aeffbda21292dc8ba655d43f10946c5d7cf9e1a8fee4400e7021002c"
   },
   {
    "name": "indqual-inadimplencia",
@@ -2741,7 +2741,7 @@
     "signal",
     "simultaneous"
    ],
-   "ficha_id": "sha256:c0688bd91847b58b92e19eb5847addda838bed6ce5d4ff624a1faa005e599641"
+   "ficha_id": "sha256:d62a863bcfd49a2593b439b57e72fbbe97ae3bd828639e412ccd33093734c64b"
   },
   {
    "name": "indqual-municipio",
@@ -2792,7 +2792,7 @@
    "finding_kinds": [
     "simultaneous"
    ],
-   "ficha_id": "sha256:dfe9ad84cb7499d9b3207325ff0805bbd5b0f55edae0f94435fd5f10b7b1f7b5"
+   "ficha_id": "sha256:7408e9d4c0240ac7242ec915e543a3339646c50c49608c7f7bcbb12fd3ea6663"
   },
   {
    "name": "interrupcoes-de-energia-eletrica-nas-redes-de-distribuicao",
@@ -2844,7 +2844,7 @@
     "scope",
     "simultaneous"
    ],
-   "ficha_id": "sha256:923e6d2142e42a52e67a39400731640d345bfb4c907405e274b8931a768b82d6"
+   "ficha_id": "sha256:8971c9b497ccabe0251af1bd4e501547f7289a7ef9312b5f37983e7dd5bae1f0"
   },
   {
    "name": "liberacao-para-operacao-comercial-de-empreendimentos-de-geracao",
@@ -2896,7 +2896,7 @@
     "scope",
     "simultaneous"
    ],
-   "ficha_id": "sha256:137fcdeab476471a9de3122070e977b465bc78e48aa6724f1f9590390ddd60b0"
+   "ficha_id": "sha256:a339fb7dd78d20b75a47191cc7da769cc99777a044164bc2da2e7e6a8e9756d0"
   },
   {
    "name": "manifestacoes-no-1o-e-2o-niveis-da-distribuidora",
@@ -2948,7 +2948,7 @@
     "signal",
     "simultaneous"
    ],
-   "ficha_id": "sha256:cc52519fe150495fab5c5166016511c0d851615e3ff20710608ffdf4ad1a5517"
+   "ficha_id": "sha256:d53c70ab716382d8c91d54c5147bb1c70381949ccdd403aa001d4b03e14ee04d"
   },
   {
    "name": "ocorrencias-emergenciais-nas-redes-de-distribuicao",
@@ -3000,7 +3000,7 @@
     "scope",
     "simultaneous"
    ],
-   "ficha_id": "sha256:bb4e96056f495e6d700a48c1d02085e768f0cc82f810a140e3e544fa15aeff9d"
+   "ficha_id": "sha256:a485c4cdf016526c990c5029f4ce9ef57bd6f707b1dc2b16865d697f84d2be15"
   },
   {
    "name": "ouvidoria-setorial-aneel",
@@ -3051,7 +3051,7 @@
    "finding_kinds": [
     "simultaneous"
    ],
-   "ficha_id": "sha256:6c7f5bc5a54f59eec09b10a8489f6f742cc459cc4a6770bd83060dede737385c"
+   "ficha_id": "sha256:4a084682faef0a897d6ab888b9f3afdf9ae893f35d9c4a465c32779959b237e0"
   },
   {
    "name": "pautas-e-atas-das-reunioes-publicas-da-diretoria",
@@ -3100,7 +3100,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:c34d3d19b7fbb00ed2134d0d804b269311f13c23eaa4d4e1230bbf9032c94125"
+   "ficha_id": "sha256:e68e8484837d37f576a5a0cb3a3ddf679fa12e5e9fec3d3b5674427cd1865f2f"
   },
   {
    "name": "pdd",
@@ -3149,7 +3149,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:6f9e66962f19007af1c4f3664376e30ee46ae1ab70dc2083055d840defa2cc9d"
+   "ficha_id": "sha256:b04f1b183f7d605ff61a4b631bd53d093dbaa32cb7f8b9c5b901db22b1076fc4"
   },
   {
    "name": "projetos-de-eficiencia-energetica",
@@ -3200,7 +3200,7 @@
    "finding_kinds": [
     "simultaneous"
    ],
-   "ficha_id": "sha256:32e644832ef56e54b4defe04e89ff11f8143dced241414d02bf4ce03d5bdbb2d"
+   "ficha_id": "sha256:9cb0c20b0066202fa5ab02d94eb941209f062fd6d25c56c0c06d102d135e087f"
   },
   {
    "name": "projetos-de-p-d-em-energia-eletrica",
@@ -3251,7 +3251,7 @@
    "finding_kinds": [
     "simultaneous"
    ],
-   "ficha_id": "sha256:b9fca2772a5cfc146fe9843068f24b1f2e7b610a047179be48309d8c2600eaf3"
+   "ficha_id": "sha256:c4ad6b8914fa060180197c324841f2ed6138b57c5be38fdb77c8fd36d46a980c"
   },
   {
    "name": "projetos-de-p-d-temas-estrategicos",
@@ -3300,7 +3300,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:b3ce6e196fa9f2288b3b8d8e3ddbef8b3d50f98b0629bdd5c5ebb44440556eec"
+   "ficha_id": "sha256:991f3b7226ea7c80c486e6ed9d4aa58de8ca183a9f016fe22056a9142479f1f8"
   },
   {
    "name": "projetos-por-tipologia",
@@ -3349,7 +3349,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:de7a193a56f87c81af1cfca57388806261a3bc84b8505910032f157aedd6f77d"
+   "ficha_id": "sha256:061cfba03bb959fb7887af2e233778c1e1c87d4349cc986c900501529be70f5e"
   },
   {
    "name": "projetos-res-n-316-2008-219-2006-e-anteriores",
@@ -3398,7 +3398,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:aebaf8f6495aa8fbaf148af7f7f9472ecc1ef11ec52469ffdb2f5fff18bf09e3"
+   "ficha_id": "sha256:444f35fded8ce6debed9792d0866ef841f6d1f6148199aafc3538cb5f0789918"
   },
   {
    "name": "projetos-retornos-e-investimentos",
@@ -3447,7 +3447,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:501c759015d7105cb80cd4b42f32bb685f5c9f9b91f57de81ee159afbf8f7ff8"
+   "ficha_id": "sha256:773eb6849e9c32edfbf61f800b19ac516ef43c9528be8d33d7868767af5b1ca4"
   },
   {
    "name": "qualidade-do-atendimento-comercial",
@@ -3499,7 +3499,7 @@
     "signal",
     "simultaneous"
    ],
-   "ficha_id": "sha256:dcf32beb9d6385b4bd1ec52ec11e467339d922477f7639997b924b8be5cad6f5"
+   "ficha_id": "sha256:ad90fd406d5df5660aa67517cf020596e8cad28452ef287ed4f4de6bfd8e0966"
   },
   {
    "name": "ralie-relatorio-de-acompanhamento-da-expansao-da-oferta-de-geracao-de-energia-eletrica",
@@ -3551,7 +3551,7 @@
     "signal",
     "simultaneous"
    ],
-   "ficha_id": "sha256:b120e38d92fd48b47febcd8018a622b0b2cff3c753ef3ee50c14520fd4d581aa"
+   "ficha_id": "sha256:3c6ffb183b013eddc4d6c718e82a788058e0ba8c1438fc61afef159b1e21b98a"
   },
   {
    "name": "relacao-de-empreendimentos-de-geracao-distribuida",
@@ -3603,7 +3603,7 @@
     "evidence_lost",
     "simultaneous"
    ],
-   "ficha_id": "sha256:81c84c9cc01fb1e63659a964f15bb1cd76d45abbe3bffa7d4f8707c63fa2df2f"
+   "ficha_id": "sha256:acb85b2e39b4789fafbef3014754504592bbc0d7879c8b9147796bc0298097dc"
   },
   {
    "name": "resultado-de-leiloes",
@@ -3655,7 +3655,7 @@
     "evidence_lost",
     "simultaneous"
    ],
-   "ficha_id": "sha256:f22ba6a06d58a85c451498d9377d6eb004659c3c424f832841a5ea31c6e8f3c4"
+   "ficha_id": "sha256:f640d690f930852c09b4fd4a0b120970b811fd7c711a8cab06038519af7200ea"
   },
   {
    "name": "reunioes-publicas-da-diretoria",
@@ -3706,7 +3706,7 @@
    "finding_kinds": [
     "simultaneous"
    ],
-   "ficha_id": "sha256:791dfed9b1bce6ffcdfccc7d0041183b8d16e81a223c330aa330befbf7dcff71"
+   "ficha_id": "sha256:60e187ac6bf4ffb400032772fce0e727d576b32a00bb0337867e1f884f0b3a2b"
   },
   {
    "name": "samp",
@@ -3757,7 +3757,7 @@
    "finding_kinds": [
     "simultaneous"
    ],
-   "ficha_id": "sha256:b9278b0e7694757c072cb65c87bd09d1ae749ccf4dafb175bb86f47f1ccdbf9b"
+   "ficha_id": "sha256:5d054bed3c9e7e97ce50520e9b55bc939648a3ea71e77f476e4f7cadae39364e"
   },
   {
    "name": "samp-balanco",
@@ -3808,7 +3808,7 @@
    "finding_kinds": [
     "simultaneous"
    ],
-   "ficha_id": "sha256:371f4fbe3806eb2c19c420562e33119a77ee4f1eb67d754c924da23bdf5e37cb"
+   "ficha_id": "sha256:206f6658544cad7101f6e8ebbf070b6cba58dff225be1b2979b77a05eabd0426"
   },
   {
    "name": "scs-sistema-de-controle-de-subvencoes-e-programas-sociais",
@@ -3859,7 +3859,7 @@
    "finding_kinds": [
     "simultaneous"
    ],
-   "ficha_id": "sha256:0d79ced4a550ee51b0726f3120d0a1b7acdfb5b4bbf150ced2926edfcae04293"
+   "ficha_id": "sha256:2046d939385e26a04025573ef18d7712955901f0e3444ea1864a94a03122694c"
   },
   {
    "name": "seguranca-do-trabalho-e-das-instalacoes",
@@ -3911,7 +3911,7 @@
     "signal",
     "simultaneous"
    ],
-   "ficha_id": "sha256:6bae24420b7b4a215eb2d5407527e79b2ed85a1d97a7f1394fa7a2c6844d3e4f"
+   "ficha_id": "sha256:e3f2fc53a8e6b09c98489b5b0b2be2aadd8dbafae09f2ec923a30fa6cda2d402"
   },
   {
    "name": "siga-sistema-de-informacoes-de-geracao-da-aneel",
@@ -3963,7 +3963,7 @@
     "evidence_lost",
     "simultaneous"
    ],
-   "ficha_id": "sha256:8c4e68338c92dd973bf44f194c10a560d15e04f8c13e10d1616310b2a60ee5fa"
+   "ficha_id": "sha256:57452527f1f111d02b0834ab12cddbbf19be9a1c9acccf493f7af8fcee0b4c9b"
   },
   {
    "name": "sigec-sistema-de-gestao-de-creditos",
@@ -4014,7 +4014,7 @@
    "finding_kinds": [
     "simultaneous"
    ],
-   "ficha_id": "sha256:9a5b02a12777d1ebe615263d601ec4470afd3520a02aec71ef64c82c1055c478"
+   "ficha_id": "sha256:a268f1ef0be5d53a18e2eb04898a5cacc93a4811b170f9f3550b3955ff99aa3d"
   },
   {
    "name": "sistema-de-gestao-da-transmissao-siget",
@@ -4066,7 +4066,7 @@
     "scope",
     "simultaneous"
    ],
-   "ficha_id": "sha256:f02a9664bc0407dfc67d8b45b7b59664330341948cc30c77f112b15d9354b5ae"
+   "ficha_id": "sha256:485315a7db155c42865dc63b6dfac085dd8eaf39423b686cb2b366b454ba30d0"
   },
   {
    "name": "slc-sistema-de-licitacoes-e-contratos",
@@ -4117,7 +4117,7 @@
    "finding_kinds": [
     "simultaneous"
    ],
-   "ficha_id": "sha256:d7bc4d9ce043d57b5af6dfe83697669e03358c74c145526611a6227c18f1b828"
+   "ficha_id": "sha256:2953959fa3c911c08f86e0a01c1e539562dce60b1fa9f8c5d6e29ee2f187e407"
   },
   {
    "name": "subsidios-tarifarios",
@@ -4169,7 +4169,7 @@
     "scope",
     "signal"
    ],
-   "ficha_id": "sha256:39c7eaaf6de69824d255a79f08aa4963f1044a9f2df98ce2b6d69bcd8c1a1c37"
+   "ficha_id": "sha256:2e89222ac50a4d966f8f70c7fe7216a5278a5b4175d9fd7d9ea49145fe3b2de6"
   },
   {
    "name": "tarifa-social-de-energia-eletrica-beneficiarios",
@@ -4218,7 +4218,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:62dcc43b69fb6983a07d4e378fca2056a1a4a073de36e3c13af96034a5f6b988"
+   "ficha_id": "sha256:a841ca79e2416ea47182f3a7b9bac29693b56af68f86b1e73e73e360ce10f620"
   },
   {
    "name": "tarifas-distribuidoras-energia-eletrica",
@@ -4270,7 +4270,7 @@
     "scope",
     "simultaneous"
    ],
-   "ficha_id": "sha256:e3f70dcdd8d07e69e0be7a9e891b03046fbb7ae3cc9ae7b60e23b15f00af17cd"
+   "ficha_id": "sha256:b1218143cfb2a4795aef50387c7e86d93eca9755efc935512a6c592896bd1430"
   },
   {
    "name": "termo-de-intimacao-ti",
@@ -4321,7 +4321,7 @@
    "finding_kinds": [
     "simultaneous"
    ],
-   "ficha_id": "sha256:ca940f0ce6779d49398b22b407ed33ca20a84b6796c37acf812a9c79c9762467"
+   "ficha_id": "sha256:9bc51545e47d8f19692fd2c305ac347c073e562338ef26ee7c7c0b24c195f1c9"
   },
   {
    "name": "termo-de-notificacao",
@@ -4372,7 +4372,7 @@
    "finding_kinds": [
     "simultaneous"
    ],
-   "ficha_id": "sha256:16b5e4ba2156e08491cd3f381966d23cfdf966a89770276e32c52730a9225bf1"
+   "ficha_id": "sha256:48405eb9e54ae699b5d8f0797deda61899a4d4705e2e4b8cba2371fc94921c51"
   },
   {
    "name": "termos-de-intimacao-das-penas-dos-editais-tipe",
@@ -4424,7 +4424,7 @@
     "signal",
     "simultaneous"
    ],
-   "ficha_id": "sha256:c03a39fa16421c816278c780523694007c8c0bbade01ebb2cd20dfe52ff1944e"
+   "ficha_id": "sha256:d0a5e4bae7d63783e6a51c46b900a71d491cc52459e59f684d127c27dcc2ce9e"
   },
   {
    "name": "tfsee",
@@ -4475,7 +4475,7 @@
    "finding_kinds": [
     "simultaneous"
    ],
-   "ficha_id": "sha256:5b030aaefdfcf0698e2c465ff04e1f06cf6f25bf9c913388fd421264fe9706fd"
+   "ficha_id": "sha256:56bc4ec17247c815041209dc9f430145be27f2de767171e3e00b89cf32c59638"
   },
   {
    "name": "transmissao-e-distribuicao",
@@ -4524,7 +4524,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:ad8218043a5a698fbf3ea95fae337415bef70b72b1b6412ad7c468c4f2a29466"
+   "ficha_id": "sha256:ee7e4542c0dffb30ffbc140ec3d6ec5517587e5e2a4c500756bb7862dcfcf36a"
   },
   {
    "name": "usinas-termeletricas-por-tipo",
@@ -4573,7 +4573,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:671f378a56df666c573b5d96f7388b38a83c1858a312b4ed2a8c87076834e004"
+   "ficha_id": "sha256:8cc18d0e278087a784a122966d9f425a6e83efc60f5aabf8be4edad2561dd22b"
   }
  ]
 }

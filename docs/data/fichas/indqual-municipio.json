@@ -59,7 +59,7 @@
    "evaluated_at": "2026-11-12T15:02:05+00:00",
    "current": true,
    "facts": {
-    "observations": 17,
+    "observations": 15,
     "critical_in_window": 0,
     "entity": "https://dadosabertos.aneel.gov.br/dataset/db9c9f60-b3b5-4504-9dfe-2637922d53ce#60e29cc15b9f"
    },
@@ -156,22 +156,22 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-06T07:15:22.564593+00:00",
+   "generated_at": "2026-12-07T07:50:18.269065+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/layer4.json",
      "commit": {
-      "sha": "bcd04a4255a9c432f83ee7cfb541093a650f5b4e",
-      "date": "2026-12-06T07:15:23Z"
+      "sha": "d8ed500d03c515a44d45b2d886581870e19f4eea",
+      "date": "2026-12-07T07:50:18Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "b29189f1dbcd85c8c52fe4765a8d37fa1c9ea632",
-      "date": "2026-12-06T12:19:45Z"
+      "sha": "adb14ac436c61841cd1dac7db4bf69f2e48ec8f5",
+      "date": "2026-12-07T13:57:25Z"
      }
     },
     {
@@ -231,19 +231,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-06T14:20:37+00:00",
+ "generated_at": "2026-12-07T16:54:28+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-aneel",
-  "commit": "fb21695c3cce1c457af925eb7d2da03750943a2b",
-  "run_id": "47660261609"
+  "commit": "580c6fa927a9f657cdedabd914c8775294b4b204",
+  "run_id": "47872179361"
  },
  "ficha": {
-  "id": "sha256:dfe9ad84cb7499d9b3207325ff0805bbd5b0f55edae0f94435fd5f10b7b1f7b5",
+  "id": "sha256:7408e9d4c0240ac7242ec915e543a3339646c50c49608c7f7bcbb12fd3ea6663",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=indqual-municipio",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-aneel/main/docs/data/fichas/indqual-municipio.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'indqual-municipio' (ANEEL), 2026-12-06, sha256:dfe9ad84cb7499d9…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=indqual-municipio",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'indqual-municipio' (ANEEL), 2026-12-06, sha256:dfe9ad84cb7499d9…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=indqual-municipio"
+   "en": "5L-TEP Layer 5 record of 'indqual-municipio' (ANEEL), 2026-12-07, sha256:7408e9d4c0240ac7…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=indqual-municipio",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'indqual-municipio' (ANEEL), 2026-12-07, sha256:7408e9d4c0240ac7…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=indqual-municipio"
   }
  }
 }
