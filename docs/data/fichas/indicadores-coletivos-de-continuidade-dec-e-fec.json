@@ -4,18 +4,16 @@
   "title": "Indicadores Coletivos de Continuidade (DEC e FEC)",
   "id": "d5f0712e-62f6-4736-8dff-9991f10758a7",
   "resources": 17,
-  "last_change": "2026-11-12T15:02:05+00:00",
-  "last_type": "NOT_FINGERPRINTED",
-  "entity": "https://dadosabertos.aneel.gov.br/dataset/d5f0712e-62f6-4736-8dff-9991f10758a7#b19dfade85cf",
+  "last_change": "2026-12-08T01:49:16+00:00",
+  "last_type": "CONTENT_MOD",
+  "entity": "https://dadosabertos.aneel.gov.br/dataset/d5f0712e-62f6-4736-8dff-9991f10758a7#bfa7c193fc39",
   "portal_page": "https://dadosabertos.aneel.gov.br/dataset/indicadores-coletivos-de-continuidade-dec-e-fec"
  },
  "qs": {
   "kind": "none",
   "factor": 1.0,
-  "coverage": 0.2,
-  "valid_layers": [
-   "L4"
-  ],
+  "coverage": 0,
+  "valid_layers": [],
   "integrity": [],
   "band": null
  },
@@ -53,20 +51,45 @@
    "signals": []
   },
   "L4": {
-   "status": "valid",
-   "reason": null,
+   "status": "expired",
+   "reason": "summary_too_old",
    "rate": 1.0,
-   "evaluated_at": "2026-11-12T15:02:05+00:00",
-   "current": true,
+   "evaluated_at": "2026-12-08T01:49:16+00:00",
+   "current": null,
    "facts": {
-    "observations": 15,
+    "observations": 13,
     "critical_in_window": 0,
-    "entity": "https://dadosabertos.aneel.gov.br/dataset/d5f0712e-62f6-4736-8dff-9991f10758a7#b19dfade85cf"
+    "entity": "https://dadosabertos.aneel.gov.br/dataset/d5f0712e-62f6-4736-8dff-9991f10758a7#bfa7c193fc39"
    },
-   "signals": []
+   "signals": [
+    {
+     "key": "L4:access:2026-12-08T01:49:16+00:00",
+     "count": 2,
+     "when": "2026-12-08T01:49:16+00:00",
+     "en": "2 resource URL(s) changed (2 plain file → zip); file size updated; file date updated",
+     "pt": "2 URL(s) de recurso alterada(s) (2 arquivo simples → zip); tamanho do arquivo atualizado; data do arquivo atualizada"
+    }
+   ]
   }
  },
  "findings": [
+  {
+   "layer": "L4",
+   "kind": "signal",
+   "key": "L4:access:2026-12-08T01:49:16+00:00",
+   "count": 2,
+   "when": "2026-12-08T01:49:16+00:00",
+   "en": "2 resource URL(s) changed (2 plain file → zip); file size updated; file date updated",
+   "pt": "2 URL(s) de recurso alterada(s) (2 arquivo simples → zip); tamanho do arquivo atualizado; data do arquivo atualizada"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-12-08T01:49:16+00:00",
+   "count": 51,
+   "en": "CONTENT_MOD in 51 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 51 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+  },
   {
    "layer": "L4",
    "kind": "simultaneous",
@@ -93,7 +116,28 @@
   }
  ],
  "outcomes": {
-  "open": [],
+  "open": [
+   {
+    "key": "L4:access:2026-12-08T01:49:16+00:00",
+    "layer": "L4",
+    "first_reported": "2026-12-08T16:36:45+00:00",
+    "count": 2,
+    "evaluated_at": "2026-12-08T01:49:16+00:00",
+    "status": "reported",
+    "en": "2 resource URL(s) changed (2 plain file → zip); file size updated; file date updated",
+    "pt": "2 URL(s) de recurso alterada(s) (2 arquivo simples → zip); tamanho do arquivo atualizado; data do arquivo atualizada",
+    "digests": {
+     "4493985c-baea-429c-9df5-3030422c71d7": "205fa8c71c2bd1ce7fc5623b118ca563a5917da729db8dbf152cb309a10bba7d",
+     "b4dbdc46-a8a3-4e5d-9565-9f23b1156496": "857c500c6c5efe5803477904d7b23d4931d2ddd62f540f5685734df2475a7977",
+     "33818f8c-bb8f-4a81-b89b-cacbd0a79e75": "0030c9581abc829e195d1759fe578f83b196487624022d1bcbe5767868492da8",
+     "364d945e-a18b-4111-ab1b-73aa0f7b06b1": "a63558a8dd4d8658f060196f456c69edff73eb63187e3e7f14d24ba615422e3b",
+     "8cdad784-07c1-4a67-a285-2f2adce5df70": "d734a0df8c26997bd9385dc946677318b8a4c1adb278f06c11b9a6d1b6a31913",
+     "fd69e1dd-fd66-4269-b60c-cc0b7eb221b4": "99c5065c1375c3da7949bc6fcac44679d430a362e0726e57a4b81836891c3cbd",
+     "3c780aca-38cf-406d-9d45-f07a9216eef2": "0c42c3753d44beb601f2f247830002a432aa73161e0b6c58a9b2108971853d7d",
+     "17fc99b7-e707-4ec4-9553-a43d7a41f7a6": "28c6a5f9a475227c9ab2ae5f177444590fa01fe6adf209db1126a5b9de08ad68"
+    }
+   }
+  ],
   "closed": [
    {
     "layer": "L4",
@@ -189,30 +233,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-07T07:50:18.269065+00:00",
+   "generated_at": "2026-12-08T01:49:50.189696+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/layer4.json",
      "commit": {
-      "sha": "d8ed500d03c515a44d45b2d886581870e19f4eea",
-      "date": "2026-12-07T07:50:18Z"
+      "sha": "1e334e0bf30ecde185ed1219cfdeb06957b670a4",
+      "date": "2026-12-08T01:49:50Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "adb14ac436c61841cd1dac7db4bf69f2e48ec8f5",
-      "date": "2026-12-07T13:57:25Z"
+      "sha": "7150d7704a61b212518e15ada32644943a9465e1",
+      "date": "2026-12-08T14:44:53Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/data/hash_store.json",
      "commit": {
-      "sha": "8665fb6786091f834aed268dd2dd9b46bcfcc684",
-      "date": "2026-11-12T15:03:30Z"
+      "sha": "1e334e0bf30ecde185ed1219cfdeb06957b670a4",
+      "date": "2026-12-08T01:49:50Z"
      }
     }
    ],
@@ -264,19 +308,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-07T16:54:28+00:00",
+ "generated_at": "2026-12-08T16:36:45+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-aneel",
-  "commit": "580c6fa927a9f657cdedabd914c8775294b4b204",
-  "run_id": "47872179361"
+  "commit": "12143b7de8debafcdaf6319130c16622b258439e",
+  "run_id": "48108067881"
  },
  "ficha": {
-  "id": "sha256:fe3ee02492c6c0785a115b7ef0bdb40940205ec0699a08111dda9e4e5be762c1",
+  "id": "sha256:3f0b54b912b1ba17d81455cea4ccef10109ddca99b411a04e9928d86bf54b096",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=indicadores-coletivos-de-continuidade-dec-e-fec",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-aneel/main/docs/data/fichas/indicadores-coletivos-de-continuidade-dec-e-fec.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'indicadores-coletivos-de-continuidade-dec-e-fec' (ANEEL), 2026-12-07, sha256:fe3ee02492c6c078…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=indicadores-coletivos-de-continuidade-dec-e-fec",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'indicadores-coletivos-de-continuidade-dec-e-fec' (ANEEL), 2026-12-07, sha256:fe3ee02492c6c078…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=indicadores-coletivos-de-continuidade-dec-e-fec"
+   "en": "5L-TEP Layer 5 record of 'indicadores-coletivos-de-continuidade-dec-e-fec' (ANEEL), 2026-12-08, sha256:3f0b54b912b1ba17…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=indicadores-coletivos-de-continuidade-dec-e-fec",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'indicadores-coletivos-de-continuidade-dec-e-fec' (ANEEL), 2026-12-08, sha256:3f0b54b912b1ba17…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=indicadores-coletivos-de-continuidade-dec-e-fec"
   }
  }
 }

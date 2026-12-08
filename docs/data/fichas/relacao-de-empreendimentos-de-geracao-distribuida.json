@@ -4,18 +4,16 @@
   "title": "Relação de empreendimentos de Mini e Micro Geração Distribuída",
   "id": "5e0fafd2-21b9-4d5b-b622-40438d40aba2",
   "resources": 12,
-  "last_change": "2026-11-12T15:02:05+00:00",
-  "last_type": "NOT_FINGERPRINTED",
-  "entity": "https://dadosabertos.aneel.gov.br/dataset/5e0fafd2-21b9-4d5b-b622-40438d40aba2#c2c3e55e3bdc",
+  "last_change": "2026-12-08T01:49:16+00:00",
+  "last_type": "CONTENT_MOD",
+  "entity": "https://dadosabertos.aneel.gov.br/dataset/5e0fafd2-21b9-4d5b-b622-40438d40aba2#b242040f09c3",
   "portal_page": "https://dadosabertos.aneel.gov.br/dataset/relacao-de-empreendimentos-de-geracao-distribuida"
  },
  "qs": {
   "kind": "none",
   "factor": 1.0,
-  "coverage": 0.2,
-  "valid_layers": [
-   "L4"
-  ],
+  "coverage": 0,
+  "valid_layers": [],
   "integrity": [],
   "band": null
  },
@@ -71,20 +69,36 @@
    "signals": []
   },
   "L4": {
-   "status": "valid",
-   "reason": null,
+   "status": "expired",
+   "reason": "summary_too_old",
    "rate": 1.0,
-   "evaluated_at": "2026-11-12T15:02:05+00:00",
-   "current": true,
+   "evaluated_at": "2026-12-08T01:49:16+00:00",
+   "current": null,
    "facts": {
-    "observations": 15,
+    "observations": 13,
     "critical_in_window": 0,
-    "entity": "https://dadosabertos.aneel.gov.br/dataset/5e0fafd2-21b9-4d5b-b622-40438d40aba2#c2c3e55e3bdc"
+    "entity": "https://dadosabertos.aneel.gov.br/dataset/5e0fafd2-21b9-4d5b-b622-40438d40aba2#b242040f09c3"
    },
-   "signals": []
+   "signals": [
+    {
+     "key": "L4:cross_check:relacao-de-empreendimentos-de-geracao-distribuida",
+     "count": 1,
+     "en": "unreconciled divergence in the independent cross-check",
+     "pt": "divergência não reconciliada no cross-check independente"
+    }
+   ]
   }
  },
  "findings": [
+  {
+   "layer": "L4",
+   "kind": "signal",
+   "key": "L4:cross_check:relacao-de-empreendimentos-de-geracao-distribuida",
+   "count": 1,
+   "when": null,
+   "en": "unreconciled divergence in the independent cross-check",
+   "pt": "divergência não reconciliada no cross-check independente"
+  },
   {
    "layer": "L2",
    "kind": "evidence_lost",
@@ -92,6 +106,14 @@
    "reason": "l2_not_evaluated",
    "en": "L2 had evidence on this dataset and no longer has it",
    "pt": "a L2 tinha evidência sobre este conjunto e deixou de ter"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-12-08T01:49:16+00:00",
+   "count": 51,
+   "en": "CONTENT_MOD in 51 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 51 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
   },
   {
    "layer": "L4",
@@ -199,7 +221,25 @@
   }
  ],
  "outcomes": {
-  "open": [],
+  "open": [
+   {
+    "key": "L4:cross_check:relacao-de-empreendimentos-de-geracao-distribuida",
+    "layer": "L4",
+    "first_reported": "2026-12-08T16:36:45+00:00",
+    "count": 1,
+    "evaluated_at": "2026-12-08T01:49:16+00:00",
+    "status": "reported",
+    "en": "unreconciled divergence in the independent cross-check",
+    "pt": "divergência não reconciliada no cross-check independente",
+    "digests": {
+     "b1bd71e7-d0ad-4214-9053-cbd58e9564a7": "eed5987b07e43ccbf204c76110a41329cd8388e430f302f9318b28585d217ead",
+     "5f903d78-25ae-4a3f-a2bd-9a93351c59fb": "e8a0c51d3f399b2e295c0d50390fc100bced70dce0dadbfc8adf2f9acc0871ba",
+     "49fa9ca0-f609-4ae3-a6f7-b97bd0945a3a": "02626d088cb7e0394f4126a531ddb8113c3c00d27a66f11a9ac9e9439049e5bd",
+     "c189442a-18f0-44eb-9c89-3b48147a4d65": "7b000078ea47b763fae735efd1c4395fabfac987b783b80d967b1fd84590f699",
+     "bd1d3783-b389-49d8-a828-a56e193d0671": "d858c475b115e530d958e8fb03ecdb6ce25f7c8a20e39409a68d34296327c13d"
+    }
+   }
+  ],
   "closed": [
    {
     "layer": "L4",
@@ -355,30 +395,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-07T07:50:18.269065+00:00",
+   "generated_at": "2026-12-08T01:49:50.189696+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/layer4.json",
      "commit": {
-      "sha": "d8ed500d03c515a44d45b2d886581870e19f4eea",
-      "date": "2026-12-07T07:50:18Z"
+      "sha": "1e334e0bf30ecde185ed1219cfdeb06957b670a4",
+      "date": "2026-12-08T01:49:50Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "adb14ac436c61841cd1dac7db4bf69f2e48ec8f5",
-      "date": "2026-12-07T13:57:25Z"
+      "sha": "7150d7704a61b212518e15ada32644943a9465e1",
+      "date": "2026-12-08T14:44:53Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/data/hash_store.json",
      "commit": {
-      "sha": "8665fb6786091f834aed268dd2dd9b46bcfcc684",
-      "date": "2026-11-12T15:03:30Z"
+      "sha": "1e334e0bf30ecde185ed1219cfdeb06957b670a4",
+      "date": "2026-12-08T01:49:50Z"
      }
     }
    ],
@@ -430,19 +470,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-07T16:54:28+00:00",
+ "generated_at": "2026-12-08T16:36:45+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-aneel",
-  "commit": "580c6fa927a9f657cdedabd914c8775294b4b204",
-  "run_id": "47872179361"
+  "commit": "12143b7de8debafcdaf6319130c16622b258439e",
+  "run_id": "48108067881"
  },
  "ficha": {
-  "id": "sha256:acb85b2e39b4789fafbef3014754504592bbc0d7879c8b9147796bc0298097dc",
+  "id": "sha256:461bc4d2c66e43a4f9f94c5cd955540a7086f5138644c2024c055a95364d3515",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=relacao-de-empreendimentos-de-geracao-distribuida",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-aneel/main/docs/data/fichas/relacao-de-empreendimentos-de-geracao-distribuida.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'relacao-de-empreendimentos-de-geracao-distribuida' (ANEEL), 2026-12-07, sha256:acb85b2e39b4789f…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=relacao-de-empreendimentos-de-geracao-distribuida",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'relacao-de-empreendimentos-de-geracao-distribuida' (ANEEL), 2026-12-07, sha256:acb85b2e39b4789f…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=relacao-de-empreendimentos-de-geracao-distribuida"
+   "en": "5L-TEP Layer 5 record of 'relacao-de-empreendimentos-de-geracao-distribuida' (ANEEL), 2026-12-08, sha256:461bc4d2c66e43a4…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=relacao-de-empreendimentos-de-geracao-distribuida",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'relacao-de-empreendimentos-de-geracao-distribuida' (ANEEL), 2026-12-08, sha256:461bc4d2c66e43a4…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=relacao-de-empreendimentos-de-geracao-distribuida"
   }
  }
 }

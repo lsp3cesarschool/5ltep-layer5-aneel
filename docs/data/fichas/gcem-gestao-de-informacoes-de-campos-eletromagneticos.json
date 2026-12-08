@@ -4,18 +4,16 @@
   "title": "GCEM - Gestão de Informações de Campos Eletromagnéticos",
   "id": "f8258ef8-1b0d-4dc2-a5db-f3de743d6608",
   "resources": 4,
-  "last_change": "2026-11-12T00:30:56+00:00",
-  "last_type": "NOT_FINGERPRINTED",
-  "entity": "https://dadosabertos.aneel.gov.br/dataset/f8258ef8-1b0d-4dc2-a5db-f3de743d6608#7ff8505f599d",
+  "last_change": "2026-12-08T01:49:16+00:00",
+  "last_type": "CONTENT_MOD",
+  "entity": "https://dadosabertos.aneel.gov.br/dataset/f8258ef8-1b0d-4dc2-a5db-f3de743d6608#e0351d4d6246",
   "portal_page": "https://dadosabertos.aneel.gov.br/dataset/gcem-gestao-de-informacoes-de-campos-eletromagneticos"
  },
  "qs": {
   "kind": "none",
   "factor": 1.0,
-  "coverage": 0.2,
-  "valid_layers": [
-   "L4"
-  ],
+  "coverage": 0,
+  "valid_layers": [],
   "integrity": [],
   "band": null
  },
@@ -53,20 +51,28 @@
    "signals": []
   },
   "L4": {
-   "status": "valid",
-   "reason": null,
+   "status": "expired",
+   "reason": "summary_too_old",
    "rate": 1.0,
-   "evaluated_at": "2026-11-12T15:02:05+00:00",
-   "current": true,
+   "evaluated_at": "2026-12-08T01:49:16+00:00",
+   "current": null,
    "facts": {
-    "observations": 15,
+    "observations": 13,
     "critical_in_window": 0,
-    "entity": "https://dadosabertos.aneel.gov.br/dataset/f8258ef8-1b0d-4dc2-a5db-f3de743d6608#7ff8505f599d"
+    "entity": "https://dadosabertos.aneel.gov.br/dataset/f8258ef8-1b0d-4dc2-a5db-f3de743d6608#e0351d4d6246"
    },
    "signals": []
   }
  },
  "findings": [
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-12-08T01:49:16+00:00",
+   "count": 51,
+   "en": "CONTENT_MOD in 51 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 51 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+  },
   {
    "layer": "L4",
    "kind": "simultaneous",
@@ -148,30 +154,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-07T07:50:18.269065+00:00",
+   "generated_at": "2026-12-08T01:49:50.189696+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/layer4.json",
      "commit": {
-      "sha": "d8ed500d03c515a44d45b2d886581870e19f4eea",
-      "date": "2026-12-07T07:50:18Z"
+      "sha": "1e334e0bf30ecde185ed1219cfdeb06957b670a4",
+      "date": "2026-12-08T01:49:50Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "adb14ac436c61841cd1dac7db4bf69f2e48ec8f5",
-      "date": "2026-12-07T13:57:25Z"
+      "sha": "7150d7704a61b212518e15ada32644943a9465e1",
+      "date": "2026-12-08T14:44:53Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/data/hash_store.json",
      "commit": {
-      "sha": "8665fb6786091f834aed268dd2dd9b46bcfcc684",
-      "date": "2026-11-12T15:03:30Z"
+      "sha": "1e334e0bf30ecde185ed1219cfdeb06957b670a4",
+      "date": "2026-12-08T01:49:50Z"
      }
     }
    ],
@@ -223,19 +229,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-07T16:54:28+00:00",
+ "generated_at": "2026-12-08T16:36:45+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-aneel",
-  "commit": "580c6fa927a9f657cdedabd914c8775294b4b204",
-  "run_id": "47872179361"
+  "commit": "12143b7de8debafcdaf6319130c16622b258439e",
+  "run_id": "48108067881"
  },
  "ficha": {
-  "id": "sha256:ab1d5121ce9aae1cce3f25f70eab5959a222a6570e720d77ee328a5e2709670c",
+  "id": "sha256:f7f300cf8ee25504901f31fe01d9a7af8db3bd7f5d6ba5df4ebd23d8b4a549e7",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=gcem-gestao-de-informacoes-de-campos-eletromagneticos",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-aneel/main/docs/data/fichas/gcem-gestao-de-informacoes-de-campos-eletromagneticos.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'gcem-gestao-de-informacoes-de-campos-eletromagneticos' (ANEEL), 2026-12-07, sha256:ab1d5121ce9aae1c…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=gcem-gestao-de-informacoes-de-campos-eletromagneticos",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'gcem-gestao-de-informacoes-de-campos-eletromagneticos' (ANEEL), 2026-12-07, sha256:ab1d5121ce9aae1c…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=gcem-gestao-de-informacoes-de-campos-eletromagneticos"
+   "en": "5L-TEP Layer 5 record of 'gcem-gestao-de-informacoes-de-campos-eletromagneticos' (ANEEL), 2026-12-08, sha256:f7f300cf8ee25504…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=gcem-gestao-de-informacoes-de-campos-eletromagneticos",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'gcem-gestao-de-informacoes-de-campos-eletromagneticos' (ANEEL), 2026-12-08, sha256:f7f300cf8ee25504…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=gcem-gestao-de-informacoes-de-campos-eletromagneticos"
   }
  }
 }
