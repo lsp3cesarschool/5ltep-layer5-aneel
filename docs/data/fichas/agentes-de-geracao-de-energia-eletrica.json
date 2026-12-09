@@ -4,8 +4,8 @@
   "title": "Agentes de Geração de Energia Elétrica",
   "id": "283a0172-3966-49e7-ae45-d2885ad17b03",
   "resources": 2,
-  "last_change": "2026-12-08T01:49:16+00:00",
-  "last_type": "CONTENT_MOD",
+  "last_change": "2026-12-09T03:36:03+00:00",
+  "last_type": "NOT_FINGERPRINTED",
   "entity": "https://dadosabertos.aneel.gov.br/dataset/283a0172-3966-49e7-ae45-d2885ad17b03#51edb258c079",
   "portal_page": "https://dadosabertos.aneel.gov.br/dataset/agentes-de-geracao-de-energia-eletrica"
  },
@@ -54,10 +54,10 @@
    "status": "expired",
    "reason": "summary_too_old",
    "rate": 1.0,
-   "evaluated_at": "2026-12-08T01:49:16+00:00",
+   "evaluated_at": "2026-12-09T03:36:03+00:00",
    "current": null,
    "facts": {
-    "observations": 13,
+    "observations": 11,
     "critical_in_window": 0,
     "entity": "https://dadosabertos.aneel.gov.br/dataset/283a0172-3966-49e7-ae45-d2885ad17b03#51edb258c079"
    },
@@ -114,14 +114,14 @@
   "L2": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-03T04:21:53+00:00",
+   "generated_at": "2026-12-09T18:09:46+00:00",
    "files": [
     {
      "path": "docs/data/layer2.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer2-aneel/main/docs/data/layer2.json",
      "commit": {
-      "sha": "c8b7985011bf18c6914756af6b50e38efed72bf7",
-      "date": "2026-12-03T04:22:10Z"
+      "sha": "5a3561ceabde68487ca500c8f6b07f69583f965a",
+      "date": "2026-12-09T18:10:02Z"
      }
     }
    ],
@@ -154,30 +154,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-08T01:49:50.189696+00:00",
+   "generated_at": "2026-12-09T03:36:36.377804+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/layer4.json",
      "commit": {
-      "sha": "1e334e0bf30ecde185ed1219cfdeb06957b670a4",
-      "date": "2026-12-08T01:49:50Z"
+      "sha": "05127a6bc31e6a7f1c7a0380e99355fc17eb280d",
+      "date": "2026-12-09T03:36:36Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "7150d7704a61b212518e15ada32644943a9465e1",
-      "date": "2026-12-08T14:44:53Z"
+      "sha": "6551a16539fe893222466598149fbc90fd72257e",
+      "date": "2026-12-09T17:09:40Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/data/hash_store.json",
      "commit": {
-      "sha": "1e334e0bf30ecde185ed1219cfdeb06957b670a4",
-      "date": "2026-12-08T01:49:50Z"
+      "sha": "05127a6bc31e6a7f1c7a0380e99355fc17eb280d",
+      "date": "2026-12-09T03:36:36Z"
      }
     }
    ],
@@ -229,19 +229,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-08T16:36:45+00:00",
+ "generated_at": "2026-12-09T18:52:48+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-aneel",
-  "commit": "12143b7de8debafcdaf6319130c16622b258439e",
-  "run_id": "48108067881"
+  "commit": "66a65479022a43f793ff094ec30a4a3625132c5c",
+  "run_id": "48379132250"
  },
  "ficha": {
-  "id": "sha256:b5f7e8eb1b19a9318273f41af960890da6fca3e061dafcfef3e819d5b4e36251",
+  "id": "sha256:b40abaac2980f0eab98d2299f2c6088caf3fe2452fb97cb42ab470d2f16f13c4",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=agentes-de-geracao-de-energia-eletrica",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-aneel/main/docs/data/fichas/agentes-de-geracao-de-energia-eletrica.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'agentes-de-geracao-de-energia-eletrica' (ANEEL), 2026-12-08, sha256:b5f7e8eb1b19a931…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=agentes-de-geracao-de-energia-eletrica",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'agentes-de-geracao-de-energia-eletrica' (ANEEL), 2026-12-08, sha256:b5f7e8eb1b19a931…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=agentes-de-geracao-de-energia-eletrica"
+   "en": "5L-TEP Layer 5 record of 'agentes-de-geracao-de-energia-eletrica' (ANEEL), 2026-12-09, sha256:b40abaac2980f0ea…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=agentes-de-geracao-de-energia-eletrica",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'agentes-de-geracao-de-energia-eletrica' (ANEEL), 2026-12-09, sha256:b40abaac2980f0ea…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=agentes-de-geracao-de-energia-eletrica"
   }
  }
 }
