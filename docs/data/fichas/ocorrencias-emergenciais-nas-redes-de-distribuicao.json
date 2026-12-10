@@ -4,16 +4,18 @@
   "title": "Ocorrências Emergenciais nas Redes de Distribuição",
   "id": "ced06b4c-45a5-4cae-8a7e-f576ffc3b412",
   "resources": 22,
-  "last_change": "2026-12-09T03:36:03+00:00",
-  "last_type": "NOT_FINGERPRINTED",
-  "entity": "https://dadosabertos.aneel.gov.br/dataset/ced06b4c-45a5-4cae-8a7e-f576ffc3b412#e7925eb62dfa",
+  "last_change": "2026-12-10T14:16:19+00:00",
+  "last_type": "CONTENT_MOD",
+  "entity": "https://dadosabertos.aneel.gov.br/dataset/ced06b4c-45a5-4cae-8a7e-f576ffc3b412#767d95697877",
   "portal_page": "https://dadosabertos.aneel.gov.br/dataset/ocorrencias-emergenciais-nas-redes-de-distribuicao"
  },
  "qs": {
   "kind": "none",
   "factor": 1.0,
-  "coverage": 0,
-  "valid_layers": [],
+  "coverage": 0.2,
+  "valid_layers": [
+   "L4"
+  ],
   "integrity": [],
   "band": null
  },
@@ -51,15 +53,15 @@
    "signals": []
   },
   "L4": {
-   "status": "expired",
-   "reason": "summary_too_old",
+   "status": "valid",
+   "reason": null,
    "rate": 1.0,
-   "evaluated_at": "2026-12-09T03:36:03+00:00",
-   "current": null,
+   "evaluated_at": "2026-12-10T14:16:19+00:00",
+   "current": true,
    "facts": {
     "observations": 11,
     "critical_in_window": 0,
-    "entity": "https://dadosabertos.aneel.gov.br/dataset/ced06b4c-45a5-4cae-8a7e-f576ffc3b412#e7925eb62dfa"
+    "entity": "https://dadosabertos.aneel.gov.br/dataset/ced06b4c-45a5-4cae-8a7e-f576ffc3b412#767d95697877"
    },
    "signals": []
   }
@@ -71,6 +73,14 @@
    "when": "2026-10-20T04:38:03+00:00",
    "en": "the dataset structure changed (SCHEMA_DRIFT): earlier evaluations no longer cover it",
    "pt": "a estrutura do conjunto mudou (SCHEMA_DRIFT): avaliações anteriores deixam de cobri-lo"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-12-10T14:16:19+00:00",
+   "count": 9,
+   "en": "CONTENT_MOD in 9 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 9 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
   },
   {
    "layer": "L4",
@@ -161,30 +171,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-09T03:36:36.377804+00:00",
+   "generated_at": "2026-12-10T14:16:47.121667+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/layer4.json",
      "commit": {
-      "sha": "05127a6bc31e6a7f1c7a0380e99355fc17eb280d",
-      "date": "2026-12-09T03:36:36Z"
+      "sha": "09d6c300c93de3b23b90d619d56d8d88cdfff196",
+      "date": "2026-12-10T14:16:47Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "6551a16539fe893222466598149fbc90fd72257e",
-      "date": "2026-12-09T17:09:40Z"
+      "sha": "f6f147fda4b4296b38b531b19e6af23c14b291ff",
+      "date": "2026-12-10T18:41:16Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/data/hash_store.json",
      "commit": {
-      "sha": "05127a6bc31e6a7f1c7a0380e99355fc17eb280d",
-      "date": "2026-12-09T03:36:36Z"
+      "sha": "09d6c300c93de3b23b90d619d56d8d88cdfff196",
+      "date": "2026-12-10T14:16:47Z"
      }
     }
    ],
@@ -236,19 +246,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-09T18:52:48+00:00",
+ "generated_at": "2026-12-10T20:47:45+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-aneel",
-  "commit": "66a65479022a43f793ff094ec30a4a3625132c5c",
-  "run_id": "48379132250"
+  "commit": "84b56782410fbbfe9255b920a3fe05d650512a7c",
+  "run_id": "48644001876"
  },
  "ficha": {
-  "id": "sha256:420624861b7107e1ea77bcd198b7edc4b3855f482f57fb3d2aae6881583e94e9",
+  "id": "sha256:10224e20724403b1927cec3d6ac280b9d453d2005109d4688ad42a2ccecbcec5",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=ocorrencias-emergenciais-nas-redes-de-distribuicao",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-aneel/main/docs/data/fichas/ocorrencias-emergenciais-nas-redes-de-distribuicao.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'ocorrencias-emergenciais-nas-redes-de-distribuicao' (ANEEL), 2026-12-09, sha256:420624861b7107e1…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=ocorrencias-emergenciais-nas-redes-de-distribuicao",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'ocorrencias-emergenciais-nas-redes-de-distribuicao' (ANEEL), 2026-12-09, sha256:420624861b7107e1…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=ocorrencias-emergenciais-nas-redes-de-distribuicao"
+   "en": "5L-TEP Layer 5 record of 'ocorrencias-emergenciais-nas-redes-de-distribuicao' (ANEEL), 2026-12-10, sha256:10224e20724403b1…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=ocorrencias-emergenciais-nas-redes-de-distribuicao",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'ocorrencias-emergenciais-nas-redes-de-distribuicao' (ANEEL), 2026-12-10, sha256:10224e20724403b1…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=ocorrencias-emergenciais-nas-redes-de-distribuicao"
   }
  }
 }

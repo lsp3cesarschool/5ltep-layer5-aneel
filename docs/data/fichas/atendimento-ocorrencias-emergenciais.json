@@ -4,7 +4,7 @@
   "title": "Atendimento às Ocorrências Emergenciais",
   "id": "dcdff65d-d173-4d2e-a3b9-84eec7702f06",
   "resources": 3,
-  "last_change": "2026-12-09T03:36:03+00:00",
+  "last_change": "2026-12-10T14:16:19+00:00",
   "last_type": "NOT_FINGERPRINTED",
   "entity": "https://dadosabertos.aneel.gov.br/dataset/dcdff65d-d173-4d2e-a3b9-84eec7702f06#3acb221a6bef",
   "portal_page": "https://dadosabertos.aneel.gov.br/dataset/atendimento-ocorrencias-emergenciais"
@@ -12,8 +12,10 @@
  "qs": {
   "kind": "none",
   "factor": 1.0,
-  "coverage": 0,
-  "valid_layers": [],
+  "coverage": 0.2,
+  "valid_layers": [
+   "L4"
+  ],
   "integrity": [],
   "band": null
  },
@@ -58,11 +60,11 @@
    "signals": []
   },
   "L4": {
-   "status": "expired",
-   "reason": "summary_too_old",
+   "status": "valid",
+   "reason": null,
    "rate": 1.0,
-   "evaluated_at": "2026-12-09T03:36:03+00:00",
-   "current": null,
+   "evaluated_at": "2026-12-10T14:16:19+00:00",
+   "current": true,
    "facts": {
     "observations": 11,
     "critical_in_window": 0,
@@ -193,30 +195,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-09T03:36:36.377804+00:00",
+   "generated_at": "2026-12-10T14:16:47.121667+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/layer4.json",
      "commit": {
-      "sha": "05127a6bc31e6a7f1c7a0380e99355fc17eb280d",
-      "date": "2026-12-09T03:36:36Z"
+      "sha": "09d6c300c93de3b23b90d619d56d8d88cdfff196",
+      "date": "2026-12-10T14:16:47Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "6551a16539fe893222466598149fbc90fd72257e",
-      "date": "2026-12-09T17:09:40Z"
+      "sha": "f6f147fda4b4296b38b531b19e6af23c14b291ff",
+      "date": "2026-12-10T18:41:16Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/data/hash_store.json",
      "commit": {
-      "sha": "05127a6bc31e6a7f1c7a0380e99355fc17eb280d",
-      "date": "2026-12-09T03:36:36Z"
+      "sha": "09d6c300c93de3b23b90d619d56d8d88cdfff196",
+      "date": "2026-12-10T14:16:47Z"
      }
     }
    ],
@@ -268,19 +270,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-09T18:52:48+00:00",
+ "generated_at": "2026-12-10T20:47:45+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-aneel",
-  "commit": "66a65479022a43f793ff094ec30a4a3625132c5c",
-  "run_id": "48379132250"
+  "commit": "84b56782410fbbfe9255b920a3fe05d650512a7c",
+  "run_id": "48644001876"
  },
  "ficha": {
-  "id": "sha256:42a10da51c0f0820f2bec20fc275ee7e8a242a65d3a8d6c1db711ee5ab230be9",
+  "id": "sha256:552f0adde0b41a9d7386fe802429e158d14785d02537a6ce9d42c97a83cad5f2",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=atendimento-ocorrencias-emergenciais",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-aneel/main/docs/data/fichas/atendimento-ocorrencias-emergenciais.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'atendimento-ocorrencias-emergenciais' (ANEEL), 2026-12-09, sha256:42a10da51c0f0820…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=atendimento-ocorrencias-emergenciais",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'atendimento-ocorrencias-emergenciais' (ANEEL), 2026-12-09, sha256:42a10da51c0f0820…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=atendimento-ocorrencias-emergenciais"
+   "en": "5L-TEP Layer 5 record of 'atendimento-ocorrencias-emergenciais' (ANEEL), 2026-12-10, sha256:552f0adde0b41a9d…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=atendimento-ocorrencias-emergenciais",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'atendimento-ocorrencias-emergenciais' (ANEEL), 2026-12-10, sha256:552f0adde0b41a9d…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=atendimento-ocorrencias-emergenciais"
   }
  }
 }
