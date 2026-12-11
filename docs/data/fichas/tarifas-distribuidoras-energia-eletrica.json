@@ -4,18 +4,16 @@
   "title": "Tarifas de aplicação das distribuidoras de energia elétrica",
   "id": "5a583f3e-1646-4f67-bf0f-69db4203e89e",
   "resources": 4,
-  "last_change": "2026-12-10T14:16:19+00:00",
-  "last_type": "CONTENT_MOD",
+  "last_change": "2026-12-11T09:06:30+00:00",
+  "last_type": "NOT_FINGERPRINTED",
   "entity": "https://dadosabertos.aneel.gov.br/dataset/5a583f3e-1646-4f67-bf0f-69db4203e89e#9c3949167fc5",
   "portal_page": "https://dadosabertos.aneel.gov.br/dataset/tarifas-distribuidoras-energia-eletrica"
  },
  "qs": {
   "kind": "none",
   "factor": 1.0,
-  "coverage": 0.2,
-  "valid_layers": [
-   "L4"
-  ],
+  "coverage": 0,
+  "valid_layers": [],
   "integrity": [],
   "band": null
  },
@@ -53,20 +51,36 @@
    "signals": []
   },
   "L4": {
-   "status": "valid",
-   "reason": null,
+   "status": "expired",
+   "reason": "summary_too_old",
    "rate": 1.0,
-   "evaluated_at": "2026-12-10T14:16:19+00:00",
-   "current": true,
+   "evaluated_at": "2026-12-11T09:06:30+00:00",
+   "current": null,
    "facts": {
-    "observations": 11,
+    "observations": 9,
     "critical_in_window": 0,
     "entity": "https://dadosabertos.aneel.gov.br/dataset/5a583f3e-1646-4f67-bf0f-69db4203e89e#9c3949167fc5"
    },
-   "signals": []
+   "signals": [
+    {
+     "key": "L4:cross_check:tarifas-distribuidoras-energia-eletrica",
+     "count": 1,
+     "en": "unreconciled divergence in the independent cross-check",
+     "pt": "divergência não reconciliada no cross-check independente"
+    }
+   ]
   }
  },
  "findings": [
+  {
+   "layer": "L4",
+   "kind": "signal",
+   "key": "L4:cross_check:tarifas-distribuidoras-energia-eletrica",
+   "count": 1,
+   "when": null,
+   "en": "unreconciled divergence in the independent cross-check",
+   "pt": "divergência não reconciliada no cross-check independente"
+  },
   {
    "layer": "L4",
    "kind": "scope",
@@ -412,7 +426,21 @@
   }
  ],
  "outcomes": {
-  "open": [],
+  "open": [
+   {
+    "key": "L4:cross_check:tarifas-distribuidoras-energia-eletrica",
+    "layer": "L4",
+    "first_reported": "2026-12-11T21:54:14+00:00",
+    "count": 1,
+    "evaluated_at": "2026-12-11T09:06:30+00:00",
+    "status": "reported",
+    "en": "unreconciled divergence in the independent cross-check",
+    "pt": "divergência não reconciliada no cross-check independente",
+    "digests": {
+     "fcf2906c-7c32-4b9b-a637-054e7a5234f4": "b594f0ea7bd5cd3e34491f06530dd019a1e8146e0ba71f1f2d383c1945f40807"
+    }
+   }
+  ],
   "closed": [
    {
     "layer": "L4",
@@ -551,30 +579,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-10T14:16:47.121667+00:00",
+   "generated_at": "2026-12-11T09:07:52.615565+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/layer4.json",
      "commit": {
-      "sha": "09d6c300c93de3b23b90d619d56d8d88cdfff196",
-      "date": "2026-12-10T14:16:47Z"
+      "sha": "6c4751cb31e594f956a79cae80a56aa308aef059",
+      "date": "2026-12-11T09:07:53Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "f6f147fda4b4296b38b531b19e6af23c14b291ff",
-      "date": "2026-12-10T18:41:16Z"
+      "sha": "476a0d18345e7089a8a64cbcc36352ac397e2284",
+      "date": "2026-12-11T19:56:38Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/data/hash_store.json",
      "commit": {
-      "sha": "09d6c300c93de3b23b90d619d56d8d88cdfff196",
-      "date": "2026-12-10T14:16:47Z"
+      "sha": "6c4751cb31e594f956a79cae80a56aa308aef059",
+      "date": "2026-12-11T09:07:53Z"
      }
     }
    ],
@@ -626,19 +654,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-10T20:47:45+00:00",
+ "generated_at": "2026-12-11T21:54:14+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-aneel",
-  "commit": "84b56782410fbbfe9255b920a3fe05d650512a7c",
-  "run_id": "48644001876"
+  "commit": "63cca12695cf523df10c15a2a01c62917595670d",
+  "run_id": "48883809558"
  },
  "ficha": {
-  "id": "sha256:b3fbf5046148f0daabc29b24b728d8c2bbf0e2b7c39005500ff93479ec7eb4c0",
+  "id": "sha256:5bbe4bea5d7eeb3765e1ef81fa8813c5abbaaf0d78ea441f5c957fefed4b17f3",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=tarifas-distribuidoras-energia-eletrica",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-aneel/main/docs/data/fichas/tarifas-distribuidoras-energia-eletrica.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'tarifas-distribuidoras-energia-eletrica' (ANEEL), 2026-12-10, sha256:b3fbf5046148f0da…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=tarifas-distribuidoras-energia-eletrica",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'tarifas-distribuidoras-energia-eletrica' (ANEEL), 2026-12-10, sha256:b3fbf5046148f0da…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=tarifas-distribuidoras-energia-eletrica"
+   "en": "5L-TEP Layer 5 record of 'tarifas-distribuidoras-energia-eletrica' (ANEEL), 2026-12-11, sha256:5bbe4bea5d7eeb37…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=tarifas-distribuidoras-energia-eletrica",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'tarifas-distribuidoras-energia-eletrica' (ANEEL), 2026-12-11, sha256:5bbe4bea5d7eeb37…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=tarifas-distribuidoras-energia-eletrica"
   }
  }
 }

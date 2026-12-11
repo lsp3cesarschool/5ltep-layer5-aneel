@@ -12,10 +12,8 @@
  "qs": {
   "kind": "none",
   "factor": 1.0,
-  "coverage": 0.2,
-  "valid_layers": [
-   "L4"
-  ],
+  "coverage": 0,
+  "valid_layers": [],
   "integrity": [],
   "band": null
  },
@@ -53,13 +51,13 @@
    "signals": []
   },
   "L4": {
-   "status": "valid",
-   "reason": null,
+   "status": "expired",
+   "reason": "summary_too_old",
    "rate": 1.0,
-   "evaluated_at": "2026-12-10T14:16:19+00:00",
-   "current": true,
+   "evaluated_at": "2026-12-11T09:06:30+00:00",
+   "current": null,
    "facts": {
-    "observations": 11,
+    "observations": 9,
     "critical_in_window": 0,
     "entity": "https://dadosabertos.aneel.gov.br/dataset/8ea45cdf-0031-44c8-9524-e400aaf86a06#b4c18c1e662a"
    },
@@ -139,30 +137,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-10T14:16:47.121667+00:00",
+   "generated_at": "2026-12-11T09:07:52.615565+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/layer4.json",
      "commit": {
-      "sha": "09d6c300c93de3b23b90d619d56d8d88cdfff196",
-      "date": "2026-12-10T14:16:47Z"
+      "sha": "6c4751cb31e594f956a79cae80a56aa308aef059",
+      "date": "2026-12-11T09:07:53Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "f6f147fda4b4296b38b531b19e6af23c14b291ff",
-      "date": "2026-12-10T18:41:16Z"
+      "sha": "476a0d18345e7089a8a64cbcc36352ac397e2284",
+      "date": "2026-12-11T19:56:38Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/data/hash_store.json",
      "commit": {
-      "sha": "09d6c300c93de3b23b90d619d56d8d88cdfff196",
-      "date": "2026-12-10T14:16:47Z"
+      "sha": "6c4751cb31e594f956a79cae80a56aa308aef059",
+      "date": "2026-12-11T09:07:53Z"
      }
     }
    ],
@@ -214,19 +212,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-10T20:47:45+00:00",
+ "generated_at": "2026-12-11T21:54:14+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-aneel",
-  "commit": "84b56782410fbbfe9255b920a3fe05d650512a7c",
-  "run_id": "48644001876"
+  "commit": "63cca12695cf523df10c15a2a01c62917595670d",
+  "run_id": "48883809558"
  },
  "ficha": {
-  "id": "sha256:160f2b089701f36d0fffb384ccf631d5df7e43fb82e6556e62fdee9991bf512c",
+  "id": "sha256:20597f13e857b5274a369aaa2f05383790da4463fecd941d6cc25d9d7926af2b",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=projetos-por-tipologia",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-aneel/main/docs/data/fichas/projetos-por-tipologia.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'projetos-por-tipologia' (ANEEL), 2026-12-10, sha256:160f2b089701f36d…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=projetos-por-tipologia",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'projetos-por-tipologia' (ANEEL), 2026-12-10, sha256:160f2b089701f36d…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=projetos-por-tipologia"
+   "en": "5L-TEP Layer 5 record of 'projetos-por-tipologia' (ANEEL), 2026-12-11, sha256:20597f13e857b527…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=projetos-por-tipologia",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'projetos-por-tipologia' (ANEEL), 2026-12-11, sha256:20597f13e857b527…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=projetos-por-tipologia"
   }
  }
 }
