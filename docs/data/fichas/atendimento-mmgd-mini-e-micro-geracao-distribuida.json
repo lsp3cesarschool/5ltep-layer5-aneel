@@ -4,9 +4,9 @@
   "title": "Atendimento a pedidos de conexões MMGD - Mini e Microgeração distribuída - pós Lei 14300",
   "id": "f0773920-9847-46cb-9bc0-dde68761c573",
   "resources": 11,
-  "last_change": "2026-12-11T09:06:30+00:00",
-  "last_type": "NOT_FINGERPRINTED",
-  "entity": "https://dadosabertos.aneel.gov.br/dataset/f0773920-9847-46cb-9bc0-dde68761c573#a5b5c0da0522",
+  "last_change": "2026-12-12T05:44:06+00:00",
+  "last_type": "CONTENT_MOD",
+  "entity": "https://dadosabertos.aneel.gov.br/dataset/f0773920-9847-46cb-9bc0-dde68761c573#6d60efb96b96",
   "portal_page": "https://dadosabertos.aneel.gov.br/dataset/atendimento-mmgd-mini-e-micro-geracao-distribuida"
  },
  "qs": {
@@ -54,32 +54,24 @@
    "status": "expired",
    "reason": "summary_too_old",
    "rate": 1.0,
-   "evaluated_at": "2026-12-11T09:06:30+00:00",
+   "evaluated_at": "2026-12-12T05:44:06+00:00",
    "current": null,
    "facts": {
-    "observations": 9,
+    "observations": 8,
     "critical_in_window": 0,
-    "entity": "https://dadosabertos.aneel.gov.br/dataset/f0773920-9847-46cb-9bc0-dde68761c573#a5b5c0da0522"
+    "entity": "https://dadosabertos.aneel.gov.br/dataset/f0773920-9847-46cb-9bc0-dde68761c573#6d60efb96b96"
    },
-   "signals": [
-    {
-     "key": "L4:cross_check:atendimento-mmgd-mini-e-micro-geracao-distribuida",
-     "count": 1,
-     "en": "unreconciled divergence in the independent cross-check",
-     "pt": "divergência não reconciliada no cross-check independente"
-    }
-   ]
+   "signals": []
   }
  },
  "findings": [
   {
    "layer": "L4",
-   "kind": "signal",
-   "key": "L4:cross_check:atendimento-mmgd-mini-e-micro-geracao-distribuida",
-   "count": 1,
-   "when": null,
-   "en": "unreconciled divergence in the independent cross-check",
-   "pt": "divergência não reconciliada no cross-check independente"
+   "kind": "simultaneous",
+   "when": "2026-12-12T05:44:06+00:00",
+   "count": 12,
+   "en": "CONTENT_MOD in 12 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 12 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
   },
   {
    "layer": "L4",
@@ -107,14 +99,14 @@
   }
  ],
  "outcomes": {
-  "open": [
+  "open": [],
+  "closed": [
    {
-    "key": "L4:cross_check:atendimento-mmgd-mini-e-micro-geracao-distribuida",
     "layer": "L4",
     "first_reported": "2026-12-11T21:54:14+00:00",
     "count": 1,
     "evaluated_at": "2026-12-11T09:06:30+00:00",
-    "status": "reported",
+    "status": "remediated_observed",
     "en": "unreconciled divergence in the independent cross-check",
     "pt": "divergência não reconciliada no cross-check independente",
     "digests": {
@@ -123,10 +115,14 @@
      "99a8a17c-6360-4c40-83fe-3810620d666b": "26ab11f9544a5189e624b1ef8a677127d3850697d98dc847623275e149208efa",
      "7bdb5144-33a3-41f2-ba66-9de6698243da": "73943a25c6effd5bea91c219de7897231cd8c3e024a5e7b18fab4a21710857e4",
      "5d803f7e-68eb-4af1-a166-81285465da74": "85fce00dc9c9cd92e248273b49fe244806e5293b71ce21ff4d9b03a6772a5af1"
-    }
+    },
+    "first_change_seen": "2026-12-12T20:40:43+00:00",
+    "key": "L4:cross_check:atendimento-mmgd-mini-e-micro-geracao-distribuida",
+    "dataset": "atendimento-mmgd-mini-e-micro-geracao-distribuida",
+    "outcome": "remediated_observed",
+    "at": "2026-12-12T20:40:43+00:00"
    }
-  ],
-  "closed": []
+  ]
  },
  "sources": {
   "L1": {
@@ -196,30 +192,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-11T09:07:52.615565+00:00",
+   "generated_at": "2026-12-12T05:44:29.306680+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/layer4.json",
      "commit": {
-      "sha": "6c4751cb31e594f956a79cae80a56aa308aef059",
-      "date": "2026-12-11T09:07:53Z"
+      "sha": "fa388caf13016f9d98cc3b2a841a15b37bd54124",
+      "date": "2026-12-12T05:44:29Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "476a0d18345e7089a8a64cbcc36352ac397e2284",
-      "date": "2026-12-11T19:56:38Z"
+      "sha": "f2210f535af98aef2c29202face0b030c613a165",
+      "date": "2026-12-12T18:42:03Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/data/hash_store.json",
      "commit": {
-      "sha": "6c4751cb31e594f956a79cae80a56aa308aef059",
-      "date": "2026-12-11T09:07:53Z"
+      "sha": "fa388caf13016f9d98cc3b2a841a15b37bd54124",
+      "date": "2026-12-12T05:44:29Z"
      }
     }
    ],
@@ -271,19 +267,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-11T21:54:14+00:00",
+ "generated_at": "2026-12-12T20:40:43+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-aneel",
-  "commit": "63cca12695cf523df10c15a2a01c62917595670d",
-  "run_id": "48883809558"
+  "commit": "0f0672db4418c678cd5f7ae201fc5396deea578b",
+  "run_id": "49023672566"
  },
  "ficha": {
-  "id": "sha256:b0d86f46e64571a7fb327dec3016f8f9f0ee68c8241f83c97ee8e9b7e01cc627",
+  "id": "sha256:72400bd9b710890b43cb505533c516ea862862dc2f6880e163b4dbcf501cfc43",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=atendimento-mmgd-mini-e-micro-geracao-distribuida",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-aneel/main/docs/data/fichas/atendimento-mmgd-mini-e-micro-geracao-distribuida.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'atendimento-mmgd-mini-e-micro-geracao-distribuida' (ANEEL), 2026-12-11, sha256:b0d86f46e64571a7…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=atendimento-mmgd-mini-e-micro-geracao-distribuida",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'atendimento-mmgd-mini-e-micro-geracao-distribuida' (ANEEL), 2026-12-11, sha256:b0d86f46e64571a7…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=atendimento-mmgd-mini-e-micro-geracao-distribuida"
+   "en": "5L-TEP Layer 5 record of 'atendimento-mmgd-mini-e-micro-geracao-distribuida' (ANEEL), 2026-12-12, sha256:72400bd9b710890b…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=atendimento-mmgd-mini-e-micro-geracao-distribuida",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'atendimento-mmgd-mini-e-micro-geracao-distribuida' (ANEEL), 2026-12-12, sha256:72400bd9b710890b…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=atendimento-mmgd-mini-e-micro-geracao-distribuida"
   }
  }
 }

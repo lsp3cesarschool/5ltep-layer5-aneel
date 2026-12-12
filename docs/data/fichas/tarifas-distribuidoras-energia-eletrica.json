@@ -4,9 +4,9 @@
   "title": "Tarifas de aplicação das distribuidoras de energia elétrica",
   "id": "5a583f3e-1646-4f67-bf0f-69db4203e89e",
   "resources": 4,
-  "last_change": "2026-12-11T09:06:30+00:00",
-  "last_type": "NOT_FINGERPRINTED",
-  "entity": "https://dadosabertos.aneel.gov.br/dataset/5a583f3e-1646-4f67-bf0f-69db4203e89e#9c3949167fc5",
+  "last_change": "2026-12-12T05:44:06+00:00",
+  "last_type": "CONTENT_MOD",
+  "entity": "https://dadosabertos.aneel.gov.br/dataset/5a583f3e-1646-4f67-bf0f-69db4203e89e#afdad4014ff2",
   "portal_page": "https://dadosabertos.aneel.gov.br/dataset/tarifas-distribuidoras-energia-eletrica"
  },
  "qs": {
@@ -54,12 +54,12 @@
    "status": "expired",
    "reason": "summary_too_old",
    "rate": 1.0,
-   "evaluated_at": "2026-12-11T09:06:30+00:00",
+   "evaluated_at": "2026-12-12T05:44:06+00:00",
    "current": null,
    "facts": {
-    "observations": 9,
+    "observations": 8,
     "critical_in_window": 0,
-    "entity": "https://dadosabertos.aneel.gov.br/dataset/5a583f3e-1646-4f67-bf0f-69db4203e89e#9c3949167fc5"
+    "entity": "https://dadosabertos.aneel.gov.br/dataset/5a583f3e-1646-4f67-bf0f-69db4203e89e#afdad4014ff2"
    },
    "signals": [
     {
@@ -87,6 +87,14 @@
    "when": "2026-10-16T11:13:19+00:00",
    "en": "the dataset structure changed (SCHEMA_DRIFT): earlier evaluations no longer cover it",
    "pt": "a estrutura do conjunto mudou (SCHEMA_DRIFT): avaliações anteriores deixam de cobri-lo"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-12-12T05:44:06+00:00",
+   "count": 12,
+   "en": "CONTENT_MOD in 12 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 12 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
   },
   {
    "layer": "L4",
@@ -433,12 +441,13 @@
     "first_reported": "2026-12-11T21:54:14+00:00",
     "count": 1,
     "evaluated_at": "2026-12-11T09:06:30+00:00",
-    "status": "reported",
+    "status": "changed_signal_persists",
     "en": "unreconciled divergence in the independent cross-check",
     "pt": "divergência não reconciliada no cross-check independente",
     "digests": {
      "fcf2906c-7c32-4b9b-a637-054e7a5234f4": "b594f0ea7bd5cd3e34491f06530dd019a1e8146e0ba71f1f2d383c1945f40807"
-    }
+    },
+    "first_change_seen": "2026-12-12T20:40:43+00:00"
    }
   ],
   "closed": [
@@ -579,30 +588,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-11T09:07:52.615565+00:00",
+   "generated_at": "2026-12-12T05:44:29.306680+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/layer4.json",
      "commit": {
-      "sha": "6c4751cb31e594f956a79cae80a56aa308aef059",
-      "date": "2026-12-11T09:07:53Z"
+      "sha": "fa388caf13016f9d98cc3b2a841a15b37bd54124",
+      "date": "2026-12-12T05:44:29Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "476a0d18345e7089a8a64cbcc36352ac397e2284",
-      "date": "2026-12-11T19:56:38Z"
+      "sha": "f2210f535af98aef2c29202face0b030c613a165",
+      "date": "2026-12-12T18:42:03Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/data/hash_store.json",
      "commit": {
-      "sha": "6c4751cb31e594f956a79cae80a56aa308aef059",
-      "date": "2026-12-11T09:07:53Z"
+      "sha": "fa388caf13016f9d98cc3b2a841a15b37bd54124",
+      "date": "2026-12-12T05:44:29Z"
      }
     }
    ],
@@ -654,19 +663,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-11T21:54:14+00:00",
+ "generated_at": "2026-12-12T20:40:43+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-aneel",
-  "commit": "63cca12695cf523df10c15a2a01c62917595670d",
-  "run_id": "48883809558"
+  "commit": "0f0672db4418c678cd5f7ae201fc5396deea578b",
+  "run_id": "49023672566"
  },
  "ficha": {
-  "id": "sha256:5bbe4bea5d7eeb3765e1ef81fa8813c5abbaaf0d78ea441f5c957fefed4b17f3",
+  "id": "sha256:ce8847dc50e3f5e87699781f97d9203d4c4012fe5df9fa973f490ece39ea10ed",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=tarifas-distribuidoras-energia-eletrica",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-aneel/main/docs/data/fichas/tarifas-distribuidoras-energia-eletrica.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'tarifas-distribuidoras-energia-eletrica' (ANEEL), 2026-12-11, sha256:5bbe4bea5d7eeb37…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=tarifas-distribuidoras-energia-eletrica",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'tarifas-distribuidoras-energia-eletrica' (ANEEL), 2026-12-11, sha256:5bbe4bea5d7eeb37…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=tarifas-distribuidoras-energia-eletrica"
+   "en": "5L-TEP Layer 5 record of 'tarifas-distribuidoras-energia-eletrica' (ANEEL), 2026-12-12, sha256:ce8847dc50e3f5e8…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=tarifas-distribuidoras-energia-eletrica",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'tarifas-distribuidoras-energia-eletrica' (ANEEL), 2026-12-12, sha256:ce8847dc50e3f5e8…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=tarifas-distribuidoras-energia-eletrica"
   }
  }
 }

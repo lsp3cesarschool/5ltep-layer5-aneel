@@ -4,7 +4,7 @@
   "title": "Auto de Infração",
   "id": "4d690c9d-8158-4b04-ae44-7d3de8616271",
   "resources": 3,
-  "last_change": "2026-12-11T09:06:30+00:00",
+  "last_change": "2026-12-12T05:44:06+00:00",
   "last_type": "NOT_FINGERPRINTED",
   "entity": "https://dadosabertos.aneel.gov.br/dataset/4d690c9d-8158-4b04-ae44-7d3de8616271#afa93920275a",
   "portal_page": "https://dadosabertos.aneel.gov.br/dataset/auto-de-infracao"
@@ -102,10 +102,10 @@
    "status": "expired",
    "reason": "summary_too_old",
    "rate": 1.0,
-   "evaluated_at": "2026-12-11T09:06:30+00:00",
+   "evaluated_at": "2026-12-12T05:44:06+00:00",
    "current": null,
    "facts": {
-    "observations": 9,
+    "observations": 8,
     "critical_in_window": 0,
     "entity": "https://dadosabertos.aneel.gov.br/dataset/4d690c9d-8158-4b04-ae44-7d3de8616271#afa93920275a"
    },
@@ -416,30 +416,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-11T09:07:52.615565+00:00",
+   "generated_at": "2026-12-12T05:44:29.306680+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/layer4.json",
      "commit": {
-      "sha": "6c4751cb31e594f956a79cae80a56aa308aef059",
-      "date": "2026-12-11T09:07:53Z"
+      "sha": "fa388caf13016f9d98cc3b2a841a15b37bd54124",
+      "date": "2026-12-12T05:44:29Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "476a0d18345e7089a8a64cbcc36352ac397e2284",
-      "date": "2026-12-11T19:56:38Z"
+      "sha": "f2210f535af98aef2c29202face0b030c613a165",
+      "date": "2026-12-12T18:42:03Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/data/hash_store.json",
      "commit": {
-      "sha": "6c4751cb31e594f956a79cae80a56aa308aef059",
-      "date": "2026-12-11T09:07:53Z"
+      "sha": "fa388caf13016f9d98cc3b2a841a15b37bd54124",
+      "date": "2026-12-12T05:44:29Z"
      }
     }
    ],
@@ -491,19 +491,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-11T21:54:14+00:00",
+ "generated_at": "2026-12-12T20:40:43+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-aneel",
-  "commit": "63cca12695cf523df10c15a2a01c62917595670d",
-  "run_id": "48883809558"
+  "commit": "0f0672db4418c678cd5f7ae201fc5396deea578b",
+  "run_id": "49023672566"
  },
  "ficha": {
-  "id": "sha256:4fb3762be2897067ce4febc6669ce6c27ffab0f3c932159c1cb6aedadfd697e7",
+  "id": "sha256:e3c1835eaa46cbb8b3af4a38f00323b3e958040084a1544ab6c2d834bce128a7",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=auto-de-infracao",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-aneel/main/docs/data/fichas/auto-de-infracao.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'auto-de-infracao' (ANEEL), 2026-12-11, sha256:4fb3762be2897067…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=auto-de-infracao",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'auto-de-infracao' (ANEEL), 2026-12-11, sha256:4fb3762be2897067…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=auto-de-infracao"
+   "en": "5L-TEP Layer 5 record of 'auto-de-infracao' (ANEEL), 2026-12-12, sha256:e3c1835eaa46cbb8…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=auto-de-infracao",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'auto-de-infracao' (ANEEL), 2026-12-12, sha256:e3c1835eaa46cbb8…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=auto-de-infracao"
   }
  }
 }
