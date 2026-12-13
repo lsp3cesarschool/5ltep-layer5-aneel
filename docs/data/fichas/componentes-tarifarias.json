@@ -4,16 +4,18 @@
   "title": "Componentes Tarifárias",
   "id": "613e6b74-1a4b-4c48-a231-096815e96bd5",
   "resources": 31,
-  "last_change": "2026-12-12T05:44:06+00:00",
+  "last_change": "2026-12-13T13:10:22+00:00",
   "last_type": "CONTENT_MOD",
-  "entity": "https://dadosabertos.aneel.gov.br/dataset/613e6b74-1a4b-4c48-a231-096815e96bd5#d8ca2de1386b",
+  "entity": "https://dadosabertos.aneel.gov.br/dataset/613e6b74-1a4b-4c48-a231-096815e96bd5#fb9b024b93a4",
   "portal_page": "https://dadosabertos.aneel.gov.br/dataset/componentes-tarifarias"
  },
  "qs": {
   "kind": "none",
   "factor": 1.0,
-  "coverage": 0,
-  "valid_layers": [],
+  "coverage": 0.2,
+  "valid_layers": [
+   "L4"
+  ],
   "integrity": [],
   "band": null
  },
@@ -51,35 +53,35 @@
    "signals": []
   },
   "L4": {
-   "status": "expired",
-   "reason": "summary_too_old",
+   "status": "valid",
+   "reason": null,
    "rate": 1.0,
-   "evaluated_at": "2026-12-12T05:44:06+00:00",
-   "current": null,
+   "evaluated_at": "2026-12-13T13:10:22+00:00",
+   "current": true,
    "facts": {
     "observations": 8,
     "critical_in_window": 0,
-    "entity": "https://dadosabertos.aneel.gov.br/dataset/613e6b74-1a4b-4c48-a231-096815e96bd5#d8ca2de1386b"
+    "entity": "https://dadosabertos.aneel.gov.br/dataset/613e6b74-1a4b-4c48-a231-096815e96bd5#fb9b024b93a4"
    },
-   "signals": [
-    {
-     "key": "L4:cross_check:componentes-tarifarias",
-     "count": 1,
-     "en": "unreconciled divergence in the independent cross-check",
-     "pt": "divergência não reconciliada no cross-check independente"
-    }
-   ]
+   "signals": []
   }
  },
  "findings": [
   {
    "layer": "L4",
-   "kind": "signal",
-   "key": "L4:cross_check:componentes-tarifarias",
-   "count": 1,
-   "when": null,
-   "en": "unreconciled divergence in the independent cross-check",
-   "pt": "divergência não reconciliada no cross-check independente"
+   "kind": "simultaneous",
+   "when": "2026-12-13T13:10:22+00:00",
+   "count": 7,
+   "en": "CONTENT_MOD in 7 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 7 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-12-12T21:57:45+00:00",
+   "count": 6,
+   "en": "CONTENT_MOD in 6 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 6 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
   },
   {
    "layer": "L4",
@@ -227,36 +229,7 @@
   }
  ],
  "outcomes": {
-  "open": [
-   {
-    "key": "L4:cross_check:componentes-tarifarias",
-    "layer": "L4",
-    "first_reported": "2026-12-11T21:54:14+00:00",
-    "count": 1,
-    "evaluated_at": "2026-12-11T09:06:30+00:00",
-    "status": "changed_signal_persists",
-    "en": "unreconciled divergence in the independent cross-check",
-    "pt": "divergência não reconciliada no cross-check independente",
-    "digests": {
-     "61d26571-537c-43ad-832c-50247236763b": "66176941be7ce52d00bce82c42b951739f797ddba47efd550c1c2fa485b2889d",
-     "5f3f8fbf-7110-457c-8218-1e3a9ac472eb": "70b90d792077e037355c59687503cf15dfa8470fc207a8fb8eb5985556030f6c",
-     "7b103c10-0045-4f05-99dc-f6d91cb67c0d": "b69a7ad4dbb06a386bd4912c2d675344334b15fa5a2c96b0de0bd529b224d4a8",
-     "b03ef3a3-0a85-4623-99f2-2760db30351e": "889b1a96775f71e357e20d8aa60efbb967854a69c32e8e1d5319916c5414ffc0",
-     "b1b10eca-ebe5-42ab-8ac0-456fdf5c0f6e": "7721b18fc6d668acc312cff48cc67d8f4f1a1b59b9c13174325fd3ceb72a923a",
-     "61bee465-54cc-4996-ba47-b4a31e6463be": "70d303256d8eccf1569ee084908f78705d30569185483751591a846b6cabcc12",
-     "daf955f9-7d92-4fe0-b4cd-1fbc69b8a3a8": "18203ece7eacd95d19660d5351ad8986782dafcc965c6b8929334db8be5d4184",
-     "359fddf2-d1b4-4167-9c5d-b8cdfc580a53": "c6920724b5bb53366bf945b3e5e87bce33b8c891e6b9e6e5b8a97eb4356d3fb2",
-     "133e7a3d-1ef6-4494-9ebd-e1a0935a0762": "974d2803588bbc152bba0458b042be2f22828389c5056c2a2ff8f4cae3e8f1e7",
-     "9e40e8a7-664f-4dab-a868-e5781fcf604b": "081914f2e25b135c0f8268ebdf823b400a7f5a7b38183910b589d30d96d050a5",
-     "ab0f6630-9e5d-41a1-8097-343bf09d7c16": "0103fc9d248717e84037276f3f95c8676e68aa3c92afc6c5e92e8807689b6151",
-     "8bfa100a-fd79-4daf-8fab-8b14d02fd08a": "f301dd1876dd9bce86aad6ba169e73d2d2cda257b16fc4ce7d8a59b068b57881",
-     "70ac08d1-53fc-4ceb-9c22-3a3a2c70e9fa": "b2b096bd2c78e528d9c80058777a54e070a64acd5eada9d8696713c5b61d56c4",
-     "a4060165-3a0c-404f-926c-83901088b67c": "71258f2aab994338cfc0611d1a2ec820930575ab534f7a1295f9fdb63fff6f9e",
-     "e8717aa8-2521-453f-bf16-fbb9a16eea39": "abcfcd96831c5cb3ff71aa395c90d4ed19d0a6905452ea35d6e062d496a2cffd"
-    },
-    "first_change_seen": "2026-12-12T20:40:43+00:00"
-   }
-  ],
+  "open": [],
   "closed": [
    {
     "layer": "L4",
@@ -535,6 +508,37 @@
     "dataset": "componentes-tarifarias",
     "outcome": "remediated_observed",
     "at": "2026-12-10T20:47:45+00:00"
+   },
+   {
+    "layer": "L4",
+    "first_reported": "2026-12-11T21:54:14+00:00",
+    "count": 1,
+    "evaluated_at": "2026-12-11T09:06:30+00:00",
+    "status": "remediated_observed",
+    "en": "unreconciled divergence in the independent cross-check",
+    "pt": "divergência não reconciliada no cross-check independente",
+    "digests": {
+     "61d26571-537c-43ad-832c-50247236763b": "66176941be7ce52d00bce82c42b951739f797ddba47efd550c1c2fa485b2889d",
+     "5f3f8fbf-7110-457c-8218-1e3a9ac472eb": "70b90d792077e037355c59687503cf15dfa8470fc207a8fb8eb5985556030f6c",
+     "7b103c10-0045-4f05-99dc-f6d91cb67c0d": "b69a7ad4dbb06a386bd4912c2d675344334b15fa5a2c96b0de0bd529b224d4a8",
+     "b03ef3a3-0a85-4623-99f2-2760db30351e": "889b1a96775f71e357e20d8aa60efbb967854a69c32e8e1d5319916c5414ffc0",
+     "b1b10eca-ebe5-42ab-8ac0-456fdf5c0f6e": "7721b18fc6d668acc312cff48cc67d8f4f1a1b59b9c13174325fd3ceb72a923a",
+     "61bee465-54cc-4996-ba47-b4a31e6463be": "70d303256d8eccf1569ee084908f78705d30569185483751591a846b6cabcc12",
+     "daf955f9-7d92-4fe0-b4cd-1fbc69b8a3a8": "18203ece7eacd95d19660d5351ad8986782dafcc965c6b8929334db8be5d4184",
+     "359fddf2-d1b4-4167-9c5d-b8cdfc580a53": "c6920724b5bb53366bf945b3e5e87bce33b8c891e6b9e6e5b8a97eb4356d3fb2",
+     "133e7a3d-1ef6-4494-9ebd-e1a0935a0762": "974d2803588bbc152bba0458b042be2f22828389c5056c2a2ff8f4cae3e8f1e7",
+     "9e40e8a7-664f-4dab-a868-e5781fcf604b": "081914f2e25b135c0f8268ebdf823b400a7f5a7b38183910b589d30d96d050a5",
+     "ab0f6630-9e5d-41a1-8097-343bf09d7c16": "0103fc9d248717e84037276f3f95c8676e68aa3c92afc6c5e92e8807689b6151",
+     "8bfa100a-fd79-4daf-8fab-8b14d02fd08a": "f301dd1876dd9bce86aad6ba169e73d2d2cda257b16fc4ce7d8a59b068b57881",
+     "70ac08d1-53fc-4ceb-9c22-3a3a2c70e9fa": "b2b096bd2c78e528d9c80058777a54e070a64acd5eada9d8696713c5b61d56c4",
+     "a4060165-3a0c-404f-926c-83901088b67c": "71258f2aab994338cfc0611d1a2ec820930575ab534f7a1295f9fdb63fff6f9e",
+     "e8717aa8-2521-453f-bf16-fbb9a16eea39": "abcfcd96831c5cb3ff71aa395c90d4ed19d0a6905452ea35d6e062d496a2cffd"
+    },
+    "first_change_seen": "2026-12-12T20:40:43+00:00",
+    "key": "L4:cross_check:componentes-tarifarias",
+    "dataset": "componentes-tarifarias",
+    "outcome": "remediated_observed",
+    "at": "2026-12-13T19:52:20+00:00"
    }
   ]
  },
@@ -606,30 +610,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-12T05:44:29.306680+00:00",
+   "generated_at": "2026-12-13T13:10:43.879961+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/layer4.json",
      "commit": {
-      "sha": "fa388caf13016f9d98cc3b2a841a15b37bd54124",
-      "date": "2026-12-12T05:44:29Z"
+      "sha": "3ab9d66f0fc8b276cb26193b0df5b4ce72b277b5",
+      "date": "2026-12-13T13:10:44Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "f2210f535af98aef2c29202face0b030c613a165",
-      "date": "2026-12-12T18:42:03Z"
+      "sha": "d6a90babed444603bf81bb88de2e351d5f74d8fc",
+      "date": "2026-12-13T18:09:36Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/data/hash_store.json",
      "commit": {
-      "sha": "fa388caf13016f9d98cc3b2a841a15b37bd54124",
-      "date": "2026-12-12T05:44:29Z"
+      "sha": "3ab9d66f0fc8b276cb26193b0df5b4ce72b277b5",
+      "date": "2026-12-13T13:10:44Z"
      }
     }
    ],
@@ -681,19 +685,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-12T20:40:43+00:00",
+ "generated_at": "2026-12-13T19:52:20+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-aneel",
-  "commit": "0f0672db4418c678cd5f7ae201fc5396deea578b",
-  "run_id": "49023672566"
+  "commit": "df67715a82edcedaa6f1e0a1eea7e1881fb361d6",
+  "run_id": "49155917929"
  },
  "ficha": {
-  "id": "sha256:00bd86e9845942882c02187b5e9324a6fb3ebb0e316593114634eaa47fe351e1",
+  "id": "sha256:9a990e473542e1c1b77e8d173519e18e4b463b85967f3132035dee2e29f91b32",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=componentes-tarifarias",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-aneel/main/docs/data/fichas/componentes-tarifarias.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'componentes-tarifarias' (ANEEL), 2026-12-12, sha256:00bd86e984594288…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=componentes-tarifarias",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'componentes-tarifarias' (ANEEL), 2026-12-12, sha256:00bd86e984594288…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=componentes-tarifarias"
+   "en": "5L-TEP Layer 5 record of 'componentes-tarifarias' (ANEEL), 2026-12-13, sha256:9a990e473542e1c1…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=componentes-tarifarias",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'componentes-tarifarias' (ANEEL), 2026-12-13, sha256:9a990e473542e1c1…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=componentes-tarifarias"
   }
  }
 }
