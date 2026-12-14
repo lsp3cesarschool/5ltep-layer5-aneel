@@ -4,7 +4,7 @@
   "title": "Interrupções de Energia Elétrica nas Redes de Distribuição",
   "id": "ccb25653-f07b-4f28-84c2-62a89d1f5a56",
   "resources": 22,
-  "last_change": "2026-12-13T13:10:22+00:00",
+  "last_change": "2026-12-14T07:41:05+00:00",
   "last_type": "NOT_FINGERPRINTED",
   "entity": "https://dadosabertos.aneel.gov.br/dataset/ccb25653-f07b-4f28-84c2-62a89d1f5a56#368fd87c8b78",
   "portal_page": "https://dadosabertos.aneel.gov.br/dataset/interrupcoes-de-energia-eletrica-nas-redes-de-distribuicao"
@@ -12,10 +12,8 @@
  "qs": {
   "kind": "none",
   "factor": 1.0,
-  "coverage": 0.2,
-  "valid_layers": [
-   "L4"
-  ],
+  "coverage": 0,
+  "valid_layers": [],
   "integrity": [],
   "band": null
  },
@@ -53,20 +51,36 @@
    "signals": []
   },
   "L4": {
-   "status": "valid",
-   "reason": null,
+   "status": "expired",
+   "reason": "summary_too_old",
    "rate": 1.0,
-   "evaluated_at": "2026-12-13T13:10:22+00:00",
-   "current": true,
+   "evaluated_at": "2026-12-14T07:41:05+00:00",
+   "current": null,
    "facts": {
-    "observations": 8,
+    "observations": 9,
     "critical_in_window": 0,
     "entity": "https://dadosabertos.aneel.gov.br/dataset/ccb25653-f07b-4f28-84c2-62a89d1f5a56#368fd87c8b78"
    },
-   "signals": []
+   "signals": [
+    {
+     "key": "L4:cross_check:interrupcoes-de-energia-eletrica-nas-redes-de-distribuicao",
+     "count": 1,
+     "en": "unreconciled divergence in the independent cross-check",
+     "pt": "divergência não reconciliada no cross-check independente"
+    }
+   ]
   }
  },
  "findings": [
+  {
+   "layer": "L4",
+   "kind": "signal",
+   "key": "L4:cross_check:interrupcoes-de-energia-eletrica-nas-redes-de-distribuicao",
+   "count": 1,
+   "when": null,
+   "en": "unreconciled divergence in the independent cross-check",
+   "pt": "divergência não reconciliada no cross-check independente"
+  },
   {
    "layer": "L4",
    "kind": "scope",
@@ -92,7 +106,30 @@
   }
  ],
  "outcomes": {
-  "open": [],
+  "open": [
+   {
+    "key": "L4:cross_check:interrupcoes-de-energia-eletrica-nas-redes-de-distribuicao",
+    "layer": "L4",
+    "first_reported": "2026-12-14T22:24:57+00:00",
+    "count": 1,
+    "evaluated_at": "2026-12-14T07:41:05+00:00",
+    "status": "reported",
+    "en": "unreconciled divergence in the independent cross-check",
+    "pt": "divergência não reconciliada no cross-check independente",
+    "digests": {
+     "246e926b-a686-42fc-b55f-32e4046834de": "cfe6af9635c9a56f8fa2f984645bb6956bc565a9140d611c9402520224199d67",
+     "8fcce0f2-4ea2-42ea-b7ac-00fd8feab03c": "939b6e89d0888c0ed7f891216232fee493a59f4c49b1601e1eff64e995a0c24b",
+     "965d2abb-91fe-4fab-b463-8c84f2e02188": "a55ff4926291a9338cb7dabf36a3b0d44f297a8be7f7885959840102ff8e71bd",
+     "58201617-8364-4e7f-975d-21f8b8c7436f": "a74b2c57a5959e8473b31f63ee426a89f132c80e524ec47e8f8d171c5a58e6f9",
+     "42d778de-4a10-4b54-a00a-87c8ff35db6f": "187eff8e07128b478f8a71e62f5e81760b36a26900073851720bebf2041c5d59",
+     "7d081751-3f4c-4ede-96b5-1bf2e46b61ca": "7bc4af2ef14e194783169ac7b9eecd29f06ce9cadea42e393a0c0c0fb50446c5",
+     "cce72c2b-a4cb-4b98-818f-3ac56bbf2a78": "668e6e317e448ea08912a1bf57e5bd16ddbc5a83ab8d448ba32cc628454df9a3",
+     "cc091bb8-b308-46b2-98ec-c2fd58e7194b": "ffc1b1009624416043f5c9abcd246f37a984469349b44288b29e63119f3983f4",
+     "1aa6ad85-05b8-4471-9ca4-316566214ba9": "205b1163073f0968089f620f9c3899fcbdf4a294674be193c0f84ee4119f44a2",
+     "33a21bd6-4893-42fc-bc05-888154f7511e": "87dd5be92a0752bedfffaa80090022182db359538b2fd0518c26537a26576e4d"
+    }
+   }
+  ],
   "closed": []
  },
  "sources": {
@@ -163,30 +200,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-13T13:10:43.879961+00:00",
+   "generated_at": "2026-12-14T07:41:25.335379+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/layer4.json",
      "commit": {
-      "sha": "3ab9d66f0fc8b276cb26193b0df5b4ce72b277b5",
-      "date": "2026-12-13T13:10:44Z"
+      "sha": "62dd5ae9d7112032a045b9df6821c4a2b4212919",
+      "date": "2026-12-14T07:41:25Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "d6a90babed444603bf81bb88de2e351d5f74d8fc",
-      "date": "2026-12-13T18:09:36Z"
+      "sha": "5fa0b8fd0e2fcb4177bae10a50c51adb872d9b3a",
+      "date": "2026-12-14T19:50:57Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/data/hash_store.json",
      "commit": {
-      "sha": "3ab9d66f0fc8b276cb26193b0df5b4ce72b277b5",
-      "date": "2026-12-13T13:10:44Z"
+      "sha": "62dd5ae9d7112032a045b9df6821c4a2b4212919",
+      "date": "2026-12-14T07:41:25Z"
      }
     }
    ],
@@ -238,19 +275,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-13T19:52:20+00:00",
+ "generated_at": "2026-12-14T22:24:57+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-aneel",
-  "commit": "df67715a82edcedaa6f1e0a1eea7e1881fb361d6",
-  "run_id": "49155917929"
+  "commit": "31eae721fd9ef838594959714c45fc4541adebe4",
+  "run_id": "49408265128"
  },
  "ficha": {
-  "id": "sha256:27c8ae013353e2f839601b6c2face5263ee899b5646a6e62b94b220c7053e93f",
+  "id": "sha256:5e5a81bfb4ee17a0dbe9f1f3212112e6e82ea6489f4fa75f78bb82af062ee85c",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=interrupcoes-de-energia-eletrica-nas-redes-de-distribuicao",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-aneel/main/docs/data/fichas/interrupcoes-de-energia-eletrica-nas-redes-de-distribuicao.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'interrupcoes-de-energia-eletrica-nas-redes-de-distribuicao' (ANEEL), 2026-12-13, sha256:27c8ae013353e2f8…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=interrupcoes-de-energia-eletrica-nas-redes-de-distribuicao",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'interrupcoes-de-energia-eletrica-nas-redes-de-distribuicao' (ANEEL), 2026-12-13, sha256:27c8ae013353e2f8…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=interrupcoes-de-energia-eletrica-nas-redes-de-distribuicao"
+   "en": "5L-TEP Layer 5 record of 'interrupcoes-de-energia-eletrica-nas-redes-de-distribuicao' (ANEEL), 2026-12-14, sha256:5e5a81bfb4ee17a0…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=interrupcoes-de-energia-eletrica-nas-redes-de-distribuicao",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'interrupcoes-de-energia-eletrica-nas-redes-de-distribuicao' (ANEEL), 2026-12-14, sha256:5e5a81bfb4ee17a0…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=interrupcoes-de-energia-eletrica-nas-redes-de-distribuicao"
   }
  }
 }

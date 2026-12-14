@@ -4,7 +4,7 @@
   "title": "Projetos de Eficiência Energética",
   "id": "f9336ee6-7562-4c92-880a-d7217df6cc94",
   "resources": 6,
-  "last_change": "2026-12-12T21:57:45+00:00",
+  "last_change": "2026-12-14T07:41:05+00:00",
   "last_type": "NOT_FINGERPRINTED",
   "entity": "https://dadosabertos.aneel.gov.br/dataset/f9336ee6-7562-4c92-880a-d7217df6cc94#c8a19676cf0f",
   "portal_page": "https://dadosabertos.aneel.gov.br/dataset/projetos-de-eficiencia-energetica"
@@ -12,10 +12,8 @@
  "qs": {
   "kind": "none",
   "factor": 1.0,
-  "coverage": 0.2,
-  "valid_layers": [
-   "L4"
-  ],
+  "coverage": 0,
+  "valid_layers": [],
   "integrity": [],
   "band": null
  },
@@ -53,13 +51,13 @@
    "signals": []
   },
   "L4": {
-   "status": "valid",
-   "reason": null,
+   "status": "expired",
+   "reason": "summary_too_old",
    "rate": 1.0,
-   "evaluated_at": "2026-12-13T13:10:22+00:00",
-   "current": true,
+   "evaluated_at": "2026-12-14T07:41:05+00:00",
+   "current": null,
    "facts": {
-    "observations": 8,
+    "observations": 9,
     "critical_in_window": 0,
     "entity": "https://dadosabertos.aneel.gov.br/dataset/f9336ee6-7562-4c92-880a-d7217df6cc94#c8a19676cf0f"
    },
@@ -156,30 +154,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-13T13:10:43.879961+00:00",
+   "generated_at": "2026-12-14T07:41:25.335379+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/layer4.json",
      "commit": {
-      "sha": "3ab9d66f0fc8b276cb26193b0df5b4ce72b277b5",
-      "date": "2026-12-13T13:10:44Z"
+      "sha": "62dd5ae9d7112032a045b9df6821c4a2b4212919",
+      "date": "2026-12-14T07:41:25Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "d6a90babed444603bf81bb88de2e351d5f74d8fc",
-      "date": "2026-12-13T18:09:36Z"
+      "sha": "5fa0b8fd0e2fcb4177bae10a50c51adb872d9b3a",
+      "date": "2026-12-14T19:50:57Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/data/hash_store.json",
      "commit": {
-      "sha": "3ab9d66f0fc8b276cb26193b0df5b4ce72b277b5",
-      "date": "2026-12-13T13:10:44Z"
+      "sha": "62dd5ae9d7112032a045b9df6821c4a2b4212919",
+      "date": "2026-12-14T07:41:25Z"
      }
     }
    ],
@@ -231,19 +229,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-13T19:52:20+00:00",
+ "generated_at": "2026-12-14T22:24:57+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-aneel",
-  "commit": "df67715a82edcedaa6f1e0a1eea7e1881fb361d6",
-  "run_id": "49155917929"
+  "commit": "31eae721fd9ef838594959714c45fc4541adebe4",
+  "run_id": "49408265128"
  },
  "ficha": {
-  "id": "sha256:8eb3d068c3df8b05b6fe1182cc3a424aedf536308f8090ec160184e74f8e9b4d",
+  "id": "sha256:bb37374be27d91d97b6a0346fae2b05d3aeb5af99c5e01a63ccff69d5e7fcd71",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=projetos-de-eficiencia-energetica",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-aneel/main/docs/data/fichas/projetos-de-eficiencia-energetica.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'projetos-de-eficiencia-energetica' (ANEEL), 2026-12-13, sha256:8eb3d068c3df8b05…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=projetos-de-eficiencia-energetica",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'projetos-de-eficiencia-energetica' (ANEEL), 2026-12-13, sha256:8eb3d068c3df8b05…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=projetos-de-eficiencia-energetica"
+   "en": "5L-TEP Layer 5 record of 'projetos-de-eficiencia-energetica' (ANEEL), 2026-12-14, sha256:bb37374be27d91d9…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=projetos-de-eficiencia-energetica",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'projetos-de-eficiencia-energetica' (ANEEL), 2026-12-14, sha256:bb37374be27d91d9…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=projetos-de-eficiencia-energetica"
   }
  }
 }

@@ -12,10 +12,8 @@
  "qs": {
   "kind": "none",
   "factor": 1.0,
-  "coverage": 0.2,
-  "valid_layers": [
-   "L4"
-  ],
+  "coverage": 0,
+  "valid_layers": [],
   "integrity": [],
   "band": null
  },
@@ -60,13 +58,13 @@
    "signals": []
   },
   "L4": {
-   "status": "valid",
-   "reason": null,
+   "status": "expired",
+   "reason": "summary_too_old",
    "rate": 1.0,
-   "evaluated_at": "2026-12-13T13:10:22+00:00",
-   "current": true,
+   "evaluated_at": "2026-12-14T07:41:05+00:00",
+   "current": null,
    "facts": {
-    "observations": 8,
+    "observations": 9,
     "critical_in_window": 0,
     "entity": "https://dadosabertos.aneel.gov.br/dataset/65e3b443-aadf-4d7c-bc61-827101cca4a7#fa6b3ddaac24"
    },
@@ -188,30 +186,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-13T13:10:43.879961+00:00",
+   "generated_at": "2026-12-14T07:41:25.335379+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/layer4.json",
      "commit": {
-      "sha": "3ab9d66f0fc8b276cb26193b0df5b4ce72b277b5",
-      "date": "2026-12-13T13:10:44Z"
+      "sha": "62dd5ae9d7112032a045b9df6821c4a2b4212919",
+      "date": "2026-12-14T07:41:25Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "d6a90babed444603bf81bb88de2e351d5f74d8fc",
-      "date": "2026-12-13T18:09:36Z"
+      "sha": "5fa0b8fd0e2fcb4177bae10a50c51adb872d9b3a",
+      "date": "2026-12-14T19:50:57Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/data/hash_store.json",
      "commit": {
-      "sha": "3ab9d66f0fc8b276cb26193b0df5b4ce72b277b5",
-      "date": "2026-12-13T13:10:44Z"
+      "sha": "62dd5ae9d7112032a045b9df6821c4a2b4212919",
+      "date": "2026-12-14T07:41:25Z"
      }
     }
    ],
@@ -263,19 +261,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-13T19:52:20+00:00",
+ "generated_at": "2026-12-14T22:24:57+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-aneel",
-  "commit": "df67715a82edcedaa6f1e0a1eea7e1881fb361d6",
-  "run_id": "49155917929"
+  "commit": "31eae721fd9ef838594959714c45fc4541adebe4",
+  "run_id": "49408265128"
  },
  "ficha": {
-  "id": "sha256:61a459e12d9ffb828356d3313d2022635af14609e555375513f4b5de728621ac",
+  "id": "sha256:c5667ac69c5a1454194490bee3574dbc8a5ddd57a5e7c2dab216172c08568d78",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=seguranca-do-trabalho-e-das-instalacoes",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-aneel/main/docs/data/fichas/seguranca-do-trabalho-e-das-instalacoes.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'seguranca-do-trabalho-e-das-instalacoes' (ANEEL), 2026-12-13, sha256:61a459e12d9ffb82…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=seguranca-do-trabalho-e-das-instalacoes",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'seguranca-do-trabalho-e-das-instalacoes' (ANEEL), 2026-12-13, sha256:61a459e12d9ffb82…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=seguranca-do-trabalho-e-das-instalacoes"
+   "en": "5L-TEP Layer 5 record of 'seguranca-do-trabalho-e-das-instalacoes' (ANEEL), 2026-12-14, sha256:c5667ac69c5a1454…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=seguranca-do-trabalho-e-das-instalacoes",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'seguranca-do-trabalho-e-das-instalacoes' (ANEEL), 2026-12-14, sha256:c5667ac69c5a1454…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=seguranca-do-trabalho-e-das-instalacoes"
   }
  }
 }

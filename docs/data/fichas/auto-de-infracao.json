@@ -12,19 +12,19 @@
  "qs": {
   "kind": "partial",
   "factor": 1.0,
-  "coverage": 0.7,
+  "coverage": 0.5,
   "valid_layers": [
    "L2",
-   "L3",
-   "L4"
+   "L3"
   ],
   "integrity": [],
-  "low": 0.6911724593716143,
-  "high": 0.9911724593716142,
+  "low": 0.49117245937161436,
+  "high": 0.9911724593716144,
   "band": "undetermined",
   "eligible": false,
   "missing_layers": [
-   "L1"
+   "L1",
+   "L4"
   ]
  },
  "layers": {
@@ -99,17 +99,24 @@
    ]
   },
   "L4": {
-   "status": "valid",
-   "reason": null,
+   "status": "expired",
+   "reason": "summary_too_old",
    "rate": 1.0,
-   "evaluated_at": "2026-12-13T13:10:22+00:00",
-   "current": true,
+   "evaluated_at": "2026-12-14T07:41:05+00:00",
+   "current": null,
    "facts": {
-    "observations": 8,
+    "observations": 9,
     "critical_in_window": 0,
     "entity": "https://dadosabertos.aneel.gov.br/dataset/4d690c9d-8158-4b04-ae44-7d3de8616271#afa93920275a"
    },
-   "signals": []
+   "signals": [
+    {
+     "key": "L4:cross_check:auto-de-infracao",
+     "count": 1,
+     "en": "unreconciled divergence in the independent cross-check",
+     "pt": "divergência não reconciliada no cross-check independente"
+    }
+   ]
   }
  },
  "findings": [
@@ -139,6 +146,15 @@
    "when": null,
    "en": "1 anomaly flag(s) in the window ['2025-11', '2026-10']",
    "pt": "1 anomalia(s) sinalizada(s) na janela ['2025-11', '2026-10']"
+  },
+  {
+   "layer": "L4",
+   "kind": "signal",
+   "key": "L4:cross_check:auto-de-infracao",
+   "count": 1,
+   "when": null,
+   "en": "unreconciled divergence in the independent cross-check",
+   "pt": "divergência não reconciliada no cross-check independente"
   },
   {
    "layer": "L4",
@@ -224,6 +240,19 @@
      "f221158a-93a3-423f-b794-4312b6985a24": "510743a8b9121d3b7efc52ca84a123efe237b273ce0a81b61a7732b1a15f861b"
     },
     "first_change_seen": "2026-12-10T20:47:45+00:00"
+   },
+   {
+    "key": "L4:cross_check:auto-de-infracao",
+    "layer": "L4",
+    "first_reported": "2026-12-14T22:24:57+00:00",
+    "count": 1,
+    "evaluated_at": "2026-12-14T07:41:05+00:00",
+    "status": "reported",
+    "en": "unreconciled divergence in the independent cross-check",
+    "pt": "divergência não reconciliada no cross-check independente",
+    "digests": {
+     "f221158a-93a3-423f-b794-4312b6985a24": "510743a8b9121d3b7efc52ca84a123efe237b273ce0a81b61a7732b1a15f861b"
+    }
    }
   ],
   "closed": [
@@ -416,30 +445,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-13T13:10:43.879961+00:00",
+   "generated_at": "2026-12-14T07:41:25.335379+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/layer4.json",
      "commit": {
-      "sha": "3ab9d66f0fc8b276cb26193b0df5b4ce72b277b5",
-      "date": "2026-12-13T13:10:44Z"
+      "sha": "62dd5ae9d7112032a045b9df6821c4a2b4212919",
+      "date": "2026-12-14T07:41:25Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "d6a90babed444603bf81bb88de2e351d5f74d8fc",
-      "date": "2026-12-13T18:09:36Z"
+      "sha": "5fa0b8fd0e2fcb4177bae10a50c51adb872d9b3a",
+      "date": "2026-12-14T19:50:57Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/data/hash_store.json",
      "commit": {
-      "sha": "3ab9d66f0fc8b276cb26193b0df5b4ce72b277b5",
-      "date": "2026-12-13T13:10:44Z"
+      "sha": "62dd5ae9d7112032a045b9df6821c4a2b4212919",
+      "date": "2026-12-14T07:41:25Z"
      }
     }
    ],
@@ -491,19 +520,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-13T19:52:20+00:00",
+ "generated_at": "2026-12-14T22:24:57+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-aneel",
-  "commit": "df67715a82edcedaa6f1e0a1eea7e1881fb361d6",
-  "run_id": "49155917929"
+  "commit": "31eae721fd9ef838594959714c45fc4541adebe4",
+  "run_id": "49408265128"
  },
  "ficha": {
-  "id": "sha256:7a95629915f0d2cdd44d59493b74e94a843f0a88013a23ef291b6710ee9c7888",
+  "id": "sha256:8a91e9418f83e0d71baea197f1abb7466cc10dcb77c4d4acf3179f162b08b2c2",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=auto-de-infracao",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-aneel/main/docs/data/fichas/auto-de-infracao.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'auto-de-infracao' (ANEEL), 2026-12-13, sha256:7a95629915f0d2cd…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=auto-de-infracao",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'auto-de-infracao' (ANEEL), 2026-12-13, sha256:7a95629915f0d2cd…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=auto-de-infracao"
+   "en": "5L-TEP Layer 5 record of 'auto-de-infracao' (ANEEL), 2026-12-14, sha256:8a91e9418f83e0d7…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=auto-de-infracao",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'auto-de-infracao' (ANEEL), 2026-12-14, sha256:8a91e9418f83e0d7…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=auto-de-infracao"
   }
  }
 }

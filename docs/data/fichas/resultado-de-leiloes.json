@@ -4,7 +4,7 @@
   "title": "Resultado de leilões de geração e transmissão de energia elétrica",
   "id": "593537c6-9e0e-4ed9-817a-2c5d5de05147",
   "resources": 4,
-  "last_change": "2026-12-13T13:10:22+00:00",
+  "last_change": "2026-12-14T07:41:05+00:00",
   "last_type": "NOT_FINGERPRINTED",
   "entity": "https://dadosabertos.aneel.gov.br/dataset/593537c6-9e0e-4ed9-817a-2c5d5de05147#3c66a847808a",
   "portal_page": "https://dadosabertos.aneel.gov.br/dataset/resultado-de-leiloes"
@@ -12,19 +12,19 @@
  "qs": {
   "kind": "partial",
   "factor": 1.0,
-  "coverage": 0.5,
+  "coverage": 0.3,
   "valid_layers": [
-   "L2",
-   "L4"
+   "L2"
   ],
   "integrity": [],
-  "low": 0.5,
+  "low": 0.3,
   "high": 1.0,
   "band": "undetermined",
   "eligible": false,
   "missing_layers": [
    "L1",
-   "L3"
+   "L3",
+   "L4"
   ]
  },
  "layers": {
@@ -69,13 +69,13 @@
    "signals": []
   },
   "L4": {
-   "status": "valid",
-   "reason": null,
+   "status": "expired",
+   "reason": "summary_too_old",
    "rate": 1.0,
-   "evaluated_at": "2026-12-13T13:10:22+00:00",
-   "current": true,
+   "evaluated_at": "2026-12-14T07:41:05+00:00",
+   "current": null,
    "facts": {
-    "observations": 8,
+    "observations": 9,
     "critical_in_window": 0,
     "entity": "https://dadosabertos.aneel.gov.br/dataset/593537c6-9e0e-4ed9-817a-2c5d5de05147#3c66a847808a"
    },
@@ -172,30 +172,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-13T13:10:43.879961+00:00",
+   "generated_at": "2026-12-14T07:41:25.335379+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/layer4.json",
      "commit": {
-      "sha": "3ab9d66f0fc8b276cb26193b0df5b4ce72b277b5",
-      "date": "2026-12-13T13:10:44Z"
+      "sha": "62dd5ae9d7112032a045b9df6821c4a2b4212919",
+      "date": "2026-12-14T07:41:25Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "d6a90babed444603bf81bb88de2e351d5f74d8fc",
-      "date": "2026-12-13T18:09:36Z"
+      "sha": "5fa0b8fd0e2fcb4177bae10a50c51adb872d9b3a",
+      "date": "2026-12-14T19:50:57Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/data/hash_store.json",
      "commit": {
-      "sha": "3ab9d66f0fc8b276cb26193b0df5b4ce72b277b5",
-      "date": "2026-12-13T13:10:44Z"
+      "sha": "62dd5ae9d7112032a045b9df6821c4a2b4212919",
+      "date": "2026-12-14T07:41:25Z"
      }
     }
    ],
@@ -247,19 +247,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-13T19:52:20+00:00",
+ "generated_at": "2026-12-14T22:24:57+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-aneel",
-  "commit": "df67715a82edcedaa6f1e0a1eea7e1881fb361d6",
-  "run_id": "49155917929"
+  "commit": "31eae721fd9ef838594959714c45fc4541adebe4",
+  "run_id": "49408265128"
  },
  "ficha": {
-  "id": "sha256:33147eb99f2c6985d76321fad16119d5780b2fb22036a2038eb5bf989cecd574",
+  "id": "sha256:0f07a4627dd385760481906d53c3cbe4c8ba9ffdc1e013c587692f200bd35351",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=resultado-de-leiloes",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-aneel/main/docs/data/fichas/resultado-de-leiloes.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'resultado-de-leiloes' (ANEEL), 2026-12-13, sha256:33147eb99f2c6985…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=resultado-de-leiloes",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'resultado-de-leiloes' (ANEEL), 2026-12-13, sha256:33147eb99f2c6985…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=resultado-de-leiloes"
+   "en": "5L-TEP Layer 5 record of 'resultado-de-leiloes' (ANEEL), 2026-12-14, sha256:0f07a4627dd38576…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=resultado-de-leiloes",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'resultado-de-leiloes' (ANEEL), 2026-12-14, sha256:0f07a4627dd38576…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=resultado-de-leiloes"
   }
  }
 }
