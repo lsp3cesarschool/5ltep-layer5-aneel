@@ -4,27 +4,27 @@
   "title": "SAMP - Sistema de Acompanhamento de Informações de Mercado para Regulação Econômica",
   "id": "3e153db4-a503-4093-88be-75d31b002dcf",
   "resources": 49,
-  "last_change": "2026-12-15T09:58:26+00:00",
-  "last_type": "CONTENT_MOD",
+  "last_change": "2026-12-16T05:51:33+00:00",
+  "last_type": "NOT_FINGERPRINTED",
   "entity": "https://dadosabertos.aneel.gov.br/dataset/3e153db4-a503-4093-88be-75d31b002dcf#fc9a0267796f",
   "portal_page": "https://dadosabertos.aneel.gov.br/dataset/samp"
  },
  "qs": {
   "kind": "partial",
   "factor": 1.0,
-  "coverage": 0.3,
+  "coverage": 0.5,
   "valid_layers": [
-   "L1"
+   "L1",
+   "L4"
   ],
   "integrity": [],
-  "low": 0.3,
+  "low": 0.5,
   "high": 1.0,
   "band": "undetermined",
   "eligible": false,
   "missing_layers": [
    "L2",
-   "L3",
-   "L4"
+   "L3"
   ]
  },
  "layers": {
@@ -61,13 +61,13 @@
    "signals": []
   },
   "L4": {
-   "status": "expired",
-   "reason": "summary_too_old",
+   "status": "valid",
+   "reason": null,
    "rate": 1.0,
-   "evaluated_at": "2026-12-15T09:58:26+00:00",
-   "current": null,
+   "evaluated_at": "2026-12-16T05:51:33+00:00",
+   "current": true,
    "facts": {
-    "observations": 10,
+    "observations": 11,
     "critical_in_window": 0,
     "entity": "https://dadosabertos.aneel.gov.br/dataset/3e153db4-a503-4093-88be-75d31b002dcf#fc9a0267796f"
    },
@@ -221,14 +221,14 @@
   "L2": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-09T18:09:46+00:00",
+   "generated_at": "2026-12-16T15:33:58+00:00",
    "files": [
     {
      "path": "docs/data/layer2.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer2-aneel/main/docs/data/layer2.json",
      "commit": {
-      "sha": "5a3561ceabde68487ca500c8f6b07f69583f965a",
-      "date": "2026-12-09T18:10:02Z"
+      "sha": "10088e6da0a506515c31ba74781f29a1b74c459d",
+      "date": "2026-12-16T15:34:17Z"
      }
     }
    ],
@@ -261,30 +261,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-15T09:58:51.978848+00:00",
+   "generated_at": "2026-12-16T05:52:06.177274+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/layer4.json",
      "commit": {
-      "sha": "e7d0f7721f09a1f2f28e3a5a5c6378095a5159ed",
-      "date": "2026-12-15T09:58:52Z"
+      "sha": "42b15e1206fb3f60ef43b0636fa32878e93631b3",
+      "date": "2026-12-16T05:52:06Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "fb3997e6d1f0d2391d42ceec0a50d33a4278b65c",
-      "date": "2026-12-15T23:34:42Z"
+      "sha": "e7236366461d4efcca5348690ba696337bfdbe86",
+      "date": "2026-12-16T14:46:08Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/data/hash_store.json",
      "commit": {
-      "sha": "e7d0f7721f09a1f2f28e3a5a5c6378095a5159ed",
-      "date": "2026-12-15T09:58:52Z"
+      "sha": "42b15e1206fb3f60ef43b0636fa32878e93631b3",
+      "date": "2026-12-16T05:52:06Z"
      }
     }
    ],
@@ -336,19 +336,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-16T01:04:49+00:00",
+ "generated_at": "2026-12-16T15:55:48+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-aneel",
-  "commit": "2153b7e082683d37a77689756f9adf7108bf04b2",
-  "run_id": "49689403852"
+  "commit": "d3bdd3e1ff4b92998d073acac09a77c6aa2cae0b",
+  "run_id": "49839095101"
  },
  "ficha": {
-  "id": "sha256:edae126e31f492013dcb54b39d9d29a566e710ecd5f12996bce53438ada32488",
+  "id": "sha256:626c67e344edb74e0f60cd0e7cde4e4e0b1a0f606c08bae450e4a0de7fcc37bc",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=samp",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-aneel/main/docs/data/fichas/samp.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'samp' (ANEEL), 2026-12-16, sha256:edae126e31f49201…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=samp",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'samp' (ANEEL), 2026-12-16, sha256:edae126e31f49201…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=samp"
+   "en": "5L-TEP Layer 5 record of 'samp' (ANEEL), 2026-12-16, sha256:626c67e344edb74e…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=samp",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'samp' (ANEEL), 2026-12-16, sha256:626c67e344edb74e…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=samp"
   }
  }
 }

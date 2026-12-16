@@ -4,7 +4,7 @@
   "title": "BPR - Banco de Preços de Referência (linha de transmissão)",
   "id": "00e8b187-87a7-4100-8ee8-4ac200f9ee45",
   "resources": 50,
-  "last_change": "2026-12-15T09:58:26+00:00",
+  "last_change": "2026-12-16T05:51:33+00:00",
   "last_type": "NOT_FINGERPRINTED",
   "entity": "https://dadosabertos.aneel.gov.br/dataset/00e8b187-87a7-4100-8ee8-4ac200f9ee45#e9bdaad7e45f",
   "portal_page": "https://dadosabertos.aneel.gov.br/dataset/bpr-banco-de-precos-de-referencia-linha-de-transmissao"
@@ -12,8 +12,10 @@
  "qs": {
   "kind": "none",
   "factor": 1.0,
-  "coverage": 0,
-  "valid_layers": [],
+  "coverage": 0.2,
+  "valid_layers": [
+   "L4"
+  ],
   "integrity": [],
   "band": null
  },
@@ -51,13 +53,13 @@
    "signals": []
   },
   "L4": {
-   "status": "expired",
-   "reason": "summary_too_old",
+   "status": "valid",
+   "reason": null,
    "rate": 1.0,
-   "evaluated_at": "2026-12-15T09:58:26+00:00",
-   "current": null,
+   "evaluated_at": "2026-12-16T05:51:33+00:00",
+   "current": true,
    "facts": {
-    "observations": 10,
+    "observations": 11,
     "critical_in_window": 0,
     "entity": "https://dadosabertos.aneel.gov.br/dataset/00e8b187-87a7-4100-8ee8-4ac200f9ee45#e9bdaad7e45f"
    },
@@ -114,14 +116,14 @@
   "L2": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-09T18:09:46+00:00",
+   "generated_at": "2026-12-16T15:33:58+00:00",
    "files": [
     {
      "path": "docs/data/layer2.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer2-aneel/main/docs/data/layer2.json",
      "commit": {
-      "sha": "5a3561ceabde68487ca500c8f6b07f69583f965a",
-      "date": "2026-12-09T18:10:02Z"
+      "sha": "10088e6da0a506515c31ba74781f29a1b74c459d",
+      "date": "2026-12-16T15:34:17Z"
      }
     }
    ],
@@ -154,30 +156,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-15T09:58:51.978848+00:00",
+   "generated_at": "2026-12-16T05:52:06.177274+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/layer4.json",
      "commit": {
-      "sha": "e7d0f7721f09a1f2f28e3a5a5c6378095a5159ed",
-      "date": "2026-12-15T09:58:52Z"
+      "sha": "42b15e1206fb3f60ef43b0636fa32878e93631b3",
+      "date": "2026-12-16T05:52:06Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "fb3997e6d1f0d2391d42ceec0a50d33a4278b65c",
-      "date": "2026-12-15T23:34:42Z"
+      "sha": "e7236366461d4efcca5348690ba696337bfdbe86",
+      "date": "2026-12-16T14:46:08Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/data/hash_store.json",
      "commit": {
-      "sha": "e7d0f7721f09a1f2f28e3a5a5c6378095a5159ed",
-      "date": "2026-12-15T09:58:52Z"
+      "sha": "42b15e1206fb3f60ef43b0636fa32878e93631b3",
+      "date": "2026-12-16T05:52:06Z"
      }
     }
    ],
@@ -229,19 +231,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-16T01:04:49+00:00",
+ "generated_at": "2026-12-16T15:55:48+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-aneel",
-  "commit": "2153b7e082683d37a77689756f9adf7108bf04b2",
-  "run_id": "49689403852"
+  "commit": "d3bdd3e1ff4b92998d073acac09a77c6aa2cae0b",
+  "run_id": "49839095101"
  },
  "ficha": {
-  "id": "sha256:23fea4214a49861e4427b46775f57df9362ee54b9d4a24f023a6982dccb109b2",
+  "id": "sha256:351291ede7a4dd1850b4020efdb14b5d6e85df8d54c0e54d27b9ff8006173c48",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=bpr-banco-de-precos-de-referencia-linha-de-transmissao",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-aneel/main/docs/data/fichas/bpr-banco-de-precos-de-referencia-linha-de-transmissao.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'bpr-banco-de-precos-de-referencia-linha-de-transmissao' (ANEEL), 2026-12-16, sha256:23fea4214a49861e…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=bpr-banco-de-precos-de-referencia-linha-de-transmissao",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'bpr-banco-de-precos-de-referencia-linha-de-transmissao' (ANEEL), 2026-12-16, sha256:23fea4214a49861e…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=bpr-banco-de-precos-de-referencia-linha-de-transmissao"
+   "en": "5L-TEP Layer 5 record of 'bpr-banco-de-precos-de-referencia-linha-de-transmissao' (ANEEL), 2026-12-16, sha256:351291ede7a4dd18…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=bpr-banco-de-precos-de-referencia-linha-de-transmissao",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'bpr-banco-de-precos-de-referencia-linha-de-transmissao' (ANEEL), 2026-12-16, sha256:351291ede7a4dd18…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=bpr-banco-de-precos-de-referencia-linha-de-transmissao"
   }
  }
 }
