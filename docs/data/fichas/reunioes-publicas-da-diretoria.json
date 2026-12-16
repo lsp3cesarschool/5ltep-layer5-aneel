@@ -4,26 +4,36 @@
   "title": "Reuniões Públicas da Diretoria",
   "id": "43dd358f-0ee2-4eb5-80f6-73461bd7d2d1",
   "resources": 4,
-  "last_change": "2026-12-12T05:44:06+00:00",
+  "last_change": "2026-12-15T09:58:26+00:00",
   "last_type": "NOT_FINGERPRINTED",
   "entity": "https://dadosabertos.aneel.gov.br/dataset/43dd358f-0ee2-4eb5-80f6-73461bd7d2d1#aaffa1299ff6",
   "portal_page": "https://dadosabertos.aneel.gov.br/dataset/reunioes-publicas-da-diretoria"
  },
  "qs": {
-  "kind": "none",
+  "kind": "partial",
   "factor": 1.0,
-  "coverage": 0,
-  "valid_layers": [],
+  "coverage": 0.3,
+  "valid_layers": [
+   "L1"
+  ],
   "integrity": [],
-  "band": null
+  "low": 0.3,
+  "high": 1.0,
+  "band": "undetermined",
+  "eligible": false,
+  "missing_layers": [
+   "L2",
+   "L3",
+   "L4"
+  ]
  },
  "layers": {
   "L1": {
-   "status": "expired",
-   "reason": "summary_too_old",
+   "status": "valid",
+   "reason": null,
    "rate": 1.0,
-   "evaluated_at": "2026-11-02T12:27:21+00:00",
-   "current": null,
+   "evaluated_at": "2026-12-14T20:55:14+00:00",
+   "current": false,
    "facts": {
     "level": 1,
     "tables": 1,
@@ -54,10 +64,10 @@
    "status": "expired",
    "reason": "summary_too_old",
    "rate": 1.0,
-   "evaluated_at": "2026-12-14T07:41:05+00:00",
+   "evaluated_at": "2026-12-15T09:58:26+00:00",
    "current": null,
    "facts": {
-    "observations": 9,
+    "observations": 10,
     "critical_in_window": 0,
     "entity": "https://dadosabertos.aneel.gov.br/dataset/43dd358f-0ee2-4eb5-80f6-73461bd7d2d1#aaffa1299ff6"
    },
@@ -90,22 +100,22 @@
   "L1": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-11-09T14:01:30+00:00",
+   "generated_at": "2026-12-15T00:41:25+00:00",
    "files": [
     {
      "path": "results/layer1_summary.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer1-aneel/main/results/layer1_summary.json",
      "commit": {
-      "sha": "fd33913ca0061d17ed26dbb00da71c27b71156f6",
-      "date": "2026-11-09T14:01:30Z"
+      "sha": "fe89e8614de985a54dc79e16f01183cd216ae361",
+      "date": "2026-12-15T00:41:25Z"
      }
     },
     {
      "path": "results/validation.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer1-aneel/main/results/validation.json",
      "commit": {
-      "sha": "fd33913ca0061d17ed26dbb00da71c27b71156f6",
-      "date": "2026-11-09T14:01:30Z"
+      "sha": "fe89e8614de985a54dc79e16f01183cd216ae361",
+      "date": "2026-12-15T00:41:25Z"
      }
     }
    ],
@@ -154,30 +164,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-14T07:41:25.335379+00:00",
+   "generated_at": "2026-12-15T09:58:51.978848+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/layer4.json",
      "commit": {
-      "sha": "62dd5ae9d7112032a045b9df6821c4a2b4212919",
-      "date": "2026-12-14T07:41:25Z"
+      "sha": "e7d0f7721f09a1f2f28e3a5a5c6378095a5159ed",
+      "date": "2026-12-15T09:58:52Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "5fa0b8fd0e2fcb4177bae10a50c51adb872d9b3a",
-      "date": "2026-12-14T19:50:57Z"
+      "sha": "fb3997e6d1f0d2391d42ceec0a50d33a4278b65c",
+      "date": "2026-12-15T23:34:42Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/data/hash_store.json",
      "commit": {
-      "sha": "62dd5ae9d7112032a045b9df6821c4a2b4212919",
-      "date": "2026-12-14T07:41:25Z"
+      "sha": "e7d0f7721f09a1f2f28e3a5a5c6378095a5159ed",
+      "date": "2026-12-15T09:58:52Z"
      }
     }
    ],
@@ -229,19 +239,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-14T22:24:57+00:00",
+ "generated_at": "2026-12-16T01:04:49+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-aneel",
-  "commit": "31eae721fd9ef838594959714c45fc4541adebe4",
-  "run_id": "49408265128"
+  "commit": "2153b7e082683d37a77689756f9adf7108bf04b2",
+  "run_id": "49689403852"
  },
  "ficha": {
-  "id": "sha256:1df57e806ce9c727854614ec7941c4061e49f951cd913eda393c6f74296ac8a6",
+  "id": "sha256:df074a79c5bae91a8c3646dec1342563dd53d180100522e9b7c63ed07327bb99",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=reunioes-publicas-da-diretoria",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-aneel/main/docs/data/fichas/reunioes-publicas-da-diretoria.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'reunioes-publicas-da-diretoria' (ANEEL), 2026-12-14, sha256:1df57e806ce9c727…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=reunioes-publicas-da-diretoria",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'reunioes-publicas-da-diretoria' (ANEEL), 2026-12-14, sha256:1df57e806ce9c727…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=reunioes-publicas-da-diretoria"
+   "en": "5L-TEP Layer 5 record of 'reunioes-publicas-da-diretoria' (ANEEL), 2026-12-16, sha256:df074a79c5bae91a…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=reunioes-publicas-da-diretoria",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'reunioes-publicas-da-diretoria' (ANEEL), 2026-12-16, sha256:df074a79c5bae91a…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=reunioes-publicas-da-diretoria"
   }
  }
 }

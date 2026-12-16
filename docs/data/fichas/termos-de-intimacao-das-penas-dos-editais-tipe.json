@@ -4,26 +4,36 @@
   "title": "Termos de Intimação das Penas dos Editais (TIPE)",
   "id": "34ea9837-61d5-4585-9968-0a3862eff8f8",
   "resources": 10,
-  "last_change": "2026-12-12T05:44:06+00:00",
-  "last_type": "NOT_FINGERPRINTED",
-  "entity": "https://dadosabertos.aneel.gov.br/dataset/34ea9837-61d5-4585-9968-0a3862eff8f8#a4683962ea5f",
+  "last_change": "2026-12-15T09:58:26+00:00",
+  "last_type": "CONTENT_MOD",
+  "entity": "https://dadosabertos.aneel.gov.br/dataset/34ea9837-61d5-4585-9968-0a3862eff8f8#ebac1ff28fb7",
   "portal_page": "https://dadosabertos.aneel.gov.br/dataset/termos-de-intimacao-das-penas-dos-editais-tipe"
  },
  "qs": {
-  "kind": "none",
+  "kind": "partial",
   "factor": 1.0,
-  "coverage": 0,
-  "valid_layers": [],
+  "coverage": 0.3,
+  "valid_layers": [
+   "L1"
+  ],
   "integrity": [],
-  "band": null
+  "low": 0.0,
+  "high": 0.7,
+  "band": "alert",
+  "eligible": false,
+  "missing_layers": [
+   "L2",
+   "L3",
+   "L4"
+  ]
  },
  "layers": {
   "L1": {
-   "status": "expired",
-   "reason": "summary_too_old",
+   "status": "valid",
+   "reason": null,
    "rate": 0.0,
-   "evaluated_at": "2026-11-02T12:29:57+00:00",
-   "current": null,
+   "evaluated_at": "2026-12-14T20:55:51+00:00",
+   "current": false,
    "facts": {
     "level": 1,
     "tables": 5,
@@ -61,21 +71,14 @@
    "status": "expired",
    "reason": "summary_too_old",
    "rate": 1.0,
-   "evaluated_at": "2026-12-14T07:41:05+00:00",
+   "evaluated_at": "2026-12-15T09:58:26+00:00",
    "current": null,
    "facts": {
-    "observations": 9,
+    "observations": 10,
     "critical_in_window": 0,
-    "entity": "https://dadosabertos.aneel.gov.br/dataset/34ea9837-61d5-4585-9968-0a3862eff8f8#a4683962ea5f"
+    "entity": "https://dadosabertos.aneel.gov.br/dataset/34ea9837-61d5-4585-9968-0a3862eff8f8#ebac1ff28fb7"
    },
-   "signals": [
-    {
-     "key": "L4:cross_check:termos-de-intimacao-das-penas-dos-editais-tipe",
-     "count": 1,
-     "en": "unreconciled divergence in the independent cross-check",
-     "pt": "divergência não reconciliada no cross-check independente"
-    }
-   ]
+   "signals": []
   }
  },
  "findings": [
@@ -90,12 +93,11 @@
   },
   {
    "layer": "L4",
-   "kind": "signal",
-   "key": "L4:cross_check:termos-de-intimacao-das-penas-dos-editais-tipe",
-   "count": 1,
-   "when": null,
-   "en": "unreconciled divergence in the independent cross-check",
-   "pt": "divergência não reconciliada no cross-check independente"
+   "kind": "simultaneous",
+   "when": "2026-12-15T09:58:26+00:00",
+   "count": 16,
+   "en": "CONTENT_MOD in 16 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 16 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
   },
   {
    "layer": "L4",
@@ -157,23 +159,6 @@
      "18c5fcae-1b7f-40a4-b092-d47344d4d195": "4d407da827c9a785ba42fa4430a46fd8bc470175ea93f783fa11a68137a2327b"
     },
     "first_change_seen": "2026-10-19T10:42:30+00:00"
-   },
-   {
-    "key": "L4:cross_check:termos-de-intimacao-das-penas-dos-editais-tipe",
-    "layer": "L4",
-    "first_reported": "2026-12-14T22:24:57+00:00",
-    "count": 1,
-    "evaluated_at": "2026-12-14T07:41:05+00:00",
-    "status": "reported",
-    "en": "unreconciled divergence in the independent cross-check",
-    "pt": "divergência não reconciliada no cross-check independente",
-    "digests": {
-     "84ba04eb-0a82-423c-9aac-aab4ce8102a3": "3489c9538f38f63a8a4c22b544d9fa63d5b6a0595d56093fc9b53af0e3d52d1b",
-     "9914bb13-27a9-45c0-8d31-ae2473fbecc4": "6c5f8cffb65450ffe5e5c9f7f89393b1c190e23c2900afd0678810c7086d674c",
-     "0e3cb385-65d2-4b9e-ae50-f1e217e4e3bf": "4e8137d841bfcdda15bf27c5cc5a39036ca9d776837fefca4a2edffb09d07574",
-     "d4549533-b969-43fa-a1d4-7b75d7868a03": "e9d54f2e54d92345e064688f38e5ca1810c6833902886a21cdb847ba5ca298be",
-     "18c5fcae-1b7f-40a4-b092-d47344d4d195": "cfb8e2c4113c469a7ac67b281ffbacbcfa75529f98c6236557c2da16dabf5285"
-    }
    }
   ],
   "closed": [
@@ -239,6 +224,27 @@
     "dataset": "termos-de-intimacao-das-penas-dos-editais-tipe",
     "outcome": "remediated_observed",
     "at": "2026-11-03T12:44:34+00:00"
+   },
+   {
+    "layer": "L4",
+    "first_reported": "2026-12-14T22:24:57+00:00",
+    "count": 1,
+    "evaluated_at": "2026-12-14T07:41:05+00:00",
+    "status": "remediated_observed",
+    "en": "unreconciled divergence in the independent cross-check",
+    "pt": "divergência não reconciliada no cross-check independente",
+    "digests": {
+     "84ba04eb-0a82-423c-9aac-aab4ce8102a3": "3489c9538f38f63a8a4c22b544d9fa63d5b6a0595d56093fc9b53af0e3d52d1b",
+     "9914bb13-27a9-45c0-8d31-ae2473fbecc4": "6c5f8cffb65450ffe5e5c9f7f89393b1c190e23c2900afd0678810c7086d674c",
+     "0e3cb385-65d2-4b9e-ae50-f1e217e4e3bf": "4e8137d841bfcdda15bf27c5cc5a39036ca9d776837fefca4a2edffb09d07574",
+     "d4549533-b969-43fa-a1d4-7b75d7868a03": "e9d54f2e54d92345e064688f38e5ca1810c6833902886a21cdb847ba5ca298be",
+     "18c5fcae-1b7f-40a4-b092-d47344d4d195": "cfb8e2c4113c469a7ac67b281ffbacbcfa75529f98c6236557c2da16dabf5285"
+    },
+    "first_change_seen": "2026-12-16T01:04:49+00:00",
+    "key": "L4:cross_check:termos-de-intimacao-das-penas-dos-editais-tipe",
+    "dataset": "termos-de-intimacao-das-penas-dos-editais-tipe",
+    "outcome": "remediated_observed",
+    "at": "2026-12-16T01:04:49+00:00"
    }
   ]
  },
@@ -246,22 +252,22 @@
   "L1": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-11-09T14:01:30+00:00",
+   "generated_at": "2026-12-15T00:41:25+00:00",
    "files": [
     {
      "path": "results/layer1_summary.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer1-aneel/main/results/layer1_summary.json",
      "commit": {
-      "sha": "fd33913ca0061d17ed26dbb00da71c27b71156f6",
-      "date": "2026-11-09T14:01:30Z"
+      "sha": "fe89e8614de985a54dc79e16f01183cd216ae361",
+      "date": "2026-12-15T00:41:25Z"
      }
     },
     {
      "path": "results/validation.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer1-aneel/main/results/validation.json",
      "commit": {
-      "sha": "fd33913ca0061d17ed26dbb00da71c27b71156f6",
-      "date": "2026-11-09T14:01:30Z"
+      "sha": "fe89e8614de985a54dc79e16f01183cd216ae361",
+      "date": "2026-12-15T00:41:25Z"
      }
     }
    ],
@@ -310,30 +316,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-14T07:41:25.335379+00:00",
+   "generated_at": "2026-12-15T09:58:51.978848+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/layer4.json",
      "commit": {
-      "sha": "62dd5ae9d7112032a045b9df6821c4a2b4212919",
-      "date": "2026-12-14T07:41:25Z"
+      "sha": "e7d0f7721f09a1f2f28e3a5a5c6378095a5159ed",
+      "date": "2026-12-15T09:58:52Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "5fa0b8fd0e2fcb4177bae10a50c51adb872d9b3a",
-      "date": "2026-12-14T19:50:57Z"
+      "sha": "fb3997e6d1f0d2391d42ceec0a50d33a4278b65c",
+      "date": "2026-12-15T23:34:42Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/data/hash_store.json",
      "commit": {
-      "sha": "62dd5ae9d7112032a045b9df6821c4a2b4212919",
-      "date": "2026-12-14T07:41:25Z"
+      "sha": "e7d0f7721f09a1f2f28e3a5a5c6378095a5159ed",
+      "date": "2026-12-15T09:58:52Z"
      }
     }
    ],
@@ -385,19 +391,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-14T22:24:57+00:00",
+ "generated_at": "2026-12-16T01:04:49+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-aneel",
-  "commit": "31eae721fd9ef838594959714c45fc4541adebe4",
-  "run_id": "49408265128"
+  "commit": "2153b7e082683d37a77689756f9adf7108bf04b2",
+  "run_id": "49689403852"
  },
  "ficha": {
-  "id": "sha256:060259ac2036908469b834b1db088757069fc60cd83078c6775b27a43f8aeed0",
+  "id": "sha256:be32f0697509822a0307b31df20161d100183100c8088b9792b35185d26eb62d",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=termos-de-intimacao-das-penas-dos-editais-tipe",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-aneel/main/docs/data/fichas/termos-de-intimacao-das-penas-dos-editais-tipe.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'termos-de-intimacao-das-penas-dos-editais-tipe' (ANEEL), 2026-12-14, sha256:060259ac20369084…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=termos-de-intimacao-das-penas-dos-editais-tipe",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'termos-de-intimacao-das-penas-dos-editais-tipe' (ANEEL), 2026-12-14, sha256:060259ac20369084…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=termos-de-intimacao-das-penas-dos-editais-tipe"
+   "en": "5L-TEP Layer 5 record of 'termos-de-intimacao-das-penas-dos-editais-tipe' (ANEEL), 2026-12-16, sha256:be32f0697509822a…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=termos-de-intimacao-das-penas-dos-editais-tipe",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'termos-de-intimacao-das-penas-dos-editais-tipe' (ANEEL), 2026-12-16, sha256:be32f0697509822a…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=termos-de-intimacao-das-penas-dos-editais-tipe"
   }
  }
 }

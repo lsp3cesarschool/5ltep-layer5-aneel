@@ -4,26 +4,36 @@
   "title": "RALIE – Relatório de Acompanhamento da Expansão da Oferta de Geração de Energia Elétrica",
   "id": "57e4b8b5-a5db-40e6-9901-27ca629d0477",
   "resources": 12,
-  "last_change": "2026-12-14T07:41:05+00:00",
+  "last_change": "2026-12-15T09:58:26+00:00",
   "last_type": "NOT_FINGERPRINTED",
   "entity": "https://dadosabertos.aneel.gov.br/dataset/57e4b8b5-a5db-40e6-9901-27ca629d0477#c7972e80eca6",
   "portal_page": "https://dadosabertos.aneel.gov.br/dataset/ralie-relatorio-de-acompanhamento-da-expansao-da-oferta-de-geracao-de-energia-eletrica"
  },
  "qs": {
-  "kind": "none",
+  "kind": "partial",
   "factor": 1.0,
-  "coverage": 0,
-  "valid_layers": [],
+  "coverage": 0.3,
+  "valid_layers": [
+   "L1"
+  ],
   "integrity": [],
-  "band": null
+  "low": 0.0,
+  "high": 0.7,
+  "band": "alert",
+  "eligible": false,
+  "missing_layers": [
+   "L2",
+   "L3",
+   "L4"
+  ]
  },
  "layers": {
   "L1": {
-   "status": "expired",
-   "reason": "summary_too_old",
+   "status": "valid",
+   "reason": null,
    "rate": 0.0,
-   "evaluated_at": "2026-11-09T12:25:50+00:00",
-   "current": null,
+   "evaluated_at": "2026-12-14T21:34:41+00:00",
+   "current": false,
    "facts": {
     "level": 0,
     "tables": 6,
@@ -61,14 +71,21 @@
    "status": "expired",
    "reason": "summary_too_old",
    "rate": 1.0,
-   "evaluated_at": "2026-12-14T07:41:05+00:00",
+   "evaluated_at": "2026-12-15T09:58:26+00:00",
    "current": null,
    "facts": {
-    "observations": 9,
+    "observations": 10,
     "critical_in_window": 0,
     "entity": "https://dadosabertos.aneel.gov.br/dataset/57e4b8b5-a5db-40e6-9901-27ca629d0477#c7972e80eca6"
    },
-   "signals": []
+   "signals": [
+    {
+     "key": "L4:cross_check:ralie-relatorio-de-acompanhamento-da-expansao-da-oferta-de-geracao-de-energia-eletrica",
+     "count": 1,
+     "en": "unreconciled divergence in the independent cross-check",
+     "pt": "divergência não reconciliada no cross-check independente"
+    }
+   ]
   }
  },
  "findings": [
@@ -80,6 +97,15 @@
    "when": null,
    "en": "2 of 2 verifiable file(s) do not conform to the declared schema",
    "pt": "2 de 2 arquivo(s) verificável(is) fora do esquema declarado"
+  },
+  {
+   "layer": "L4",
+   "kind": "signal",
+   "key": "L4:cross_check:ralie-relatorio-de-acompanhamento-da-expansao-da-oferta-de-geracao-de-energia-eletrica",
+   "count": 1,
+   "when": null,
+   "en": "unreconciled divergence in the independent cross-check",
+   "pt": "divergência não reconciliada no cross-check independente"
   },
   {
    "layer": "L4",
@@ -142,6 +168,24 @@
      "c8adddf9-bed6-4f25-989d-69e463fa0ade": "2d282ae0ce81f5ec243bec5606c21d325f780e625e577341a4a5bb373b3d6302"
     },
     "first_change_seen": "2026-10-17T09:17:59+00:00"
+   },
+   {
+    "key": "L4:cross_check:ralie-relatorio-de-acompanhamento-da-expansao-da-oferta-de-geracao-de-energia-eletrica",
+    "layer": "L4",
+    "first_reported": "2026-12-16T01:04:49+00:00",
+    "count": 1,
+    "evaluated_at": "2026-12-15T09:58:26+00:00",
+    "status": "reported",
+    "en": "unreconciled divergence in the independent cross-check",
+    "pt": "divergência não reconciliada no cross-check independente",
+    "digests": {
+     "4a615df8-4c25-48fa-bbea-873a36a79518": "9f40df620edcc49c9451a9dd39bfa41e610b7b13599ab8a0dc4fb1069fcbad88",
+     "6b476bbe-e269-4133-a808-5309860cffb6": "26a5577a7178310d402db94de37b9384354b7fc3dc76051891d83d5de39cf45a",
+     "8a794ee4-3d41-4ce7-a80a-ae7702a16b7b": "925f529dc7a01579cb8db69598bb1fe518c3674a5bdeea6e8459e40ada355afe",
+     "f08f3f8f-db6f-4c3b-9f4f-7179d099c255": "93e6a9d9a48a2d86299e5ad561748672ae64013a505f2ca3a5bc037dbbe14ede",
+     "2e47d5a5-ec9c-4f9e-b58d-08fcf37461f4": "41bb3b9fc35fa556fb7047a7a906ebc6bc4c87a76d3187288a7e91bb00c95b51",
+     "c8adddf9-bed6-4f25-989d-69e463fa0ade": "88fc4b1f4ef900fbbc2cea87409e8f21614ec6a0d4c85994a995a2af9e6e24a7"
+    }
    }
   ],
   "closed": []
@@ -150,22 +194,22 @@
   "L1": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-11-09T14:01:30+00:00",
+   "generated_at": "2026-12-15T00:41:25+00:00",
    "files": [
     {
      "path": "results/layer1_summary.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer1-aneel/main/results/layer1_summary.json",
      "commit": {
-      "sha": "fd33913ca0061d17ed26dbb00da71c27b71156f6",
-      "date": "2026-11-09T14:01:30Z"
+      "sha": "fe89e8614de985a54dc79e16f01183cd216ae361",
+      "date": "2026-12-15T00:41:25Z"
      }
     },
     {
      "path": "results/validation.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer1-aneel/main/results/validation.json",
      "commit": {
-      "sha": "fd33913ca0061d17ed26dbb00da71c27b71156f6",
-      "date": "2026-11-09T14:01:30Z"
+      "sha": "fe89e8614de985a54dc79e16f01183cd216ae361",
+      "date": "2026-12-15T00:41:25Z"
      }
     }
    ],
@@ -214,30 +258,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-14T07:41:25.335379+00:00",
+   "generated_at": "2026-12-15T09:58:51.978848+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/layer4.json",
      "commit": {
-      "sha": "62dd5ae9d7112032a045b9df6821c4a2b4212919",
-      "date": "2026-12-14T07:41:25Z"
+      "sha": "e7d0f7721f09a1f2f28e3a5a5c6378095a5159ed",
+      "date": "2026-12-15T09:58:52Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "5fa0b8fd0e2fcb4177bae10a50c51adb872d9b3a",
-      "date": "2026-12-14T19:50:57Z"
+      "sha": "fb3997e6d1f0d2391d42ceec0a50d33a4278b65c",
+      "date": "2026-12-15T23:34:42Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/data/hash_store.json",
      "commit": {
-      "sha": "62dd5ae9d7112032a045b9df6821c4a2b4212919",
-      "date": "2026-12-14T07:41:25Z"
+      "sha": "e7d0f7721f09a1f2f28e3a5a5c6378095a5159ed",
+      "date": "2026-12-15T09:58:52Z"
      }
     }
    ],
@@ -289,19 +333,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-14T22:24:57+00:00",
+ "generated_at": "2026-12-16T01:04:49+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-aneel",
-  "commit": "31eae721fd9ef838594959714c45fc4541adebe4",
-  "run_id": "49408265128"
+  "commit": "2153b7e082683d37a77689756f9adf7108bf04b2",
+  "run_id": "49689403852"
  },
  "ficha": {
-  "id": "sha256:bdc81f7472c88aa1956947a31c61d53a5d1c9396d8f124052a6d53ddfb67e8a9",
+  "id": "sha256:b2a24c4e0bc93b5ce151309cdfd0fe5c634dde272795db417d60f2245fd837df",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=ralie-relatorio-de-acompanhamento-da-expansao-da-oferta-de-geracao-de-energia-eletrica",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-aneel/main/docs/data/fichas/ralie-relatorio-de-acompanhamento-da-expansao-da-oferta-de-geracao-de-energia-eletrica.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'ralie-relatorio-de-acompanhamento-da-expansao-da-oferta-de-geracao-de-energia-eletrica' (ANEEL), 2026-12-14, sha256:bdc81f7472c88aa1…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=ralie-relatorio-de-acompanhamento-da-expansao-da-oferta-de-geracao-de-energia-eletrica",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'ralie-relatorio-de-acompanhamento-da-expansao-da-oferta-de-geracao-de-energia-eletrica' (ANEEL), 2026-12-14, sha256:bdc81f7472c88aa1…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=ralie-relatorio-de-acompanhamento-da-expansao-da-oferta-de-geracao-de-energia-eletrica"
+   "en": "5L-TEP Layer 5 record of 'ralie-relatorio-de-acompanhamento-da-expansao-da-oferta-de-geracao-de-energia-eletrica' (ANEEL), 2026-12-16, sha256:b2a24c4e0bc93b5c…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=ralie-relatorio-de-acompanhamento-da-expansao-da-oferta-de-geracao-de-energia-eletrica",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'ralie-relatorio-de-acompanhamento-da-expansao-da-oferta-de-geracao-de-energia-eletrica' (ANEEL), 2026-12-16, sha256:b2a24c4e0bc93b5c…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=ralie-relatorio-de-acompanhamento-da-expansao-da-oferta-de-geracao-de-energia-eletrica"
   }
  }
 }

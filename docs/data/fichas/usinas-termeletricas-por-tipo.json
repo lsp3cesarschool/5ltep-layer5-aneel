@@ -4,7 +4,7 @@
   "title": "Quantidade de usinas termelétricas por tipo",
   "id": "4cc8f5c8-4d94-41b2-bf7e-482ae787be6d",
   "resources": 2,
-  "last_change": "2026-12-12T21:57:45+00:00",
+  "last_change": "2026-12-15T09:58:26+00:00",
   "last_type": "NOT_FINGERPRINTED",
   "entity": "https://dadosabertos.aneel.gov.br/dataset/4cc8f5c8-4d94-41b2-bf7e-482ae787be6d#f17cce20107a",
   "portal_page": "https://dadosabertos.aneel.gov.br/dataset/usinas-termeletricas-por-tipo"
@@ -22,7 +22,7 @@
    "status": "missing",
    "reason": "l1_nothing_verifiable",
    "rate": null,
-   "evaluated_at": "2026-11-02T18:27:36+00:00",
+   "evaluated_at": "2026-12-15T00:37:01+00:00",
    "current": null,
    "facts": {
     "level": 1,
@@ -54,10 +54,10 @@
    "status": "expired",
    "reason": "summary_too_old",
    "rate": 1.0,
-   "evaluated_at": "2026-12-14T07:41:05+00:00",
+   "evaluated_at": "2026-12-15T09:58:26+00:00",
    "current": null,
    "facts": {
-    "observations": 9,
+    "observations": 10,
     "critical_in_window": 0,
     "entity": "https://dadosabertos.aneel.gov.br/dataset/4cc8f5c8-4d94-41b2-bf7e-482ae787be6d#f17cce20107a"
    },
@@ -73,22 +73,22 @@
   "L1": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-11-09T14:01:30+00:00",
+   "generated_at": "2026-12-15T00:41:25+00:00",
    "files": [
     {
      "path": "results/layer1_summary.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer1-aneel/main/results/layer1_summary.json",
      "commit": {
-      "sha": "fd33913ca0061d17ed26dbb00da71c27b71156f6",
-      "date": "2026-11-09T14:01:30Z"
+      "sha": "fe89e8614de985a54dc79e16f01183cd216ae361",
+      "date": "2026-12-15T00:41:25Z"
      }
     },
     {
      "path": "results/validation.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer1-aneel/main/results/validation.json",
      "commit": {
-      "sha": "fd33913ca0061d17ed26dbb00da71c27b71156f6",
-      "date": "2026-11-09T14:01:30Z"
+      "sha": "fe89e8614de985a54dc79e16f01183cd216ae361",
+      "date": "2026-12-15T00:41:25Z"
      }
     }
    ],
@@ -137,30 +137,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-14T07:41:25.335379+00:00",
+   "generated_at": "2026-12-15T09:58:51.978848+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/layer4.json",
      "commit": {
-      "sha": "62dd5ae9d7112032a045b9df6821c4a2b4212919",
-      "date": "2026-12-14T07:41:25Z"
+      "sha": "e7d0f7721f09a1f2f28e3a5a5c6378095a5159ed",
+      "date": "2026-12-15T09:58:52Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "5fa0b8fd0e2fcb4177bae10a50c51adb872d9b3a",
-      "date": "2026-12-14T19:50:57Z"
+      "sha": "fb3997e6d1f0d2391d42ceec0a50d33a4278b65c",
+      "date": "2026-12-15T23:34:42Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/data/hash_store.json",
      "commit": {
-      "sha": "62dd5ae9d7112032a045b9df6821c4a2b4212919",
-      "date": "2026-12-14T07:41:25Z"
+      "sha": "e7d0f7721f09a1f2f28e3a5a5c6378095a5159ed",
+      "date": "2026-12-15T09:58:52Z"
      }
     }
    ],
@@ -212,19 +212,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-14T22:24:57+00:00",
+ "generated_at": "2026-12-16T01:04:49+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-aneel",
-  "commit": "31eae721fd9ef838594959714c45fc4541adebe4",
-  "run_id": "49408265128"
+  "commit": "2153b7e082683d37a77689756f9adf7108bf04b2",
+  "run_id": "49689403852"
  },
  "ficha": {
-  "id": "sha256:33e094595559c2353f266181bb141de76e6c437a004a5396bb4ead81d478b58f",
+  "id": "sha256:ce58881cc978e300f34087fe7a209e88f7783cf66917d74176ba52d69a573b5f",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=usinas-termeletricas-por-tipo",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-aneel/main/docs/data/fichas/usinas-termeletricas-por-tipo.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'usinas-termeletricas-por-tipo' (ANEEL), 2026-12-14, sha256:33e094595559c235…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=usinas-termeletricas-por-tipo",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'usinas-termeletricas-por-tipo' (ANEEL), 2026-12-14, sha256:33e094595559c235…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=usinas-termeletricas-por-tipo"
+   "en": "5L-TEP Layer 5 record of 'usinas-termeletricas-por-tipo' (ANEEL), 2026-12-16, sha256:ce58881cc978e300…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=usinas-termeletricas-por-tipo",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'usinas-termeletricas-por-tipo' (ANEEL), 2026-12-16, sha256:ce58881cc978e300…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=usinas-termeletricas-por-tipo"
   }
  }
 }
