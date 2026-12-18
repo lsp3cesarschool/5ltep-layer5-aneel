@@ -4,7 +4,7 @@
   "title": "FSB - Fiscalização de Segurança de Barragens",
   "id": "fa46f760-d963-495e-89c7-6339a4f1ed5c",
   "resources": 2,
-  "last_change": "2026-12-16T17:01:20+00:00",
+  "last_change": "2026-12-18T05:02:58+00:00",
   "last_type": "NOT_FINGERPRINTED",
   "entity": "https://dadosabertos.aneel.gov.br/dataset/fa46f760-d963-495e-89c7-6339a4f1ed5c#1edbc77dd189",
   "portal_page": "https://dadosabertos.aneel.gov.br/dataset/fsb-fiscalizacao-de-seguranca-de-barragens"
@@ -56,10 +56,10 @@
    "status": "valid",
    "reason": null,
    "rate": 1.0,
-   "evaluated_at": "2026-12-17T05:38:39+00:00",
+   "evaluated_at": "2026-12-18T05:02:58+00:00",
    "current": true,
    "facts": {
-    "observations": 14,
+    "observations": 17,
     "critical_in_window": 0,
     "entity": "https://dadosabertos.aneel.gov.br/dataset/fa46f760-d963-495e-89c7-6339a4f1ed5c#1edbc77dd189"
    },
@@ -156,30 +156,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-17T05:39:02.239119+00:00",
+   "generated_at": "2026-12-18T05:04:16.396482+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/layer4.json",
      "commit": {
-      "sha": "d4c4a4b104ed87ab01ab4dc4b5a6182cbdad9f07",
-      "date": "2026-12-17T05:39:02Z"
+      "sha": "2de01168b0165026dd3cacf862d9a3459d552b5a",
+      "date": "2026-12-18T05:04:16Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "e59c38e249c20962886f2fe5884e39d172ef9d9d",
-      "date": "2026-12-17T10:15:47Z"
+      "sha": "aa755207ca5a303d8f871faa25e1f281c099b382",
+      "date": "2026-12-18T09:59:00Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/data/hash_store.json",
      "commit": {
-      "sha": "d4c4a4b104ed87ab01ab4dc4b5a6182cbdad9f07",
-      "date": "2026-12-17T05:39:02Z"
+      "sha": "2de01168b0165026dd3cacf862d9a3459d552b5a",
+      "date": "2026-12-18T05:04:16Z"
      }
     }
    ],
@@ -231,19 +231,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-17T11:37:49+00:00",
+ "generated_at": "2026-12-18T11:13:54+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-aneel",
-  "commit": "54789fbb68bf852d2df601df1c766bdb094ca457",
-  "run_id": "50043900076"
+  "commit": "7b7f7f2e73d13f68b265bf8bf30518b13cc9fd37",
+  "run_id": "50283530185"
  },
  "ficha": {
-  "id": "sha256:a965345bd5931a49038a03ec83499d93c4cc1bdf8457eb6346d2a7ba1e6fd60a",
+  "id": "sha256:dcd321eca98b13f9c699d0b53ba831d87d6474be115ba972b5e057f07fce5f14",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=fsb-fiscalizacao-de-seguranca-de-barragens",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-aneel/main/docs/data/fichas/fsb-fiscalizacao-de-seguranca-de-barragens.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'fsb-fiscalizacao-de-seguranca-de-barragens' (ANEEL), 2026-12-17, sha256:a965345bd5931a49…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=fsb-fiscalizacao-de-seguranca-de-barragens",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'fsb-fiscalizacao-de-seguranca-de-barragens' (ANEEL), 2026-12-17, sha256:a965345bd5931a49…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=fsb-fiscalizacao-de-seguranca-de-barragens"
+   "en": "5L-TEP Layer 5 record of 'fsb-fiscalizacao-de-seguranca-de-barragens' (ANEEL), 2026-12-18, sha256:dcd321eca98b13f9…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=fsb-fiscalizacao-de-seguranca-de-barragens",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'fsb-fiscalizacao-de-seguranca-de-barragens' (ANEEL), 2026-12-18, sha256:dcd321eca98b13f9…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=fsb-fiscalizacao-de-seguranca-de-barragens"
   }
  }
 }
