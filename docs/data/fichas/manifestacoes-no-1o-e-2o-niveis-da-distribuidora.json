@@ -4,9 +4,9 @@
   "title": "Manifestações no 1° e 2° nível da Distribuidora",
   "id": "364859a2-7cb8-45ea-9c88-b4392516a6ba",
   "resources": 11,
-  "last_change": "2026-12-17T21:57:40+00:00",
-  "last_type": "NOT_FINGERPRINTED",
-  "entity": "https://dadosabertos.aneel.gov.br/dataset/364859a2-7cb8-45ea-9c88-b4392516a6ba#452187cfcd5e",
+  "last_change": "2026-12-19T04:55:17+00:00",
+  "last_type": "CONTENT_MOD",
+  "entity": "https://dadosabertos.aneel.gov.br/dataset/364859a2-7cb8-45ea-9c88-b4392516a6ba#8a47d473db9e",
   "portal_page": "https://dadosabertos.aneel.gov.br/dataset/manifestacoes-no-1o-e-2o-niveis-da-distribuidora"
  },
  "qs": {
@@ -71,12 +71,12 @@
    "status": "valid",
    "reason": null,
    "rate": 1.0,
-   "evaluated_at": "2026-12-18T05:02:58+00:00",
+   "evaluated_at": "2026-12-19T04:55:17+00:00",
    "current": true,
    "facts": {
-    "observations": 17,
+    "observations": 20,
     "critical_in_window": 0,
-    "entity": "https://dadosabertos.aneel.gov.br/dataset/364859a2-7cb8-45ea-9c88-b4392516a6ba#452187cfcd5e"
+    "entity": "https://dadosabertos.aneel.gov.br/dataset/364859a2-7cb8-45ea-9c88-b4392516a6ba#8a47d473db9e"
    },
    "signals": []
   }
@@ -90,6 +90,14 @@
    "when": null,
    "en": "1 of 10 verifiable file(s) do not conform to the declared schema",
    "pt": "1 de 10 arquivo(s) verificável(is) fora do esquema declarado"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-12-19T04:55:17+00:00",
+   "count": 3,
+   "en": "CONTENT_MOD in 3 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 3 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
   },
   {
    "layer": "L4",
@@ -271,30 +279,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-18T05:04:16.396482+00:00",
+   "generated_at": "2026-12-19T04:55:43.162685+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/layer4.json",
      "commit": {
-      "sha": "2de01168b0165026dd3cacf862d9a3459d552b5a",
-      "date": "2026-12-18T05:04:16Z"
+      "sha": "5254742e3ed8867463753db2a3be0d8d2b8aede6",
+      "date": "2026-12-19T04:55:43Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "aa755207ca5a303d8f871faa25e1f281c099b382",
-      "date": "2026-12-18T09:59:00Z"
+      "sha": "da05063eac3c16805802b91ff427278e576c9f27",
+      "date": "2026-12-19T09:31:59Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/data/hash_store.json",
      "commit": {
-      "sha": "2de01168b0165026dd3cacf862d9a3459d552b5a",
-      "date": "2026-12-18T05:04:16Z"
+      "sha": "5254742e3ed8867463753db2a3be0d8d2b8aede6",
+      "date": "2026-12-19T04:55:43Z"
      }
     }
    ],
@@ -346,19 +354,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-18T11:13:54+00:00",
+ "generated_at": "2026-12-19T10:42:33+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-aneel",
-  "commit": "7b7f7f2e73d13f68b265bf8bf30518b13cc9fd37",
-  "run_id": "50283530185"
+  "commit": "91f303c4eb9a5f19b790a15dc6f06ba8b673db03",
+  "run_id": "50477588805"
  },
  "ficha": {
-  "id": "sha256:13531b3b9a07741b52a0c33f0174f573e822a683a1707264863ea033132faa81",
+  "id": "sha256:bf36d7127671c70a812ebdf0ae52a1d946d598c507511c9dfae1860f63f24536",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=manifestacoes-no-1o-e-2o-niveis-da-distribuidora",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-aneel/main/docs/data/fichas/manifestacoes-no-1o-e-2o-niveis-da-distribuidora.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'manifestacoes-no-1o-e-2o-niveis-da-distribuidora' (ANEEL), 2026-12-18, sha256:13531b3b9a07741b…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=manifestacoes-no-1o-e-2o-niveis-da-distribuidora",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'manifestacoes-no-1o-e-2o-niveis-da-distribuidora' (ANEEL), 2026-12-18, sha256:13531b3b9a07741b…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=manifestacoes-no-1o-e-2o-niveis-da-distribuidora"
+   "en": "5L-TEP Layer 5 record of 'manifestacoes-no-1o-e-2o-niveis-da-distribuidora' (ANEEL), 2026-12-19, sha256:bf36d7127671c70a…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=manifestacoes-no-1o-e-2o-niveis-da-distribuidora",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'manifestacoes-no-1o-e-2o-niveis-da-distribuidora' (ANEEL), 2026-12-19, sha256:bf36d7127671c70a…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=manifestacoes-no-1o-e-2o-niveis-da-distribuidora"
   }
  }
 }

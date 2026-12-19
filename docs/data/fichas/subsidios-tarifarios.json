@@ -4,7 +4,7 @@
   "title": "Subsídios Tarifários",
   "id": "28a6b7de-6f3a-4a5b-aa69-229f3bc4fbc9",
   "resources": 3,
-  "last_change": "2026-12-18T05:02:58+00:00",
+  "last_change": "2026-12-19T04:55:17+00:00",
   "last_type": "NOT_FINGERPRINTED",
   "entity": "https://dadosabertos.aneel.gov.br/dataset/28a6b7de-6f3a-4a5b-aa69-229f3bc4fbc9#23ccbf16ba31",
   "portal_page": "https://dadosabertos.aneel.gov.br/dataset/subsidios-tarifarios"
@@ -71,10 +71,10 @@
    "status": "valid",
    "reason": null,
    "rate": 1.0,
-   "evaluated_at": "2026-12-18T05:02:58+00:00",
+   "evaluated_at": "2026-12-19T04:55:17+00:00",
    "current": true,
    "facts": {
-    "observations": 17,
+    "observations": 20,
     "critical_in_window": 0,
     "entity": "https://dadosabertos.aneel.gov.br/dataset/28a6b7de-6f3a-4a5b-aa69-229f3bc4fbc9#23ccbf16ba31"
    },
@@ -194,30 +194,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-18T05:04:16.396482+00:00",
+   "generated_at": "2026-12-19T04:55:43.162685+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/layer4.json",
      "commit": {
-      "sha": "2de01168b0165026dd3cacf862d9a3459d552b5a",
-      "date": "2026-12-18T05:04:16Z"
+      "sha": "5254742e3ed8867463753db2a3be0d8d2b8aede6",
+      "date": "2026-12-19T04:55:43Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "aa755207ca5a303d8f871faa25e1f281c099b382",
-      "date": "2026-12-18T09:59:00Z"
+      "sha": "da05063eac3c16805802b91ff427278e576c9f27",
+      "date": "2026-12-19T09:31:59Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/data/hash_store.json",
      "commit": {
-      "sha": "2de01168b0165026dd3cacf862d9a3459d552b5a",
-      "date": "2026-12-18T05:04:16Z"
+      "sha": "5254742e3ed8867463753db2a3be0d8d2b8aede6",
+      "date": "2026-12-19T04:55:43Z"
      }
     }
    ],
@@ -269,19 +269,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-18T11:13:54+00:00",
+ "generated_at": "2026-12-19T10:42:33+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-aneel",
-  "commit": "7b7f7f2e73d13f68b265bf8bf30518b13cc9fd37",
-  "run_id": "50283530185"
+  "commit": "91f303c4eb9a5f19b790a15dc6f06ba8b673db03",
+  "run_id": "50477588805"
  },
  "ficha": {
-  "id": "sha256:6bba529762d52fa32a06b3d9d833ae90b3d88a3a7a6bdd80500e1306072937d2",
+  "id": "sha256:9459e2947617486c6cf8f1420a0fe97003a001a64938af037c8516d80eb5aa3f",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=subsidios-tarifarios",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-aneel/main/docs/data/fichas/subsidios-tarifarios.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'subsidios-tarifarios' (ANEEL), 2026-12-18, sha256:6bba529762d52fa3…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=subsidios-tarifarios",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'subsidios-tarifarios' (ANEEL), 2026-12-18, sha256:6bba529762d52fa3…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=subsidios-tarifarios"
+   "en": "5L-TEP Layer 5 record of 'subsidios-tarifarios' (ANEEL), 2026-12-19, sha256:9459e2947617486c…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=subsidios-tarifarios",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'subsidios-tarifarios' (ANEEL), 2026-12-19, sha256:9459e2947617486c…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=subsidios-tarifarios"
   }
  }
 }

@@ -4,7 +4,7 @@
   "title": "Beneficiários da Conta de Desenvolvimento Energético - CDE",
   "id": "a7191647-b187-4893-b20a-8954d57ff89c",
   "resources": 110,
-  "last_change": "2026-12-17T21:57:40+00:00",
+  "last_change": "2026-12-19T04:55:17+00:00",
   "last_type": "NOT_FINGERPRINTED",
   "entity": "https://dadosabertos.aneel.gov.br/dataset/a7191647-b187-4893-b20a-8954d57ff89c#57a342b32ccc",
   "portal_page": "https://dadosabertos.aneel.gov.br/dataset/beneficiarios-da-cde"
@@ -71,10 +71,10 @@
    "status": "valid",
    "reason": null,
    "rate": 1.0,
-   "evaluated_at": "2026-12-18T05:02:58+00:00",
+   "evaluated_at": "2026-12-19T04:55:17+00:00",
    "current": true,
    "facts": {
-    "observations": 17,
+    "observations": 20,
     "critical_in_window": 0,
     "entity": "https://dadosabertos.aneel.gov.br/dataset/a7191647-b187-4893-b20a-8954d57ff89c#57a342b32ccc"
    },
@@ -287,30 +287,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-18T05:04:16.396482+00:00",
+   "generated_at": "2026-12-19T04:55:43.162685+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/layer4.json",
      "commit": {
-      "sha": "2de01168b0165026dd3cacf862d9a3459d552b5a",
-      "date": "2026-12-18T05:04:16Z"
+      "sha": "5254742e3ed8867463753db2a3be0d8d2b8aede6",
+      "date": "2026-12-19T04:55:43Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "aa755207ca5a303d8f871faa25e1f281c099b382",
-      "date": "2026-12-18T09:59:00Z"
+      "sha": "da05063eac3c16805802b91ff427278e576c9f27",
+      "date": "2026-12-19T09:31:59Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/data/hash_store.json",
      "commit": {
-      "sha": "2de01168b0165026dd3cacf862d9a3459d552b5a",
-      "date": "2026-12-18T05:04:16Z"
+      "sha": "5254742e3ed8867463753db2a3be0d8d2b8aede6",
+      "date": "2026-12-19T04:55:43Z"
      }
     }
    ],
@@ -362,19 +362,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-18T11:13:54+00:00",
+ "generated_at": "2026-12-19T10:42:33+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-aneel",
-  "commit": "7b7f7f2e73d13f68b265bf8bf30518b13cc9fd37",
-  "run_id": "50283530185"
+  "commit": "91f303c4eb9a5f19b790a15dc6f06ba8b673db03",
+  "run_id": "50477588805"
  },
  "ficha": {
-  "id": "sha256:d3c3f886e7b22ab8a0b52f179b859fa6f867a51340dead42923843a29db07508",
+  "id": "sha256:f3dc80c0aca7374b20674e371c65fb1dd34ffeb37005fecfeb5d2e6049cd8812",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=beneficiarios-da-cde",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-aneel/main/docs/data/fichas/beneficiarios-da-cde.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'beneficiarios-da-cde' (ANEEL), 2026-12-18, sha256:d3c3f886e7b22ab8…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=beneficiarios-da-cde",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'beneficiarios-da-cde' (ANEEL), 2026-12-18, sha256:d3c3f886e7b22ab8…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=beneficiarios-da-cde"
+   "en": "5L-TEP Layer 5 record of 'beneficiarios-da-cde' (ANEEL), 2026-12-19, sha256:f3dc80c0aca7374b…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=beneficiarios-da-cde",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'beneficiarios-da-cde' (ANEEL), 2026-12-19, sha256:f3dc80c0aca7374b…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=beneficiarios-da-cde"
   }
  }
 }
