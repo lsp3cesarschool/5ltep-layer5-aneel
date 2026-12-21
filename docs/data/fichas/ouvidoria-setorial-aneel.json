@@ -4,9 +4,9 @@
   "title": "Ouvidoria Setorial ANEEL",
   "id": "1206d323-ad8c-46c6-bc2d-9b731e42ee26",
   "resources": 19,
-  "last_change": "2026-12-19T11:52:14+00:00",
-  "last_type": "CONTENT_MOD",
-  "entity": "https://dadosabertos.aneel.gov.br/dataset/1206d323-ad8c-46c6-bc2d-9b731e42ee26#4ca8c4d2d2d8",
+  "last_change": "2026-12-21T05:17:19+00:00",
+  "last_type": "NOT_FINGERPRINTED",
+  "entity": "https://dadosabertos.aneel.gov.br/dataset/1206d323-ad8c-46c6-bc2d-9b731e42ee26#c2b3e1efda1b",
   "portal_page": "https://dadosabertos.aneel.gov.br/dataset/ouvidoria-setorial-aneel"
  },
  "qs": {
@@ -56,17 +56,41 @@
    "status": "valid",
    "reason": null,
    "rate": 1.0,
-   "evaluated_at": "2026-12-20T04:44:58+00:00",
+   "evaluated_at": "2026-12-21T05:17:19+00:00",
    "current": true,
    "facts": {
-    "observations": 24,
+    "observations": 27,
     "critical_in_window": 0,
-    "entity": "https://dadosabertos.aneel.gov.br/dataset/1206d323-ad8c-46c6-bc2d-9b731e42ee26#4ca8c4d2d2d8"
+    "entity": "https://dadosabertos.aneel.gov.br/dataset/1206d323-ad8c-46c6-bc2d-9b731e42ee26#c2b3e1efda1b"
    },
-   "signals": []
+   "signals": [
+    {
+     "key": "L4:cross_check:ouvidoria-setorial-aneel",
+     "count": 1,
+     "en": "unreconciled divergence in the independent cross-check",
+     "pt": "divergência não reconciliada no cross-check independente"
+    }
+   ]
   }
  },
  "findings": [
+  {
+   "layer": "L4",
+   "kind": "signal",
+   "key": "L4:cross_check:ouvidoria-setorial-aneel",
+   "count": 1,
+   "when": null,
+   "en": "unreconciled divergence in the independent cross-check",
+   "pt": "divergência não reconciliada no cross-check independente"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-12-20T11:57:35+00:00",
+   "count": 7,
+   "en": "CONTENT_MOD in 7 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 7 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+  },
   {
    "layer": "L4",
    "kind": "simultaneous",
@@ -485,7 +509,33 @@
   }
  ],
  "outcomes": {
-  "open": [],
+  "open": [
+   {
+    "key": "L4:cross_check:ouvidoria-setorial-aneel",
+    "layer": "L4",
+    "first_reported": "2026-12-21T12:53:56+00:00",
+    "count": 1,
+    "evaluated_at": "2026-12-21T05:17:19+00:00",
+    "status": "reported",
+    "en": "unreconciled divergence in the independent cross-check",
+    "pt": "divergência não reconciliada no cross-check independente",
+    "digests": {
+     "65fdd6a5-2073-4e97-99df-b5f750042add": "03310281e1fab5f5dd6bf852c79243fa5e416de9ede8172b86a4c8f49c1f47c1",
+     "e5ee09c7-e7fc-43b7-ac1f-0e2d98db9fce": "0e577843281d96afed031811f1705348e7af38e9a5b995c20b6e7c7f7f7990ea",
+     "4632bf42-3ae4-44df-92c8-1b6a18423948": "44e97bff6f71a496a2311385c8928c11f0e08a5cc9133edb8a883d1da5e97220",
+     "289ed6b6-1650-4261-b8de-ef1f207bd589": "0544ff137c769ff39d37c43012e23f651fffd0d62257c9481ecc0ee21af3b4c2",
+     "561a3eca-8c3b-4c8a-b11e-a31f7d6a1032": "aa9ca3e74f31eb0bc0d0dc7ddf532dde05c4caa7d6474b53f741b703861edf19",
+     "a07c92fc-b60b-4589-b579-edefe2bf99ea": "7f87fad3eba70b845bac8992e445b0d7da25c153e130d15dc62527b8dd5133e8",
+     "42419fa2-6720-4349-a91b-3ed65126aed2": "1ff6a21985a660c957f9aebeca6ad8a6d15a245b5cbecfb973c648a1667c0139",
+     "43dbf8bf-5d91-417b-b977-d28cc4107f96": "6c1ed1ff1d07716f8cdce5ee192aa75f1c39cb236118e19f4dbfa066b2ff49c8",
+     "927c458a-760c-470f-9967-f9f5e8809095": "0c2641ceb87ecd5f43031220a209df46ab178c093732a1619d2380e14a4bd754",
+     "56d51b86-debe-4911-8d56-f2ebd9d444ff": "d8a4d2d91cf7ec155d07c42a3a9f40f4890c8564e8faa8f97a9fb4a838301f3a",
+     "0b15d4cf-4d19-49e9-9ad8-8c81670182c7": "63fed67c920fb65a3245488d03182f0cb6c871ef9b1ac5f9edb3f6ec67404e68",
+     "93d50388-a4dd-4c31-a9e6-065ade8078f3": "bef04a884078e8adcca526fd46f2e6acab528f08a5f68bfd65013c33fe30212b",
+     "1ee51181-9d1f-40f1-ae6e-61719d276b28": "372797b84eb6be7656454ce8c51e3d358991860e511e4ba28b5c2314096b14e8"
+    }
+   }
+  ],
   "closed": [
    {
     "layer": "L4",
@@ -730,30 +780,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-20T04:45:16.382801+00:00",
+   "generated_at": "2026-12-21T05:17:54.468849+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/layer4.json",
      "commit": {
-      "sha": "ddf693a1b86176a53c2b3db35854db2612795e47",
-      "date": "2026-12-20T04:45:16Z"
+      "sha": "a560abcb825e975b8319dc980e55e35f64555ae6",
+      "date": "2026-12-21T05:17:55Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "b827cb13f456ff7b59db753251f4a91894f0fea6",
-      "date": "2026-12-20T09:37:52Z"
+      "sha": "f2b90f3a777258a6a8c65acd6d825c6016ae7d83",
+      "date": "2026-12-21T11:02:05Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/data/hash_store.json",
      "commit": {
-      "sha": "ddf693a1b86176a53c2b3db35854db2612795e47",
-      "date": "2026-12-20T04:45:16Z"
+      "sha": "a560abcb825e975b8319dc980e55e35f64555ae6",
+      "date": "2026-12-21T05:17:55Z"
      }
     }
    ],
@@ -805,19 +855,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-20T10:45:49+00:00",
+ "generated_at": "2026-12-21T12:53:56+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-aneel",
-  "commit": "46d469d28f51c1a93824e5033804b665c9cbf3cf",
-  "run_id": "50615069213"
+  "commit": "4198246896670c0aa658c96eb38da429599c6171",
+  "run_id": "50805002909"
  },
  "ficha": {
-  "id": "sha256:af09b836ed67e241bedbb051606cc2813c3162d1fe2b9081e9c8793ca1ce6f47",
+  "id": "sha256:3b6fb975af24278fcae5a2589e1b700ce262f0372b65c7a3db35eab778d4e648",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=ouvidoria-setorial-aneel",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-aneel/main/docs/data/fichas/ouvidoria-setorial-aneel.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'ouvidoria-setorial-aneel' (ANEEL), 2026-12-20, sha256:af09b836ed67e241…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=ouvidoria-setorial-aneel",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'ouvidoria-setorial-aneel' (ANEEL), 2026-12-20, sha256:af09b836ed67e241…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=ouvidoria-setorial-aneel"
+   "en": "5L-TEP Layer 5 record of 'ouvidoria-setorial-aneel' (ANEEL), 2026-12-21, sha256:3b6fb975af24278f…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=ouvidoria-setorial-aneel",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'ouvidoria-setorial-aneel' (ANEEL), 2026-12-21, sha256:3b6fb975af24278f…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=ouvidoria-setorial-aneel"
   }
  }
 }

@@ -4,9 +4,9 @@
   "title": "TFSEE - Taxa de Fiscalização de Serviços de Energia Elétrica",
   "id": "738e425b-5554-4fe4-8a8a-2d163308e9ff",
   "resources": 2,
-  "last_change": "2026-12-19T16:55:07+00:00",
-  "last_type": "NOT_FINGERPRINTED",
-  "entity": "https://dadosabertos.aneel.gov.br/dataset/738e425b-5554-4fe4-8a8a-2d163308e9ff#8b6ab6bced22",
+  "last_change": "2026-12-20T11:57:35+00:00",
+  "last_type": "CONTENT_MOD",
+  "entity": "https://dadosabertos.aneel.gov.br/dataset/738e425b-5554-4fe4-8a8a-2d163308e9ff#28c8746dcca5",
   "portal_page": "https://dadosabertos.aneel.gov.br/dataset/tfsee"
  },
  "qs": {
@@ -56,17 +56,25 @@
    "status": "valid",
    "reason": null,
    "rate": 1.0,
-   "evaluated_at": "2026-12-20T04:44:58+00:00",
+   "evaluated_at": "2026-12-21T05:17:19+00:00",
    "current": true,
    "facts": {
-    "observations": 24,
+    "observations": 27,
     "critical_in_window": 0,
-    "entity": "https://dadosabertos.aneel.gov.br/dataset/738e425b-5554-4fe4-8a8a-2d163308e9ff#8b6ab6bced22"
+    "entity": "https://dadosabertos.aneel.gov.br/dataset/738e425b-5554-4fe4-8a8a-2d163308e9ff#28c8746dcca5"
    },
    "signals": []
   }
  },
  "findings": [
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-12-20T11:57:35+00:00",
+   "count": 7,
+   "en": "CONTENT_MOD in 7 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 7 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+  },
   {
    "layer": "L4",
    "kind": "simultaneous",
@@ -614,30 +622,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-20T04:45:16.382801+00:00",
+   "generated_at": "2026-12-21T05:17:54.468849+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/layer4.json",
      "commit": {
-      "sha": "ddf693a1b86176a53c2b3db35854db2612795e47",
-      "date": "2026-12-20T04:45:16Z"
+      "sha": "a560abcb825e975b8319dc980e55e35f64555ae6",
+      "date": "2026-12-21T05:17:55Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "b827cb13f456ff7b59db753251f4a91894f0fea6",
-      "date": "2026-12-20T09:37:52Z"
+      "sha": "f2b90f3a777258a6a8c65acd6d825c6016ae7d83",
+      "date": "2026-12-21T11:02:05Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/data/hash_store.json",
      "commit": {
-      "sha": "ddf693a1b86176a53c2b3db35854db2612795e47",
-      "date": "2026-12-20T04:45:16Z"
+      "sha": "a560abcb825e975b8319dc980e55e35f64555ae6",
+      "date": "2026-12-21T05:17:55Z"
      }
     }
    ],
@@ -689,19 +697,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-20T10:45:49+00:00",
+ "generated_at": "2026-12-21T12:53:56+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-aneel",
-  "commit": "46d469d28f51c1a93824e5033804b665c9cbf3cf",
-  "run_id": "50615069213"
+  "commit": "4198246896670c0aa658c96eb38da429599c6171",
+  "run_id": "50805002909"
  },
  "ficha": {
-  "id": "sha256:2213f00970a2fc694b026f7f882330fb9a6e2d16248387662a813fbbd1f8066f",
+  "id": "sha256:18ee326ccdc9f6a8faa43b4b81c0d6ccf8119f430d15a895bbcc2f100d03f067",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=tfsee",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-aneel/main/docs/data/fichas/tfsee.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'tfsee' (ANEEL), 2026-12-20, sha256:2213f00970a2fc69…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=tfsee",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'tfsee' (ANEEL), 2026-12-20, sha256:2213f00970a2fc69…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=tfsee"
+   "en": "5L-TEP Layer 5 record of 'tfsee' (ANEEL), 2026-12-21, sha256:18ee326ccdc9f6a8…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=tfsee",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'tfsee' (ANEEL), 2026-12-21, sha256:18ee326ccdc9f6a8…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=tfsee"
   }
  }
 }
