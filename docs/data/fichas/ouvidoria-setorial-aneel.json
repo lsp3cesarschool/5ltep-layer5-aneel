@@ -4,18 +4,16 @@
   "title": "Ouvidoria Setorial ANEEL",
   "id": "1206d323-ad8c-46c6-bc2d-9b731e42ee26",
   "resources": 19,
-  "last_change": "2026-12-21T05:17:19+00:00",
+  "last_change": "2026-12-22T00:23:48+00:00",
   "last_type": "NOT_FINGERPRINTED",
-  "entity": "https://dadosabertos.aneel.gov.br/dataset/1206d323-ad8c-46c6-bc2d-9b731e42ee26#c2b3e1efda1b",
+  "entity": "https://dadosabertos.aneel.gov.br/dataset/1206d323-ad8c-46c6-bc2d-9b731e42ee26#4daa0f312898",
   "portal_page": "https://dadosabertos.aneel.gov.br/dataset/ouvidoria-setorial-aneel"
  },
  "qs": {
   "kind": "none",
   "factor": 1.0,
-  "coverage": 0.2,
-  "valid_layers": [
-   "L4"
-  ],
+  "coverage": 0,
+  "valid_layers": [],
   "integrity": [],
   "band": null
  },
@@ -24,7 +22,7 @@
    "status": "missing",
    "reason": "l1_nothing_verifiable",
    "rate": null,
-   "evaluated_at": "2026-12-15T00:30:46+00:00",
+   "evaluated_at": "2026-12-21T12:00:22+00:00",
    "current": null,
    "facts": {
     "level": 1,
@@ -53,15 +51,15 @@
    "signals": []
   },
   "L4": {
-   "status": "valid",
-   "reason": null,
+   "status": "expired",
+   "reason": "summary_too_old",
    "rate": 1.0,
-   "evaluated_at": "2026-12-21T05:17:19+00:00",
-   "current": true,
+   "evaluated_at": "2026-12-22T00:23:48+00:00",
+   "current": null,
    "facts": {
-    "observations": 27,
+    "observations": 29,
     "critical_in_window": 0,
-    "entity": "https://dadosabertos.aneel.gov.br/dataset/1206d323-ad8c-46c6-bc2d-9b731e42ee26#c2b3e1efda1b"
+    "entity": "https://dadosabertos.aneel.gov.br/dataset/1206d323-ad8c-46c6-bc2d-9b731e42ee26#4daa0f312898"
    },
    "signals": [
     {
@@ -82,6 +80,14 @@
    "when": null,
    "en": "unreconciled divergence in the independent cross-check",
    "pt": "divergência não reconciliada no cross-check independente"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-12-21T14:54:54+00:00",
+   "count": 6,
+   "en": "CONTENT_MOD in 6 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 6 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
   },
   {
    "layer": "L4",
@@ -516,7 +522,7 @@
     "first_reported": "2026-12-21T12:53:56+00:00",
     "count": 1,
     "evaluated_at": "2026-12-21T05:17:19+00:00",
-    "status": "reported",
+    "status": "changed_signal_persists",
     "en": "unreconciled divergence in the independent cross-check",
     "pt": "divergência não reconciliada no cross-check independente",
     "digests": {
@@ -533,7 +539,8 @@
      "0b15d4cf-4d19-49e9-9ad8-8c81670182c7": "63fed67c920fb65a3245488d03182f0cb6c871ef9b1ac5f9edb3f6ec67404e68",
      "93d50388-a4dd-4c31-a9e6-065ade8078f3": "bef04a884078e8adcca526fd46f2e6acab528f08a5f68bfd65013c33fe30212b",
      "1ee51181-9d1f-40f1-ae6e-61719d276b28": "372797b84eb6be7656454ce8c51e3d358991860e511e4ba28b5c2314096b14e8"
-    }
+    },
+    "first_change_seen": "2026-12-22T12:37:11+00:00"
    }
   ],
   "closed": [
@@ -716,22 +723,22 @@
   "L1": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-15T00:41:25+00:00",
+   "generated_at": "2026-12-21T13:30:31+00:00",
    "files": [
     {
      "path": "results/layer1_summary.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer1-aneel/main/results/layer1_summary.json",
      "commit": {
-      "sha": "fe89e8614de985a54dc79e16f01183cd216ae361",
-      "date": "2026-12-15T00:41:25Z"
+      "sha": "a0c9e40baa889c0392fc07f62bd8033414da030d",
+      "date": "2026-12-21T13:30:32Z"
      }
     },
     {
      "path": "results/validation.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer1-aneel/main/results/validation.json",
      "commit": {
-      "sha": "fe89e8614de985a54dc79e16f01183cd216ae361",
-      "date": "2026-12-15T00:41:25Z"
+      "sha": "a0c9e40baa889c0392fc07f62bd8033414da030d",
+      "date": "2026-12-21T13:30:32Z"
      }
     }
    ],
@@ -780,30 +787,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-21T05:17:54.468849+00:00",
+   "generated_at": "2026-12-22T00:24:12.090824+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/layer4.json",
      "commit": {
-      "sha": "a560abcb825e975b8319dc980e55e35f64555ae6",
-      "date": "2026-12-21T05:17:55Z"
+      "sha": "f0dac636806cc3c95787e28c1fd661a72b2a9c92",
+      "date": "2026-12-22T00:24:12Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "f2b90f3a777258a6a8c65acd6d825c6016ae7d83",
-      "date": "2026-12-21T11:02:05Z"
+      "sha": "834204bae8a42f920f08c860f58a2458ef950191",
+      "date": "2026-12-22T10:36:23Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/data/hash_store.json",
      "commit": {
-      "sha": "a560abcb825e975b8319dc980e55e35f64555ae6",
-      "date": "2026-12-21T05:17:55Z"
+      "sha": "f0dac636806cc3c95787e28c1fd661a72b2a9c92",
+      "date": "2026-12-22T00:24:12Z"
      }
     }
    ],
@@ -855,19 +862,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-21T12:53:56+00:00",
+ "generated_at": "2026-12-22T12:37:11+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-aneel",
-  "commit": "4198246896670c0aa658c96eb38da429599c6171",
-  "run_id": "50805002909"
+  "commit": "c9803a88a8ef77afe44a3387a54f5b822ec4b78f",
+  "run_id": "51059190220"
  },
  "ficha": {
-  "id": "sha256:3b6fb975af24278fcae5a2589e1b700ce262f0372b65c7a3db35eab778d4e648",
+  "id": "sha256:011b24cbbe5fc375fa2e0833d119a830b02166909538fd02b880089fe7b59a5d",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=ouvidoria-setorial-aneel",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-aneel/main/docs/data/fichas/ouvidoria-setorial-aneel.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'ouvidoria-setorial-aneel' (ANEEL), 2026-12-21, sha256:3b6fb975af24278f…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=ouvidoria-setorial-aneel",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'ouvidoria-setorial-aneel' (ANEEL), 2026-12-21, sha256:3b6fb975af24278f…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=ouvidoria-setorial-aneel"
+   "en": "5L-TEP Layer 5 record of 'ouvidoria-setorial-aneel' (ANEEL), 2026-12-22, sha256:011b24cbbe5fc375…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=ouvidoria-setorial-aneel",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'ouvidoria-setorial-aneel' (ANEEL), 2026-12-22, sha256:011b24cbbe5fc375…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=ouvidoria-setorial-aneel"
   }
  }
 }

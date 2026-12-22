@@ -1,11 +1,11 @@
 {
  "layer": 5,
  "run": {
-  "generated_at": "2026-12-21T12:53:56+00:00",
+  "generated_at": "2026-12-22T12:37:11+00:00",
   "repository": "lsp3cesarschool/5ltep-layer5-aneel",
   "version": "0.1.0",
-  "commit": "4198246896670c0aa658c96eb38da429599c6171",
-  "run_id": "50805002909"
+  "commit": "c9803a88a8ef77afe44a3387a54f5b822ec4b78f",
+  "run_id": "51059190220"
  },
  "portal": {
   "portal_url": "https://dadosabertos.aneel.gov.br",
@@ -58,8 +58,8 @@
    "status": "ok",
    "reason": null,
    "detail": null,
-   "generated_at": "2026-12-15T00:41:25+00:00",
-   "age_days": 6.51,
+   "generated_at": "2026-12-21T13:30:31+00:00",
+   "age_days": 0.96,
    "validity_days": 14.0,
    "expired": false,
    "repository": "lsp3cesarschool/5ltep-layer1-aneel",
@@ -70,16 +70,16 @@
      "path": "results/layer1_summary.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer1-aneel/main/results/layer1_summary.json",
      "commit": {
-      "sha": "fe89e8614de985a54dc79e16f01183cd216ae361",
-      "date": "2026-12-15T00:41:25Z"
+      "sha": "a0c9e40baa889c0392fc07f62bd8033414da030d",
+      "date": "2026-12-21T13:30:32Z"
      }
     },
     {
      "path": "results/validation.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer1-aneel/main/results/validation.json",
      "commit": {
-      "sha": "fe89e8614de985a54dc79e16f01183cd216ae361",
-      "date": "2026-12-15T00:41:25Z"
+      "sha": "a0c9e40baa889c0392fc07f62bd8033414da030d",
+      "date": "2026-12-21T13:30:32Z"
      }
     }
    ],
@@ -102,7 +102,7 @@
    "reason": null,
    "detail": null,
    "generated_at": "2026-12-16T15:33:58+00:00",
-   "age_days": 4.89,
+   "age_days": 5.88,
    "validity_days": 14.0,
    "expired": false,
    "repository": "lsp3cesarschool/5ltep-layer2-aneel",
@@ -134,7 +134,7 @@
    "reason": null,
    "detail": null,
    "generated_at": "2026-12-05T15:27:57+00:00",
-   "age_days": 15.89,
+   "age_days": 16.88,
    "validity_days": 62.0,
    "expired": false,
    "repository": "lsp3cesarschool/5ltep-layer3-aneel",
@@ -165,10 +165,10 @@
    "status": "ok",
    "reason": null,
    "detail": null,
-   "generated_at": "2026-12-21T05:17:54.468849+00:00",
-   "age_days": 0.32,
+   "generated_at": "2026-12-22T00:24:12.090824+00:00",
+   "age_days": 0.51,
    "validity_days": 0.5,
-   "expired": false,
+   "expired": true,
    "repository": "lsp3cesarschool/5ltep-layer4-aneel",
    "dashboard": "https://lsp3cesarschool.github.io/5ltep-layer4-aneel/",
    "workflow": "https://github.com/lsp3cesarschool/5ltep-layer4-aneel/actions/workflows/monitor.yml",
@@ -177,24 +177,24 @@
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/layer4.json",
      "commit": {
-      "sha": "a560abcb825e975b8319dc980e55e35f64555ae6",
-      "date": "2026-12-21T05:17:55Z"
+      "sha": "f0dac636806cc3c95787e28c1fd661a72b2a9c92",
+      "date": "2026-12-22T00:24:12Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "f2b90f3a777258a6a8c65acd6d825c6016ae7d83",
-      "date": "2026-12-21T11:02:05Z"
+      "sha": "834204bae8a42f920f08c860f58a2458ef950191",
+      "date": "2026-12-22T10:36:23Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/data/hash_store.json",
      "commit": {
-      "sha": "a560abcb825e975b8319dc980e55e35f64555ae6",
-      "date": "2026-12-21T05:17:55Z"
+      "sha": "f0dac636806cc3c95787e28c1fd661a72b2a9c92",
+      "date": "2026-12-22T00:24:12Z"
      }
     }
    ],
@@ -232,32 +232,49 @@
   },
   "L4": {
    "reached": 72,
-   "valid": 72
+   "valid": 0
   }
  },
  "combinations": [
   {
-   "layers": [
-    "L4"
-   ],
+   "layers": [],
    "datasets": 42
   },
   {
    "layers": [
-    "L1",
-    "L4"
+    "L1"
    ],
    "datasets": 29
   },
   {
    "layers": [
-    "L3",
-    "L4"
+    "L3"
    ],
    "datasets": 1
   }
  ],
  "groups": [
+  {
+   "type": "CONTENT_MOD",
+   "when": "2026-12-22T00:23:48+00:00",
+   "datasets": [
+    "componentes-tarifarias",
+    "liberacao-para-operacao-comercial-de-empreendimentos-de-geracao",
+    "ralie-relatorio-de-acompanhamento-da-expansao-da-oferta-de-geracao-de-energia-eletrica"
+   ]
+  },
+  {
+   "type": "CONTENT_MOD",
+   "when": "2026-12-21T14:54:54+00:00",
+   "datasets": [
+    "ouvidoria-setorial-aneel",
+    "relacao-de-empreendimentos-de-geracao-distribuida",
+    "siga-sistema-de-informacoes-de-geracao-da-aneel",
+    "sigec-sistema-de-gestao-de-creditos",
+    "sistema-de-gestao-da-transmissao-siget",
+    "tarifas-distribuidoras-energia-eletrica"
+   ]
+  },
   {
    "type": "CONTENT_MOD",
    "when": "2026-12-20T11:57:35+00:00",
@@ -1169,27 +1186,27 @@
   ]
  },
  "inference": {
-  "open_signals": 19,
+  "open_signals": 18,
   "closed": {
-   "remediated_observed": 113,
+   "remediated_observed": 116,
    "cleared_without_data_change": 5,
    "withdrawn_observed": 0
   },
   "open_by_status": {
    "unchanged": 0,
-   "changed_signal_persists": 13,
+   "changed_signal_persists": 16,
    "not_reassessed": 0,
-   "reported": 6
+   "reported": 2
   },
   "median_days_to_first_change": 1.0,
-  "rounds_observed": 70
+  "rounds_observed": 71
  },
  "datasets": [
   {
    "name": "acrescimo-da-potencia-instalada",
    "title": "Acréscimo anual da potência instalada",
    "resources": 2,
-   "last_change": "2026-12-20T04:44:58+00:00",
+   "last_change": "2026-12-22T00:23:48+00:00",
    "layers": {
     "L1": {
      "status": "valid",
@@ -1213,40 +1230,40 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
-     "evaluated_at": "2026-12-21T05:17:19+00:00",
-     "current": true
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-22T00:23:48+00:00",
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.5,
+    "low": 0.3,
     "high": 1.0,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:0cdea566ed2cf76cf269121e7dde4771e9d87b2a903e3f2f056688a044eea515"
+   "ficha_id": "sha256:1eb344d0e78f6605a6ca20f95155f1246d3f87a8c4c536a31c7264ac4f9aba85"
   },
   {
    "name": "agentes-de-geracao-de-energia-eletrica",
    "title": "Agentes de Geração de Energia Elétrica",
    "resources": 2,
-   "last_change": "2026-12-21T05:17:19+00:00",
+   "last_change": "2026-12-22T00:23:48+00:00",
    "layers": {
     "L1": {
      "status": "missing",
@@ -1270,20 +1287,18 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
-     "evaluated_at": "2026-12-21T05:17:19+00:00",
-     "current": true
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-22T00:23:48+00:00",
+     "current": null
     }
    },
    "qs": {
     "kind": "none",
     "factor": 1.0,
-    "coverage": 0.2,
-    "valid_layers": [
-     "L4"
-    ],
+    "coverage": 0,
+    "valid_layers": [],
     "band": null,
     "integrity_open": false
    },
@@ -1291,13 +1306,13 @@
    "finding_kinds": [
     "simultaneous"
    ],
-   "ficha_id": "sha256:a17ef342953988ac2a2252e26d9891db251fb30df87b32c092f929f238998751"
+   "ficha_id": "sha256:3ea2c8c07952c12a0aeb2e32e27cf9e60c9ea1fa3d7679584dad0e2fd88ed884"
   },
   {
    "name": "agentes-do-setor-eletrico",
    "title": "Agentes do Setor Elétrico",
    "resources": 2,
-   "last_change": "2026-12-21T05:17:19+00:00",
+   "last_change": "2026-12-22T00:23:48+00:00",
    "layers": {
     "L1": {
      "status": "valid",
@@ -1321,28 +1336,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
-     "evaluated_at": "2026-12-21T05:17:19+00:00",
-     "current": true
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-22T00:23:48+00:00",
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.5,
+    "low": 0.3,
     "high": 1.0,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -1350,13 +1365,13 @@
    "finding_kinds": [
     "simultaneous"
    ],
-   "ficha_id": "sha256:9f0ebf97f7e262d7ad4815fb87324d0f540e259c6ed06aee40911160cbf508af"
+   "ficha_id": "sha256:a8125e517f1ac56e399ffed909a2d1c7da32fa5ea67d4e768651496c75e6fc91"
   },
   {
    "name": "atendimento-mmgd-mini-e-micro-geracao-distribuida",
    "title": "Atendimento a pedidos de conexões MMGD - Mini e Microgeração distribuída - pós Lei 14300",
    "resources": 11,
-   "last_change": "2026-12-21T05:17:19+00:00",
+   "last_change": "2026-12-22T00:23:48+00:00",
    "layers": {
     "L1": {
      "status": "missing",
@@ -1380,20 +1395,18 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
-     "evaluated_at": "2026-12-21T05:17:19+00:00",
-     "current": true
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-22T00:23:48+00:00",
+     "current": null
     }
    },
    "qs": {
     "kind": "none",
     "factor": 1.0,
-    "coverage": 0.2,
-    "valid_layers": [
-     "L4"
-    ],
+    "coverage": 0,
+    "valid_layers": [],
     "band": null,
     "integrity_open": false
    },
@@ -1401,13 +1414,13 @@
    "finding_kinds": [
     "simultaneous"
    ],
-   "ficha_id": "sha256:f1d4ad999d229ba15822283682a6b91169eaba976ce8820c1ab7d8e6191d419d"
+   "ficha_id": "sha256:202eb765ac7c8baf8f772d6db60dff6e421f07315a4531102f35cf181f2fcf8d"
   },
   {
    "name": "atendimento-ocorrencias-emergenciais",
    "title": "Atendimento às Ocorrências Emergenciais",
    "resources": 3,
-   "last_change": "2026-12-21T05:17:19+00:00",
+   "last_change": "2026-12-22T00:23:48+00:00",
    "layers": {
     "L1": {
      "status": "valid",
@@ -1431,28 +1444,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
-     "evaluated_at": "2026-12-21T05:17:19+00:00",
-     "current": true
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-22T00:23:48+00:00",
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.2,
+    "low": 0.0,
     "high": 0.7,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -1461,13 +1474,13 @@
     "signal",
     "simultaneous"
    ],
-   "ficha_id": "sha256:a3e9beea753926839b70bc9a084bd9e5abf28ee81f199cc7141f1ce880602a2d"
+   "ficha_id": "sha256:e43e4e71d7e13b79c7eeb2000c966a6755a466f068a414746cb038305d3862e5"
   },
   {
    "name": "atos-de-outorgas-de-geracao",
    "title": "Atos de Outorgas de Geração",
    "resources": 2,
-   "last_change": "2026-12-21T05:17:19+00:00",
+   "last_change": "2026-12-22T00:23:48+00:00",
    "layers": {
     "L1": {
      "status": "missing",
@@ -1491,20 +1504,18 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
-     "evaluated_at": "2026-12-21T05:17:19+00:00",
-     "current": true
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-22T00:23:48+00:00",
+     "current": null
     }
    },
    "qs": {
     "kind": "none",
     "factor": 1.0,
-    "coverage": 0.2,
-    "valid_layers": [
-     "L4"
-    ],
+    "coverage": 0,
+    "valid_layers": [],
     "band": null,
     "integrity_open": false
    },
@@ -1512,13 +1523,13 @@
    "finding_kinds": [
     "simultaneous"
    ],
-   "ficha_id": "sha256:3d3e9d4260c4f9c126c43028af71aa774c6736aaad4efe92482169700b0b5384"
+   "ficha_id": "sha256:86fad4e99dc9c5608757b2c24c82e3837027d64fb82985b3dc92ff979f4a02de"
   },
   {
    "name": "audiencias-e-consultas-publicas",
    "title": "Audiências e Consultas Públicas",
    "resources": 2,
-   "last_change": "2026-12-21T05:17:19+00:00",
+   "last_change": "2026-12-22T00:23:48+00:00",
    "layers": {
     "L1": {
      "status": "valid",
@@ -1542,28 +1553,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
-     "evaluated_at": "2026-12-21T05:17:19+00:00",
-     "current": true
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-22T00:23:48+00:00",
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.5,
+    "low": 0.3,
     "high": 1.0,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -1571,13 +1582,13 @@
    "finding_kinds": [
     "simultaneous"
    ],
-   "ficha_id": "sha256:6236a756451bb8e5a13d728648c0e9639977d4602a124bb1e32379b09c8f5fe2"
+   "ficha_id": "sha256:b1d8b9d7e9767fdf0890770579fdfb7d9ef97685f9b2bf545b414596e1c19b37"
   },
   {
    "name": "auto-de-infracao",
    "title": "Auto de Infração",
    "resources": 3,
-   "last_change": "2026-12-21T05:17:19+00:00",
+   "last_change": "2026-12-22T00:23:48+00:00",
    "layers": {
     "L1": {
      "status": "missing",
@@ -1601,28 +1612,28 @@
      "current": false
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
-     "evaluated_at": "2026-12-21T05:17:19+00:00",
-     "current": true
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-22T00:23:48+00:00",
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.4,
+    "coverage": 0.2,
     "valid_layers": [
-     "L3",
-     "L4"
+     "L3"
     ],
-    "low": 0.39166,
-    "high": 0.99166,
+    "low": 0.19166000000000002,
+    "high": 0.9916600000000001,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L1",
-     "L2"
+     "L2",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -1632,7 +1643,7 @@
     "signal",
     "simultaneous"
    ],
-   "ficha_id": "sha256:ffb09f15edd9565e1bd13b195e25cf1e59101eb450babd1379e27d289ac5caf1"
+   "ficha_id": "sha256:470571d63558925e0b3e578436f878a01217615d6e494be549a66bca5fbc99cf"
   },
   {
    "name": "autos-de-infracao-cadastrados-pelas-areas-de-fiscalizacao-modelo-vigente-ate-2015",
@@ -1644,7 +1655,7 @@
      "status": "missing",
      "rate": null,
      "reason": "l1_level0",
-     "evaluated_at": "2026-12-14T21:53:45+00:00",
+     "evaluated_at": "2026-12-21T12:31:19+00:00",
      "current": null
     },
     "L2": {
@@ -1662,32 +1673,30 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
-     "evaluated_at": "2026-12-21T05:17:19+00:00",
-     "current": true
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-22T00:23:48+00:00",
+     "current": null
     }
    },
    "qs": {
     "kind": "none",
     "factor": 1.0,
-    "coverage": 0.2,
-    "valid_layers": [
-     "L4"
-    ],
+    "coverage": 0,
+    "valid_layers": [],
     "band": null,
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:7ad624331c93750070a0e08d491f527789dcfa0dfaa3f567b8b471b80944f83d"
+   "ficha_id": "sha256:68be6448851172600eba9f5a1a5bfcb9d7fb75e7aed950e4f39b54440edcd557"
   },
   {
    "name": "bandeiras-tarifarias",
    "title": "Bandeiras Tarifárias",
    "resources": 6,
-   "last_change": "2026-12-21T05:17:19+00:00",
+   "last_change": "2026-12-22T00:23:48+00:00",
    "layers": {
     "L1": {
      "status": "missing",
@@ -1711,20 +1720,18 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
-     "evaluated_at": "2026-12-21T05:17:19+00:00",
-     "current": true
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-22T00:23:48+00:00",
+     "current": null
     }
    },
    "qs": {
     "kind": "none",
     "factor": 1.0,
-    "coverage": 0.2,
-    "valid_layers": [
-     "L4"
-    ],
+    "coverage": 0,
+    "valid_layers": [],
     "band": null,
     "integrity_open": false
    },
@@ -1732,19 +1739,19 @@
    "finding_kinds": [
     "simultaneous"
    ],
-   "ficha_id": "sha256:987ff77c625b2c609e82a204bc94d86ddfd2233dd2236be07ddea6d9e98fad3f"
+   "ficha_id": "sha256:4bac3c66f8c055f0305f82b0ef1c4196d34643c43038f7e224074ad4e4b84f54"
   },
   {
    "name": "base-de-dados-geografica-da-distribuidora-bdgd",
    "title": "Base de Dados Geográfica da Distribuidora - BDGD",
    "resources": 6,
-   "last_change": "2026-12-21T05:17:19+00:00",
+   "last_change": "2026-12-22T00:23:48+00:00",
    "layers": {
     "L1": {
      "status": "missing",
      "rate": null,
      "reason": "l1_level0",
-     "evaluated_at": "2026-12-14T22:19:43+00:00",
+     "evaluated_at": "2026-12-21T12:33:59+00:00",
      "current": null
     },
     "L2": {
@@ -1762,38 +1769,36 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
-     "evaluated_at": "2026-12-21T05:17:19+00:00",
-     "current": true
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-22T00:23:48+00:00",
+     "current": null
     }
    },
    "qs": {
     "kind": "none",
     "factor": 1.0,
-    "coverage": 0.2,
-    "valid_layers": [
-     "L4"
-    ],
+    "coverage": 0,
+    "valid_layers": [],
     "band": null,
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:76f6aed2707aab7b127c8713daea09b1df8507e487d7f044514cbf20ef366e16"
+   "ficha_id": "sha256:b0a07eb85942c28215d70080f802d39c7e62e71b9224851034447f547085e2b8"
   },
   {
    "name": "beneficiarios-da-cde",
    "title": "Beneficiários da Conta de Desenvolvimento Energético - CDE",
    "resources": 110,
-   "last_change": "2026-12-21T05:17:19+00:00",
+   "last_change": "2026-12-21T14:54:54+00:00",
    "layers": {
     "L1": {
      "status": "valid",
      "rate": 0.0,
      "reason": null,
-     "evaluated_at": "2026-12-15T00:38:14+00:00",
+     "evaluated_at": "2026-12-21T13:24:23+00:00",
      "current": false
     },
     "L2": {
@@ -1811,28 +1816,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
-     "evaluated_at": "2026-12-21T05:17:19+00:00",
-     "current": true
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-22T00:23:48+00:00",
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.2,
+    "low": 0.0,
     "high": 0.7,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -1840,13 +1845,13 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:45ee471bf9c6c9d941d3d74d036709ff8ce34403972e5c383302285e2bee0b02"
+   "ficha_id": "sha256:c766f1b8979a332533646d90bdadda6fb9347adf470000abe3f21f42636f2adf"
   },
   {
    "name": "bpr-banco-de-precos-de-referencia-linha-de-transmissao",
    "title": "BPR - Banco de Preços de Referência (linha de transmissão)",
    "resources": 50,
-   "last_change": "2026-12-20T04:44:58+00:00",
+   "last_change": "2026-12-22T00:23:48+00:00",
    "layers": {
     "L1": {
      "status": "missing",
@@ -1870,20 +1875,18 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
-     "evaluated_at": "2026-12-21T05:17:19+00:00",
-     "current": true
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-22T00:23:48+00:00",
+     "current": null
     }
    },
    "qs": {
     "kind": "none",
     "factor": 1.0,
-    "coverage": 0.2,
-    "valid_layers": [
-     "L4"
-    ],
+    "coverage": 0,
+    "valid_layers": [],
     "band": null,
     "integrity_open": false
    },
@@ -1891,13 +1894,13 @@
    "finding_kinds": [
     "simultaneous"
    ],
-   "ficha_id": "sha256:a50c817474d56c48bdcfc73f728d143f405420c734576adc6af8e1330c925b76"
+   "ficha_id": "sha256:a54988a8aa8738d9312db7fd5f1d6092addfcc7ad408477820daa89576baf174"
   },
   {
    "name": "bpr-banco-de-precos-de-referencia-subestacao",
    "title": "BPR - Banco de Preços de Referência (subestação)",
    "resources": 8,
-   "last_change": "2026-12-20T11:57:35+00:00",
+   "last_change": "2026-12-22T00:23:48+00:00",
    "layers": {
     "L1": {
      "status": "missing",
@@ -1921,20 +1924,18 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
-     "evaluated_at": "2026-12-21T05:17:19+00:00",
-     "current": true
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-22T00:23:48+00:00",
+     "current": null
     }
    },
    "qs": {
     "kind": "none",
     "factor": 1.0,
-    "coverage": 0.2,
-    "valid_layers": [
-     "L4"
-    ],
+    "coverage": 0,
+    "valid_layers": [],
     "band": null,
     "integrity_open": false
    },
@@ -1942,13 +1943,13 @@
    "finding_kinds": [
     "simultaneous"
    ],
-   "ficha_id": "sha256:e2446a9ec1aa21ffc7c2465d6402a0fbce8273ab171e9c26e645c4514fb1c678"
+   "ficha_id": "sha256:e32d338e30da0187ae10420e464a22e0d6ee9ae9f8500f6d361a8d5a418ae7fd"
   },
   {
    "name": "capacidade-instalada-por-unidade-da-federacao",
    "title": "Capacidade Instalada por Unidade da Federação",
    "resources": 2,
-   "last_change": "2026-12-20T04:44:58+00:00",
+   "last_change": "2026-12-22T00:23:48+00:00",
    "layers": {
     "L1": {
      "status": "valid",
@@ -1972,40 +1973,40 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
-     "evaluated_at": "2026-12-21T05:17:19+00:00",
-     "current": true
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-22T00:23:48+00:00",
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.5,
+    "low": 0.3,
     "high": 1.0,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:517da39dff3f42f07842d456dabd1103415b8118b16538a6185eaac9e4a89656"
+   "ficha_id": "sha256:ad3576c21662cdc4e6544c802cf0a0fddf836b5a70d12765aaa356f12f8dbe94"
   },
   {
    "name": "cfurh",
    "title": "CFURH - Compensação Financeira pela Utilização de Recursos Hídricos",
    "resources": 20,
-   "last_change": "2026-12-21T05:17:19+00:00",
+   "last_change": "2026-12-22T00:23:48+00:00",
    "layers": {
     "L1": {
      "status": "valid",
@@ -2029,28 +2030,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
-     "evaluated_at": "2026-12-21T05:17:19+00:00",
-     "current": true
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-22T00:23:48+00:00",
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.3875,
+    "low": 0.1875,
     "high": 0.8875,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -2059,19 +2060,19 @@
     "signal",
     "simultaneous"
    ],
-   "ficha_id": "sha256:176b8627cbaa492803b19f0530f8a64f16653a85cb01e76042f840826dcaffd4"
+   "ficha_id": "sha256:7c26e06ebc9d60ecf161af2b19f8859c4d13d159563459f64f9151fbe46db47b"
   },
   {
    "name": "compensacao-financeira-royalties",
    "title": "Compensação Financeira / Royalties",
    "resources": 4,
-   "last_change": "2026-12-21T05:17:19+00:00",
+   "last_change": "2026-12-21T14:54:54+00:00",
    "layers": {
     "L1": {
      "status": "missing",
      "rate": null,
      "reason": "l1_nothing_verifiable",
-     "evaluated_at": "2026-12-14T21:57:41+00:00",
+     "evaluated_at": "2026-12-21T12:36:45+00:00",
      "current": null
     },
     "L2": {
@@ -2089,38 +2090,36 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
-     "evaluated_at": "2026-12-21T05:17:19+00:00",
-     "current": true
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-22T00:23:48+00:00",
+     "current": null
     }
    },
    "qs": {
     "kind": "none",
     "factor": 1.0,
-    "coverage": 0.2,
-    "valid_layers": [
-     "L4"
-    ],
+    "coverage": 0,
+    "valid_layers": [],
     "band": null,
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:ce288f62118c30e505482fe30f17a4927b92bdad944391ff40aac600c91d9c18"
+   "ficha_id": "sha256:8f2f6f6396e3e8776ced970bd5d73a95f1f07c47a87db5dadf3fc7837a74e342"
   },
   {
    "name": "componentes-tarifarias",
    "title": "Componentes Tarifárias",
    "resources": 31,
-   "last_change": "2026-12-21T05:17:19+00:00",
+   "last_change": "2026-12-22T00:23:48+00:00",
    "layers": {
     "L1": {
      "status": "missing",
      "rate": null,
      "reason": "l1_nothing_verifiable",
-     "evaluated_at": "2026-12-14T21:35:43+00:00",
+     "evaluated_at": "2026-12-21T11:59:47+00:00",
      "current": null
     },
     "L2": {
@@ -2138,34 +2137,33 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
-     "evaluated_at": "2026-12-21T05:17:19+00:00",
-     "current": true
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-22T00:23:48+00:00",
+     "current": null
     }
    },
    "qs": {
     "kind": "none",
     "factor": 1.0,
-    "coverage": 0.2,
-    "valid_layers": [
-     "L4"
-    ],
+    "coverage": 0,
+    "valid_layers": [],
     "band": null,
     "integrity_open": false
    },
-   "findings": 25,
+   "findings": 27,
    "finding_kinds": [
+    "signal",
     "simultaneous"
    ],
-   "ficha_id": "sha256:1198ac5b0f07a6b4fa2d15c82610f9d52bff4ac76a407425c0bef23b24d1c33d"
+   "ficha_id": "sha256:f9e8d42023bd81a6a44c12c9bbf8be54d9a4d0c306a11261e3565150ac54eb78"
   },
   {
    "name": "composicao-societaria-polimero",
    "title": "Composição Societária - Polímero",
    "resources": 3,
-   "last_change": "2026-12-21T05:17:19+00:00",
+   "last_change": "2026-12-22T00:23:48+00:00",
    "layers": {
     "L1": {
      "status": "valid",
@@ -2189,34 +2187,34 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
-     "evaluated_at": "2026-12-21T05:17:19+00:00",
-     "current": true
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-22T00:23:48+00:00",
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.5,
+    "low": 0.3,
     "high": 1.0,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:a9423ce02d2a806ffa294ef93feed90c07a0324b9971f9f438f3236d7e123ebe"
+   "ficha_id": "sha256:5504a1950f19e90887c89f559852b3db3fdd65ebbc1e3c9477d4f9fa8aa8163c"
   },
   {
    "name": "conta-desenvolvimento-energetico-cde-custeio-dos-beneficios-tarifarios",
@@ -2246,28 +2244,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
-     "evaluated_at": "2026-12-21T05:17:19+00:00",
-     "current": true
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-22T00:23:48+00:00",
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.5,
+    "low": 0.3,
     "high": 1.0,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -2275,13 +2273,13 @@
    "finding_kinds": [
     "simultaneous"
    ],
-   "ficha_id": "sha256:ea8a6b7d3f2c34a6ef04a0c4baf05da84db10a7887fcf2c2a741f8dcb702f709"
+   "ficha_id": "sha256:c380bd262358b5277a75c1db094dfa30ff679aa20ceb9679c8e83fa77d09c921"
   },
   {
    "name": "ctr-curva-de-carga",
    "title": "CTR - Curva de Carga",
    "resources": 6,
-   "last_change": "2026-12-21T05:17:19+00:00",
+   "last_change": "2026-12-22T00:23:48+00:00",
    "layers": {
     "L1": {
      "status": "valid",
@@ -2305,28 +2303,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
-     "evaluated_at": "2026-12-21T05:17:19+00:00",
-     "current": true
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-22T00:23:48+00:00",
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.5,
+    "low": 0.3,
     "high": 1.0,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -2334,19 +2332,19 @@
    "finding_kinds": [
     "simultaneous"
    ],
-   "ficha_id": "sha256:e6bee899e37e9b917e72a2db4cd5c1cedc484a86b2dbdbe032a7ea68f9a4c135"
+   "ficha_id": "sha256:e1deb0db4e0b2ba9643b8661839d06f6b508c2352b58be525f647d2c8d7f37dd"
   },
   {
    "name": "desempenho-das-concessionarias-de-transmissao",
    "title": "Desempenho das concessionárias de transmissão",
    "resources": 4,
-   "last_change": "2026-12-18T21:51:19+00:00",
+   "last_change": "2026-12-21T14:54:54+00:00",
    "layers": {
     "L1": {
      "status": "missing",
      "rate": null,
      "reason": "l1_nothing_verifiable",
-     "evaluated_at": "2026-12-14T21:59:37+00:00",
+     "evaluated_at": "2026-12-21T12:40:41+00:00",
      "current": null
     },
     "L2": {
@@ -2364,32 +2362,30 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
-     "evaluated_at": "2026-12-21T05:17:19+00:00",
-     "current": true
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-22T00:23:48+00:00",
+     "current": null
     }
    },
    "qs": {
     "kind": "none",
     "factor": 1.0,
-    "coverage": 0.2,
-    "valid_layers": [
-     "L4"
-    ],
+    "coverage": 0,
+    "valid_layers": [],
     "band": null,
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:aacfacd6c523125a494bdc2375178e4b46b8ea7c76f01aa18d69b779a30755fc"
+   "ficha_id": "sha256:ae81d03bdd473c21a759beb77d48c11db3d29549f92c28abc256f0824dc85beb"
   },
   {
    "name": "empreendimento-hidreletrico-em-estudo",
    "title": "Empreendimento hidrelétrico em estudo",
    "resources": 3,
-   "last_change": "2026-12-21T05:17:19+00:00",
+   "last_change": "2026-12-22T00:23:48+00:00",
    "layers": {
     "L1": {
      "status": "missing",
@@ -2413,20 +2409,18 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
-     "evaluated_at": "2026-12-21T05:17:19+00:00",
-     "current": true
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-22T00:23:48+00:00",
+     "current": null
     }
    },
    "qs": {
     "kind": "none",
     "factor": 1.0,
-    "coverage": 0.2,
-    "valid_layers": [
-     "L4"
-    ],
+    "coverage": 0,
+    "valid_layers": [],
     "band": null,
     "integrity_open": false
    },
@@ -2434,13 +2428,13 @@
    "finding_kinds": [
     "simultaneous"
    ],
-   "ficha_id": "sha256:c8f32816b591432fffc42904633f165934a1bb116e8b61b01aa493fd124dec86"
+   "ficha_id": "sha256:ea316aa6d958c05b673a64c201ff7e85cc3765c5c28f0a65e52f1496b6989782"
   },
   {
    "name": "empreendimentos-em-operacao",
    "title": "Quantidade de empreendimentos de geração de energia em operação",
    "resources": 2,
-   "last_change": "2026-12-21T05:17:19+00:00",
+   "last_change": "2026-12-21T14:54:54+00:00",
    "layers": {
     "L1": {
      "status": "valid",
@@ -2464,28 +2458,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
-     "evaluated_at": "2026-12-21T05:17:19+00:00",
-     "current": true
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-22T00:23:48+00:00",
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.5,
+    "low": 0.3,
     "high": 1.0,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -2493,7 +2487,7 @@
    "finding_kinds": [
     "simultaneous"
    ],
-   "ficha_id": "sha256:9733c2b4646aa34cbf5d2c31a52aeeae7d9bf82c17e5b203e31c8264121134e4"
+   "ficha_id": "sha256:fee98cb01758a9894b90697f8b645f4c556376f7d6d5ecff465580b1f4cd2320"
   },
   {
    "name": "evento-situacao-de-emergencia",
@@ -2523,20 +2517,18 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
-     "evaluated_at": "2026-12-21T05:17:19+00:00",
-     "current": true
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-22T00:23:48+00:00",
+     "current": null
     }
    },
    "qs": {
     "kind": "none",
     "factor": 1.0,
-    "coverage": 0.2,
-    "valid_layers": [
-     "L4"
-    ],
+    "coverage": 0,
+    "valid_layers": [],
     "band": null,
     "integrity_open": false
    },
@@ -2545,7 +2537,7 @@
     "scope",
     "simultaneous"
    ],
-   "ficha_id": "sha256:267634a20854d4fb0011b9781cabd06b095dc6b1c554eb93e3bd3b44ee636c9c"
+   "ficha_id": "sha256:96c15e692307451b206d4b060906947b3e4c136dbdaf436da6282dcc84a25ff8"
   },
   {
    "name": "fiscalizacao-economica-e-financeira",
@@ -2557,7 +2549,7 @@
      "status": "missing",
      "rate": null,
      "reason": "l1_nothing_verifiable",
-     "evaluated_at": "2026-12-14T22:01:43+00:00",
+     "evaluated_at": "2026-12-21T12:43:40+00:00",
      "current": null
     },
     "L2": {
@@ -2575,32 +2567,30 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
-     "evaluated_at": "2026-12-21T05:17:19+00:00",
-     "current": true
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-22T00:23:48+00:00",
+     "current": null
     }
    },
    "qs": {
     "kind": "none",
     "factor": 1.0,
-    "coverage": 0.2,
-    "valid_layers": [
-     "L4"
-    ],
+    "coverage": 0,
+    "valid_layers": [],
     "band": null,
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:61cc065fe97a0033ece4d04e8ccc8e8debd81fb3b2280dee2c3515aaf3de72e3"
+   "ficha_id": "sha256:708664eb6f906b4a02592712f81a0c1d39250810e6e8e92194fef14a120fe0e1"
   },
   {
    "name": "fsb-fiscalizacao-de-seguranca-de-barragens",
    "title": "FSB - Fiscalização de Segurança de Barragens",
    "resources": 2,
-   "last_change": "2026-12-20T11:57:35+00:00",
+   "last_change": "2026-12-22T00:23:48+00:00",
    "layers": {
     "L1": {
      "status": "missing",
@@ -2624,20 +2614,18 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
-     "evaluated_at": "2026-12-21T05:17:19+00:00",
-     "current": true
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-22T00:23:48+00:00",
+     "current": null
     }
    },
    "qs": {
     "kind": "none",
     "factor": 1.0,
-    "coverage": 0.2,
-    "valid_layers": [
-     "L4"
-    ],
+    "coverage": 0,
+    "valid_layers": [],
     "band": null,
     "integrity_open": false
    },
@@ -2645,7 +2633,7 @@
    "finding_kinds": [
     "simultaneous"
    ],
-   "ficha_id": "sha256:342d76c9a42e7c2a5f428219806d59be3902f7e32905e44130f28596d850c6fc"
+   "ficha_id": "sha256:ace197958fa65c439010cdf9932bedf4d617c0dda302e27cdac6718205e23dbb"
   },
   {
    "name": "gcem-gestao-de-informacoes-de-campos-eletromagneticos",
@@ -2675,20 +2663,18 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
-     "evaluated_at": "2026-12-21T05:17:19+00:00",
-     "current": true
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-22T00:23:48+00:00",
+     "current": null
     }
    },
    "qs": {
     "kind": "none",
     "factor": 1.0,
-    "coverage": 0.2,
-    "valid_layers": [
-     "L4"
-    ],
+    "coverage": 0,
+    "valid_layers": [],
     "band": null,
     "integrity_open": false
    },
@@ -2696,19 +2682,19 @@
    "finding_kinds": [
     "simultaneous"
    ],
-   "ficha_id": "sha256:3867628f1d37814698657e47fc6527d3365095175862a0ce3dea67d78263996b"
+   "ficha_id": "sha256:09fc0c70fd57988ee3e870ccc721b98f44456fbe1d28f0018559a18b605e245c"
   },
   {
    "name": "geracao",
    "title": "Fiscalização da Geração (descontinuado)",
    "resources": 4,
-   "last_change": "2026-12-20T04:44:58+00:00",
+   "last_change": "2026-12-22T00:23:48+00:00",
    "layers": {
     "L1": {
      "status": "missing",
      "rate": null,
      "reason": "l1_nothing_verifiable",
-     "evaluated_at": "2026-12-14T22:03:54+00:00",
+     "evaluated_at": "2026-12-21T12:46:41+00:00",
      "current": null
     },
     "L2": {
@@ -2726,32 +2712,30 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
-     "evaluated_at": "2026-12-21T05:17:19+00:00",
-     "current": true
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-22T00:23:48+00:00",
+     "current": null
     }
    },
    "qs": {
     "kind": "none",
     "factor": 1.0,
-    "coverage": 0.2,
-    "valid_layers": [
-     "L4"
-    ],
+    "coverage": 0,
+    "valid_layers": [],
     "band": null,
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:6f28f2ab5bedd7ddd840e7643bb2d123c8e20bd0ddefe5c38808712ac20a8041"
+   "ficha_id": "sha256:8777470b569e0227cc1e0fa61999a9c9a5209cd60c303ad146761f22795016fb"
   },
   {
    "name": "indger-indicadores-gerenciais-da-distribuicao",
    "title": "INDGER - Indicadores Gerenciais da Distribuição",
    "resources": 13,
-   "last_change": "2026-12-21T05:17:19+00:00",
+   "last_change": "2026-12-22T00:23:48+00:00",
    "layers": {
     "L1": {
      "status": "valid",
@@ -2775,28 +2759,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
-     "evaluated_at": "2026-12-21T05:17:19+00:00",
-     "current": true
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-22T00:23:48+00:00",
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.5,
+    "low": 0.3,
     "high": 1.0,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -2804,13 +2788,13 @@
    "finding_kinds": [
     "simultaneous"
    ],
-   "ficha_id": "sha256:6f629f725608a717d787534e0c08bfe8423d8b5badaf9294ce0d39fb46ee6419"
+   "ficha_id": "sha256:7f4c39f81674f37f224b1a408b036fd6f6d5b5246566a206329c536c34b3d730"
   },
   {
    "name": "indicadores-coletivos-de-continuidade-dec-e-fec",
    "title": "Indicadores Coletivos de Continuidade (DEC e FEC)",
    "resources": 17,
-   "last_change": "2026-12-21T05:17:19+00:00",
+   "last_change": "2026-12-22T00:23:48+00:00",
    "layers": {
     "L1": {
      "status": "valid",
@@ -2834,28 +2818,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
-     "evaluated_at": "2026-12-21T05:17:19+00:00",
-     "current": true
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-22T00:23:48+00:00",
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.5,
+    "low": 0.3,
     "high": 1.0,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -2864,13 +2848,13 @@
     "signal",
     "simultaneous"
    ],
-   "ficha_id": "sha256:bb8c0eade043f15c4a8eff13dbcad49cbfb2c1c6c2f7bb4cc834d5ede88b5e9d"
+   "ficha_id": "sha256:5d370f715b2fae08c040d44898516ed3850e3ea8ea0c54ce139b35f1784494ee"
   },
   {
    "name": "indicadores-de-conformidade-do-nivel-de-tensao-em-regime-permanente",
    "title": "Indicadores de Conformidade do Nível de Tensão em Regime Permanente",
    "resources": 7,
-   "last_change": "2026-12-20T04:44:58+00:00",
+   "last_change": "2026-12-22T00:23:48+00:00",
    "layers": {
     "L1": {
      "status": "valid",
@@ -2894,28 +2878,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
-     "evaluated_at": "2026-12-21T05:17:19+00:00",
-     "current": true
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-22T00:23:48+00:00",
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.2,
+    "low": 0.0,
     "high": 0.7,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -2924,7 +2908,7 @@
     "signal",
     "simultaneous"
    ],
-   "ficha_id": "sha256:8a543f8fbefb1f26eff964c92a3d6c561bff6c9a11ffc24ec37ce3da3de808ec"
+   "ficha_id": "sha256:c821c975baf39b0e929cb0f8aca766c91a64e6a614ba8f76643a0190b6d1f2da"
   },
   {
    "name": "indicadores-de-qualidade-do-atendimento-telefonico",
@@ -2954,20 +2938,18 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
-     "evaluated_at": "2026-12-21T05:17:19+00:00",
-     "current": true
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-22T00:23:48+00:00",
+     "current": null
     }
    },
    "qs": {
     "kind": "none",
     "factor": 1.0,
-    "coverage": 0.2,
-    "valid_layers": [
-     "L4"
-    ],
+    "coverage": 0,
+    "valid_layers": [],
     "band": null,
     "integrity_open": false
    },
@@ -2975,7 +2957,7 @@
    "finding_kinds": [
     "simultaneous"
    ],
-   "ficha_id": "sha256:ca87b9b17490a7352e9567ee60b1a821a7c11b0813de425c959d74ef520d64e9"
+   "ficha_id": "sha256:7e6c858685ed37472eefcde81ffe89a544cf0389d90a66183ffe4e88754ab06c"
   },
   {
    "name": "indicadores-quantitativos-modelo-vigente-ate-2015",
@@ -2987,7 +2969,7 @@
      "status": "missing",
      "rate": null,
      "reason": "l1_level0",
-     "evaluated_at": "2026-12-14T22:05:57+00:00",
+     "evaluated_at": "2026-12-21T12:49:07+00:00",
      "current": null
     },
     "L2": {
@@ -3005,32 +2987,30 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
-     "evaluated_at": "2026-12-21T05:17:19+00:00",
-     "current": true
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-22T00:23:48+00:00",
+     "current": null
     }
    },
    "qs": {
     "kind": "none",
     "factor": 1.0,
-    "coverage": 0.2,
-    "valid_layers": [
-     "L4"
-    ],
+    "coverage": 0,
+    "valid_layers": [],
     "band": null,
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:940837755cdf66e4acc1cf459420296acca720c0540d567297fcc3db97cff5bd"
+   "ficha_id": "sha256:157aca66a63374f94a2f68d9b53e8af3b443179a8d383c5958a106b162228ced"
   },
   {
    "name": "indice-aneel-de-satisfacao-do-consumidor-iasc",
    "title": "Índice ANEEL de Satisfação do Consumidor (IASC)",
    "resources": 2,
-   "last_change": "2026-12-20T17:11:11+00:00",
+   "last_change": "2026-12-22T00:23:48+00:00",
    "layers": {
     "L1": {
      "status": "missing",
@@ -3054,32 +3034,30 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
-     "evaluated_at": "2026-12-21T05:17:19+00:00",
-     "current": true
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-22T00:23:48+00:00",
+     "current": null
     }
    },
    "qs": {
     "kind": "none",
     "factor": 1.0,
-    "coverage": 0.2,
-    "valid_layers": [
-     "L4"
-    ],
+    "coverage": 0,
+    "valid_layers": [],
     "band": null,
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:46de3746d1a28598f77494ac469d649dd3883a56a1fbd6f250ec4a4b30ca0b64"
+   "ficha_id": "sha256:6e984a71ec811d529d48784061a47db1e1dca912234a3737fa642aaed4de8ae7"
   },
   {
    "name": "indqual-inadimplencia",
    "title": "Indqual Inadimplência",
    "resources": 3,
-   "last_change": "2026-12-21T05:17:19+00:00",
+   "last_change": "2026-12-22T00:23:48+00:00",
    "layers": {
     "L1": {
      "status": "valid",
@@ -3103,28 +3081,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
-     "evaluated_at": "2026-12-21T05:17:19+00:00",
-     "current": true
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-22T00:23:48+00:00",
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.2,
+    "low": 0.0,
     "high": 0.7,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -3133,13 +3111,13 @@
     "signal",
     "simultaneous"
    ],
-   "ficha_id": "sha256:576e3f34f9ea4453be0bbd4c662b4c42247df271a92aaf5e4d74af3ebc8d99f9"
+   "ficha_id": "sha256:ca6ba6d284c67545754c2ab14a74a604c0150346829827d607093a141d9c5f60"
   },
   {
    "name": "indqual-municipio",
    "title": "IndQual Município",
    "resources": 2,
-   "last_change": "2026-12-21T05:17:19+00:00",
+   "last_change": "2026-12-22T00:23:48+00:00",
    "layers": {
     "L1": {
      "status": "missing",
@@ -3163,20 +3141,18 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
-     "evaluated_at": "2026-12-21T05:17:19+00:00",
-     "current": true
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-22T00:23:48+00:00",
+     "current": null
     }
    },
    "qs": {
     "kind": "none",
     "factor": 1.0,
-    "coverage": 0.2,
-    "valid_layers": [
-     "L4"
-    ],
+    "coverage": 0,
+    "valid_layers": [],
     "band": null,
     "integrity_open": false
    },
@@ -3184,19 +3160,19 @@
    "finding_kinds": [
     "simultaneous"
    ],
-   "ficha_id": "sha256:299f28e506139eafac60f66c3b62dbf2554684e21b6dfd47c30b5f765d8da751"
+   "ficha_id": "sha256:fdc4535d5c4c4a59e15cae6d1c7dcd3b47724849b33e7d06e52278197817c564"
   },
   {
    "name": "interrupcoes-de-energia-eletrica-nas-redes-de-distribuicao",
    "title": "Interrupções de Energia Elétrica nas Redes de Distribuição",
    "resources": 22,
-   "last_change": "2026-12-21T05:17:19+00:00",
+   "last_change": "2026-12-22T00:23:48+00:00",
    "layers": {
     "L1": {
      "status": "missing",
      "rate": null,
      "reason": "l1_level0",
-     "evaluated_at": "2026-12-14T21:14:36+00:00",
+     "evaluated_at": "2026-12-21T13:25:26+00:00",
      "current": null
     },
     "L2": {
@@ -3214,20 +3190,18 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
-     "evaluated_at": "2026-12-21T05:17:19+00:00",
-     "current": true
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-22T00:23:48+00:00",
+     "current": null
     }
    },
    "qs": {
     "kind": "none",
     "factor": 1.0,
-    "coverage": 0.2,
-    "valid_layers": [
-     "L4"
-    ],
+    "coverage": 0,
+    "valid_layers": [],
     "band": null,
     "integrity_open": false
    },
@@ -3236,19 +3210,19 @@
     "scope",
     "simultaneous"
    ],
-   "ficha_id": "sha256:37886c7fc4c7466d96a9d30f387984ac210ec14c9e109d3fe97c6111bc874832"
+   "ficha_id": "sha256:460ce2902c23b1e7ef9859c02fc9d92e7f8b5e8d039ee05ed9bee3d646011fef"
   },
   {
    "name": "liberacao-para-operacao-comercial-de-empreendimentos-de-geracao",
    "title": "Liberação para operação comercial de empreendimentos de geração",
    "resources": 4,
-   "last_change": "2026-12-21T05:17:19+00:00",
+   "last_change": "2026-12-22T00:23:48+00:00",
    "layers": {
     "L1": {
      "status": "missing",
      "rate": null,
      "reason": "l1_level0",
-     "evaluated_at": "2026-12-14T21:34:10+00:00",
+     "evaluated_at": "2026-12-21T11:57:11+00:00",
      "current": null
     },
     "L2": {
@@ -3266,29 +3240,27 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
-     "evaluated_at": "2026-12-21T05:17:19+00:00",
-     "current": true
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-22T00:23:48+00:00",
+     "current": null
     }
    },
    "qs": {
     "kind": "none",
     "factor": 1.0,
-    "coverage": 0.2,
-    "valid_layers": [
-     "L4"
-    ],
+    "coverage": 0,
+    "valid_layers": [],
     "band": null,
     "integrity_open": false
    },
-   "findings": 9,
+   "findings": 10,
    "finding_kinds": [
     "scope",
     "simultaneous"
    ],
-   "ficha_id": "sha256:04113724628f8a1f6660d0bf05fb132ee19ea40e0eb0da5612835c1c346bdfa4"
+   "ficha_id": "sha256:9302c010ee8386f6db5c3b9340d77f87ae701849147f07b08d179e1255c8e641"
   },
   {
    "name": "manifestacoes-no-1o-e-2o-niveis-da-distribuidora",
@@ -3300,8 +3272,8 @@
      "status": "valid",
      "rate": 0.9,
      "reason": null,
-     "evaluated_at": "2026-12-14T21:44:51+00:00",
-     "current": false
+     "evaluated_at": "2026-12-21T12:17:12+00:00",
+     "current": true
     },
     "L2": {
      "status": "missing",
@@ -3318,28 +3290,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
-     "evaluated_at": "2026-12-21T05:17:19+00:00",
-     "current": true
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-22T00:23:48+00:00",
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.47000000000000003,
+    "low": 0.27,
     "high": 0.97,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -3348,13 +3320,13 @@
     "signal",
     "simultaneous"
    ],
-   "ficha_id": "sha256:074e110eef944e5c8ce94d517969cf076e142150c151259fb9a6da592125af1c"
+   "ficha_id": "sha256:e6b19744bf482b942ce64ea3cd9ac216fbde0635186a7e43a7de879ada079eb4"
   },
   {
    "name": "ocorrencias-emergenciais-nas-redes-de-distribuicao",
    "title": "Ocorrências Emergenciais nas Redes de Distribuição",
    "resources": 22,
-   "last_change": "2026-12-21T05:17:19+00:00",
+   "last_change": "2026-12-22T00:23:48+00:00",
    "layers": {
     "L1": {
      "status": "missing",
@@ -3378,20 +3350,18 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
-     "evaluated_at": "2026-12-21T05:17:19+00:00",
-     "current": true
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-22T00:23:48+00:00",
+     "current": null
     }
    },
    "qs": {
     "kind": "none",
     "factor": 1.0,
-    "coverage": 0.2,
-    "valid_layers": [
-     "L4"
-    ],
+    "coverage": 0,
+    "valid_layers": [],
     "band": null,
     "integrity_open": false
    },
@@ -3400,19 +3370,19 @@
     "scope",
     "simultaneous"
    ],
-   "ficha_id": "sha256:690884670694abc806ea183083dc15851d3ea37f075722445566d3c9287a4f62"
+   "ficha_id": "sha256:f39b4d3ce72cb432ac4fb810f5ea5bd345078e86613af0770b93cf2a3604b692"
   },
   {
    "name": "ouvidoria-setorial-aneel",
    "title": "Ouvidoria Setorial ANEEL",
    "resources": 19,
-   "last_change": "2026-12-21T05:17:19+00:00",
+   "last_change": "2026-12-22T00:23:48+00:00",
    "layers": {
     "L1": {
      "status": "missing",
      "rate": null,
      "reason": "l1_nothing_verifiable",
-     "evaluated_at": "2026-12-15T00:30:46+00:00",
+     "evaluated_at": "2026-12-21T12:00:22+00:00",
      "current": null
     },
     "L2": {
@@ -3430,41 +3400,39 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
-     "evaluated_at": "2026-12-21T05:17:19+00:00",
-     "current": true
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-22T00:23:48+00:00",
+     "current": null
     }
    },
    "qs": {
     "kind": "none",
     "factor": 1.0,
-    "coverage": 0.2,
-    "valid_layers": [
-     "L4"
-    ],
+    "coverage": 0,
+    "valid_layers": [],
     "band": null,
     "integrity_open": false
    },
-   "findings": 54,
+   "findings": 55,
    "finding_kinds": [
     "signal",
     "simultaneous"
    ],
-   "ficha_id": "sha256:3b6fb975af24278fcae5a2589e1b700ce262f0372b65c7a3db35eab778d4e648"
+   "ficha_id": "sha256:011b24cbbe5fc375fa2e0833d119a830b02166909538fd02b880089fe7b59a5d"
   },
   {
    "name": "pautas-e-atas-das-reunioes-publicas-da-diretoria",
    "title": "Pautas e Atas das Reuniões Publicas da Diretoria",
    "resources": 2,
-   "last_change": "2026-12-20T04:44:58+00:00",
+   "last_change": "2026-12-22T00:23:48+00:00",
    "layers": {
     "L1": {
      "status": "missing",
      "rate": null,
      "reason": "l1_nothing_verifiable",
-     "evaluated_at": "2026-12-14T21:38:44+00:00",
+     "evaluated_at": "2026-12-21T12:03:53+00:00",
      "current": null
     },
     "L2": {
@@ -3482,20 +3450,18 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
-     "evaluated_at": "2026-12-21T05:17:19+00:00",
-     "current": true
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-22T00:23:48+00:00",
+     "current": null
     }
    },
    "qs": {
     "kind": "none",
     "factor": 1.0,
-    "coverage": 0.2,
-    "valid_layers": [
-     "L4"
-    ],
+    "coverage": 0,
+    "valid_layers": [],
     "band": null,
     "integrity_open": false
    },
@@ -3503,7 +3469,7 @@
    "finding_kinds": [
     "simultaneous"
    ],
-   "ficha_id": "sha256:d5a2933e277ddfe7954aafa71e69478b973158c152ffff5983f312425bdce61c"
+   "ficha_id": "sha256:a6ece35ec5080687c9cd1fa20a074f6f8eb8203a169b60ce081fc5b642fa1c95"
   },
   {
    "name": "pdd",
@@ -3533,20 +3499,18 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
-     "evaluated_at": "2026-12-21T05:17:19+00:00",
-     "current": true
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-22T00:23:48+00:00",
+     "current": null
     }
    },
    "qs": {
     "kind": "none",
     "factor": 1.0,
-    "coverage": 0.2,
-    "valid_layers": [
-     "L4"
-    ],
+    "coverage": 0,
+    "valid_layers": [],
     "band": null,
     "integrity_open": false
    },
@@ -3554,13 +3518,13 @@
    "finding_kinds": [
     "simultaneous"
    ],
-   "ficha_id": "sha256:09fcf2c915b592b4c0e9e376a61e0d4657579ea76a43143cd79a06dc89c0fdb3"
+   "ficha_id": "sha256:7edc083c3fcca0010a90813cffc8a9cd89d30325620d10eff45cddc74eb6328d"
   },
   {
    "name": "projetos-de-eficiencia-energetica",
    "title": "Projetos de Eficiência Energética",
    "resources": 6,
-   "last_change": "2026-12-20T17:11:11+00:00",
+   "last_change": "2026-12-22T00:23:48+00:00",
    "layers": {
     "L1": {
      "status": "missing",
@@ -3584,20 +3548,18 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
-     "evaluated_at": "2026-12-21T05:17:19+00:00",
-     "current": true
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-22T00:23:48+00:00",
+     "current": null
     }
    },
    "qs": {
     "kind": "none",
     "factor": 1.0,
-    "coverage": 0.2,
-    "valid_layers": [
-     "L4"
-    ],
+    "coverage": 0,
+    "valid_layers": [],
     "band": null,
     "integrity_open": false
    },
@@ -3605,13 +3567,13 @@
    "finding_kinds": [
     "simultaneous"
    ],
-   "ficha_id": "sha256:d1d6800a7fe1fe9a41911861cef8d43d96a63c419b7a18cd79c3cd387755bf09"
+   "ficha_id": "sha256:c5ed981f929f315ec1852baf92e2cd7faf71037ba96302f18d7ce4c387fe5960"
   },
   {
    "name": "projetos-de-p-d-em-energia-eletrica",
    "title": "Projetos de P&D em Energia Elétrica",
    "resources": 2,
-   "last_change": "2026-12-20T04:44:58+00:00",
+   "last_change": "2026-12-22T00:23:48+00:00",
    "layers": {
     "L1": {
      "status": "missing",
@@ -3635,20 +3597,18 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
-     "evaluated_at": "2026-12-21T05:17:19+00:00",
-     "current": true
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-22T00:23:48+00:00",
+     "current": null
     }
    },
    "qs": {
     "kind": "none",
     "factor": 1.0,
-    "coverage": 0.2,
-    "valid_layers": [
-     "L4"
-    ],
+    "coverage": 0,
+    "valid_layers": [],
     "band": null,
     "integrity_open": false
    },
@@ -3656,19 +3616,19 @@
    "finding_kinds": [
     "simultaneous"
    ],
-   "ficha_id": "sha256:b28d9967cb8488ae51972b39c504a371265203facc2015c373526b25afd51ccb"
+   "ficha_id": "sha256:c16248ce4b708d9c4226e209d596b50dd5990e6d88c1bddae1ca8d99f4471fbe"
   },
   {
    "name": "projetos-de-p-d-temas-estrategicos",
    "title": "Projetos de P&D – temas estratégicos (descontinuado)",
    "resources": 4,
-   "last_change": "2026-12-16T05:51:33+00:00",
+   "last_change": "2026-12-22T00:23:48+00:00",
    "layers": {
     "L1": {
      "status": "missing",
      "rate": null,
      "reason": "l1_nothing_verifiable",
-     "evaluated_at": "2026-12-14T22:07:55+00:00",
+     "evaluated_at": "2026-12-21T12:51:55+00:00",
      "current": null
     },
     "L2": {
@@ -3686,26 +3646,24 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
-     "evaluated_at": "2026-12-21T05:17:19+00:00",
-     "current": true
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-22T00:23:48+00:00",
+     "current": null
     }
    },
    "qs": {
     "kind": "none",
     "factor": 1.0,
-    "coverage": 0.2,
-    "valid_layers": [
-     "L4"
-    ],
+    "coverage": 0,
+    "valid_layers": [],
     "band": null,
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:35b4c7906a2aabeed3bee0950668177f6d289f35287c56b487c1631b8e6ec468"
+   "ficha_id": "sha256:9d732426359a6c84bc4ad60661472d2c805c3d993d8335ff73cb6b1b50d54b62"
   },
   {
    "name": "projetos-por-tipologia",
@@ -3717,7 +3675,7 @@
      "status": "missing",
      "rate": null,
      "reason": "l1_nothing_verifiable",
-     "evaluated_at": "2026-12-14T22:09:54+00:00",
+     "evaluated_at": "2026-12-21T12:54:54+00:00",
      "current": null
     },
     "L2": {
@@ -3735,26 +3693,24 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
-     "evaluated_at": "2026-12-21T05:17:19+00:00",
-     "current": true
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-22T00:23:48+00:00",
+     "current": null
     }
    },
    "qs": {
     "kind": "none",
     "factor": 1.0,
-    "coverage": 0.2,
-    "valid_layers": [
-     "L4"
-    ],
+    "coverage": 0,
+    "valid_layers": [],
     "band": null,
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:83a84ba5cbfd470081db4f3911b9129e907daf55232ab66b0d4156a4979c35ed"
+   "ficha_id": "sha256:e4c536867aed0e1c6d5d7dbc4352c1a76af0a1464cf69b6501ec4878639db7b6"
   },
   {
    "name": "projetos-res-n-316-2008-219-2006-e-anteriores",
@@ -3766,7 +3722,7 @@
      "status": "missing",
      "rate": null,
      "reason": "l1_nothing_verifiable",
-     "evaluated_at": "2026-12-14T22:12:09+00:00",
+     "evaluated_at": "2026-12-21T12:57:27+00:00",
      "current": null
     },
     "L2": {
@@ -3784,38 +3740,36 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
-     "evaluated_at": "2026-12-21T05:17:19+00:00",
-     "current": true
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-22T00:23:48+00:00",
+     "current": null
     }
    },
    "qs": {
     "kind": "none",
     "factor": 1.0,
-    "coverage": 0.2,
-    "valid_layers": [
-     "L4"
-    ],
+    "coverage": 0,
+    "valid_layers": [],
     "band": null,
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:65892495204d292c5db24111573e400692ae575602e26313db8bca361ce7a190"
+   "ficha_id": "sha256:522b89346dd2fd29c33300104a475ca4bc138b8eff07623bcb8b2afc21196bfc"
   },
   {
    "name": "projetos-retornos-e-investimentos",
    "title": "Projetos, Retornos e Investimentos (descontinuado)",
    "resources": 4,
-   "last_change": "2026-12-21T05:17:19+00:00",
+   "last_change": "2026-12-22T00:23:48+00:00",
    "layers": {
     "L1": {
      "status": "missing",
      "rate": null,
      "reason": "l1_nothing_verifiable",
-     "evaluated_at": "2026-12-14T22:13:59+00:00",
+     "evaluated_at": "2026-12-21T13:03:04+00:00",
      "current": null
     },
     "L2": {
@@ -3833,32 +3787,30 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
-     "evaluated_at": "2026-12-21T05:17:19+00:00",
-     "current": true
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-22T00:23:48+00:00",
+     "current": null
     }
    },
    "qs": {
     "kind": "none",
     "factor": 1.0,
-    "coverage": 0.2,
-    "valid_layers": [
-     "L4"
-    ],
+    "coverage": 0,
+    "valid_layers": [],
     "band": null,
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:3c98938487abde623262525d7994b00c56f551efd734ddda73260f76c21cd242"
+   "ficha_id": "sha256:4bef63e78b77dfa8fc746613a6ed8cf0b8195499cf6cba12892bb70aba1c8ff6"
   },
   {
    "name": "qualidade-do-atendimento-comercial",
    "title": "Qualidade do Atendimento Comercial",
    "resources": 4,
-   "last_change": "2026-12-20T17:11:11+00:00",
+   "last_change": "2026-12-22T00:23:48+00:00",
    "layers": {
     "L1": {
      "status": "valid",
@@ -3882,28 +3834,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
-     "evaluated_at": "2026-12-21T05:17:19+00:00",
-     "current": true
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-22T00:23:48+00:00",
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.2,
+    "low": 0.0,
     "high": 0.7,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -3912,19 +3864,19 @@
     "signal",
     "simultaneous"
    ],
-   "ficha_id": "sha256:441974dd1d48d640c19e8489f01905b4214ec180906636745bf3f93ceac3f1e7"
+   "ficha_id": "sha256:cb0320f4988d7dfed44f9005ad55d0216a6514278d2749a2aefdf6e5e565857a"
   },
   {
    "name": "ralie-relatorio-de-acompanhamento-da-expansao-da-oferta-de-geracao-de-energia-eletrica",
    "title": "RALIE – Relatório de Acompanhamento da Expansão da Oferta de Geração de Energia Elétrica",
    "resources": 12,
-   "last_change": "2026-12-21T05:17:19+00:00",
+   "last_change": "2026-12-22T00:23:48+00:00",
    "layers": {
     "L1": {
      "status": "valid",
      "rate": 0.0,
      "reason": null,
-     "evaluated_at": "2026-12-14T21:34:41+00:00",
+     "evaluated_at": "2026-12-21T11:57:55+00:00",
      "current": false
     },
     "L2": {
@@ -3942,49 +3894,49 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
-     "evaluated_at": "2026-12-21T05:17:19+00:00",
-     "current": true
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-22T00:23:48+00:00",
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.2,
+    "low": 0.0,
     "high": 0.7,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
-   "findings": 8,
+   "findings": 9,
    "finding_kinds": [
     "signal",
     "simultaneous"
    ],
-   "ficha_id": "sha256:b27d71ebc6e47abb11e07cc00bbff7897b0b5fbe07069e49d71a24cf642a3db3"
+   "ficha_id": "sha256:a6d14da6485fbe509a246af185d5f603eef2a163ce2c68ba6ffe5b6d0f098a01"
   },
   {
    "name": "relacao-de-empreendimentos-de-geracao-distribuida",
    "title": "Relação de empreendimentos de Mini e Micro Geração Distribuída",
    "resources": 12,
-   "last_change": "2026-12-21T05:17:19+00:00",
+   "last_change": "2026-12-22T00:23:48+00:00",
    "layers": {
     "L1": {
      "status": "missing",
      "rate": null,
      "reason": "l1_nothing_verifiable",
-     "evaluated_at": "2026-12-14T21:52:03+00:00",
+     "evaluated_at": "2026-12-21T12:24:14+00:00",
      "current": null
     },
     "L2": {
@@ -4002,36 +3954,33 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
-     "evaluated_at": "2026-12-21T05:17:19+00:00",
-     "current": true
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-22T00:23:48+00:00",
+     "current": null
     }
    },
    "qs": {
     "kind": "none",
     "factor": 1.0,
-    "coverage": 0.2,
-    "valid_layers": [
-     "L4"
-    ],
+    "coverage": 0,
+    "valid_layers": [],
     "band": null,
     "integrity_open": false
    },
    "findings": 28,
    "finding_kinds": [
     "evidence_lost",
-    "signal",
     "simultaneous"
    ],
-   "ficha_id": "sha256:8cbbc836f758cda0cfc7d5fad93eb0fc13e0b9fb57f5e76dce6a4c43bc324818"
+   "ficha_id": "sha256:395b81cad10806cb46a1854d221acd576cda0fde835caef34569b33cba7d1b69"
   },
   {
    "name": "resultado-de-leiloes",
    "title": "Resultado de leilões de geração e transmissão de energia elétrica",
    "resources": 4,
-   "last_change": "2026-12-21T05:17:19+00:00",
+   "last_change": "2026-12-21T14:54:54+00:00",
    "layers": {
     "L1": {
      "status": "valid",
@@ -4055,28 +4004,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
-     "evaluated_at": "2026-12-21T05:17:19+00:00",
-     "current": true
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-22T00:23:48+00:00",
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.5,
+    "low": 0.3,
     "high": 1.0,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -4085,7 +4034,7 @@
     "evidence_lost",
     "simultaneous"
    ],
-   "ficha_id": "sha256:354eddb21c1e104a7b1d6657ad7fde4b1d9475450b8cd187489231a787e71963"
+   "ficha_id": "sha256:1ebd6bff8da78e414c3dda47adb697e5ce73a140c4c6c9e11de33007e72ac33e"
   },
   {
    "name": "reunioes-publicas-da-diretoria",
@@ -4115,28 +4064,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
-     "evaluated_at": "2026-12-21T05:17:19+00:00",
-     "current": true
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-22T00:23:48+00:00",
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.5,
+    "low": 0.3,
     "high": 1.0,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -4144,19 +4093,19 @@
    "finding_kinds": [
     "simultaneous"
    ],
-   "ficha_id": "sha256:53f4d0f8a2c9b249c6ce2de44d0e4f69d9bb2cd80179f7b4994146456e3369f4"
+   "ficha_id": "sha256:c8a6ea1086291afdd95160e936830b6fde6e87bb31e5102c66818dc323c657fc"
   },
   {
    "name": "samp",
    "title": "SAMP - Sistema de Acompanhamento de Informações de Mercado para Regulação Econômica",
    "resources": 49,
-   "last_change": "2026-12-21T05:17:19+00:00",
+   "last_change": "2026-12-22T00:23:48+00:00",
    "layers": {
     "L1": {
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-12-15T00:37:01+00:00",
+     "evaluated_at": "2026-12-21T11:46:23+00:00",
      "current": false
     },
     "L2": {
@@ -4174,28 +4123,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
-     "evaluated_at": "2026-12-21T05:17:19+00:00",
-     "current": true
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-22T00:23:48+00:00",
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.5,
+    "low": 0.3,
     "high": 1.0,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -4203,19 +4152,19 @@
    "finding_kinds": [
     "simultaneous"
    ],
-   "ficha_id": "sha256:4109ef1b226c6fe6367ca8a1e977329629fba39d023875c10f192c7ae57a165e"
+   "ficha_id": "sha256:e4c2743c49382ede62f67f49f9c6aa9b7eb8e0d02155a7aaca544c044fe280e0"
   },
   {
    "name": "samp-balanco",
    "title": "SAMP - Balanço",
    "resources": 3,
-   "last_change": "2026-12-19T11:52:14+00:00",
+   "last_change": "2026-12-21T14:54:54+00:00",
    "layers": {
     "L1": {
      "status": "missing",
      "rate": null,
      "reason": "l1_nothing_verifiable",
-     "evaluated_at": "2026-12-14T20:25:55+00:00",
+     "evaluated_at": "2026-12-21T11:43:42+00:00",
      "current": null
     },
     "L2": {
@@ -4233,20 +4182,18 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
-     "evaluated_at": "2026-12-21T05:17:19+00:00",
-     "current": true
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-22T00:23:48+00:00",
+     "current": null
     }
    },
    "qs": {
     "kind": "none",
     "factor": 1.0,
-    "coverage": 0.2,
-    "valid_layers": [
-     "L4"
-    ],
+    "coverage": 0,
+    "valid_layers": [],
     "band": null,
     "integrity_open": false
    },
@@ -4254,19 +4201,19 @@
    "finding_kinds": [
     "simultaneous"
    ],
-   "ficha_id": "sha256:110a0df437d3b9cee30c152b3b6d204cd9d6f17dccd0d290c25776bd6d38ff99"
+   "ficha_id": "sha256:4a8802e2051da8d06255ae24e6d636988a36a88315c29e1d2c5bf709d180d808"
   },
   {
    "name": "scs-sistema-de-controle-de-subvencoes-e-programas-sociais",
    "title": "SCS - Sistema de Controle de Subvenções e Programas Sociais",
    "resources": 2,
-   "last_change": "2026-12-20T11:57:35+00:00",
+   "last_change": "2026-12-21T14:54:54+00:00",
    "layers": {
     "L1": {
      "status": "missing",
      "rate": null,
      "reason": "l1_nothing_verifiable",
-     "evaluated_at": "2026-12-14T20:40:14+00:00",
+     "evaluated_at": "2026-12-21T11:52:06+00:00",
      "current": null
     },
     "L2": {
@@ -4284,20 +4231,18 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
-     "evaluated_at": "2026-12-21T05:17:19+00:00",
-     "current": true
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-22T00:23:48+00:00",
+     "current": null
     }
    },
    "qs": {
     "kind": "none",
     "factor": 1.0,
-    "coverage": 0.2,
-    "valid_layers": [
-     "L4"
-    ],
+    "coverage": 0,
+    "valid_layers": [],
     "band": null,
     "integrity_open": false
    },
@@ -4305,7 +4250,7 @@
    "finding_kinds": [
     "simultaneous"
    ],
-   "ficha_id": "sha256:89082e53f29d171cf91199f5e5ded7afbd55018659678a65951eda4018f4f860"
+   "ficha_id": "sha256:addee6a83af299a3b3d2b9689798a1c8aa4214d50865fc6f3183c003951ec87e"
   },
   {
    "name": "seguranca-do-trabalho-e-das-instalacoes",
@@ -4335,28 +4280,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
-     "evaluated_at": "2026-12-21T05:17:19+00:00",
-     "current": true
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-22T00:23:48+00:00",
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.2,
+    "low": 0.0,
     "high": 0.7,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -4365,19 +4310,19 @@
     "signal",
     "simultaneous"
    ],
-   "ficha_id": "sha256:6a8180c5c6cb0daa2c429f1c6ee0d1f3a3af796040d41ff1b673a57008862fa2"
+   "ficha_id": "sha256:9382287cce8c9385f17e6663fb989919ba56e38fb630008f94ff19c059bbc8c7"
   },
   {
    "name": "siga-sistema-de-informacoes-de-geracao-da-aneel",
    "title": "SIGA - Sistema de Informações de Geração da ANEEL",
    "resources": 5,
-   "last_change": "2026-12-21T05:17:19+00:00",
+   "last_change": "2026-12-22T00:23:48+00:00",
    "layers": {
     "L1": {
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-12-14T21:36:02+00:00",
+     "evaluated_at": "2026-12-21T12:00:28+00:00",
      "current": false
     },
     "L2": {
@@ -4395,50 +4340,49 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
-     "evaluated_at": "2026-12-21T05:17:19+00:00",
-     "current": true
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-22T00:23:48+00:00",
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.5,
+    "low": 0.3,
     "high": 1.0,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
    "findings": 55,
    "finding_kinds": [
     "evidence_lost",
-    "signal",
     "simultaneous"
    ],
-   "ficha_id": "sha256:7a108bad90a97c957c0e0e6f196028bfa9ab4c74c537030249b4fa90e0c9c047"
+   "ficha_id": "sha256:de833bc5e0aa69636a652400d162367b2631f04a62560c026b5ec1c1ebf0e4e6"
   },
   {
    "name": "sigec-sistema-de-gestao-de-creditos",
    "title": "SIGEC - Sistema de Gestão de Créditos",
    "resources": 5,
-   "last_change": "2026-12-21T05:17:19+00:00",
+   "last_change": "2026-12-22T00:23:48+00:00",
    "layers": {
     "L1": {
      "status": "missing",
      "rate": null,
      "reason": "l1_level0",
-     "evaluated_at": "2026-12-14T21:36:21+00:00",
+     "evaluated_at": "2026-12-21T12:01:07+00:00",
      "current": null
     },
     "L2": {
@@ -4456,41 +4400,39 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
-     "evaluated_at": "2026-12-21T05:17:19+00:00",
-     "current": true
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-22T00:23:48+00:00",
+     "current": null
     }
    },
    "qs": {
     "kind": "none",
     "factor": 1.0,
-    "coverage": 0.2,
-    "valid_layers": [
-     "L4"
-    ],
+    "coverage": 0,
+    "valid_layers": [],
     "band": null,
     "integrity_open": false
    },
-   "findings": 39,
+   "findings": 40,
    "finding_kinds": [
     "signal",
     "simultaneous"
    ],
-   "ficha_id": "sha256:4799355c481b1e6b17232396113a97e6b1b8057ea15c0fabd501d83b0d089ac2"
+   "ficha_id": "sha256:d9a24b729a212d2ce8699b2d26009d6d067a8b1c90e8c8d0338d70017b14268e"
   },
   {
    "name": "sistema-de-gestao-da-transmissao-siget",
    "title": "Sistema de Gestão da Transmissão - SIGET",
    "resources": 35,
-   "last_change": "2026-12-21T05:17:19+00:00",
+   "last_change": "2026-12-22T00:23:48+00:00",
    "layers": {
     "L1": {
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-12-14T21:47:33+00:00",
+     "evaluated_at": "2026-12-21T12:23:23+00:00",
      "current": false
     },
     "L2": {
@@ -4508,44 +4450,43 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
-     "evaluated_at": "2026-12-21T05:17:19+00:00",
-     "current": true
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-22T00:23:48+00:00",
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.5,
+    "low": 0.3,
     "high": 1.0,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
    "findings": 57,
    "finding_kinds": [
     "scope",
-    "signal",
     "simultaneous"
    ],
-   "ficha_id": "sha256:d4e1a74aee31acb08bbd8901044d2a7c95bbb8865366cdfa8e0d15ed8fb47bfc"
+   "ficha_id": "sha256:507cb460f430d21d9755ab3d1574baf299c02db33444af558bca24e53026d652"
   },
   {
    "name": "slc-sistema-de-licitacoes-e-contratos",
    "title": "SLC - Sistema de Licitações e Contratos",
    "resources": 2,
-   "last_change": "2026-12-21T05:17:19+00:00",
+   "last_change": "2026-12-22T00:23:48+00:00",
    "layers": {
     "L1": {
      "status": "valid",
@@ -4569,28 +4510,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
-     "evaluated_at": "2026-12-21T05:17:19+00:00",
-     "current": true
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-22T00:23:48+00:00",
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.5,
+    "low": 0.3,
     "high": 1.0,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -4598,7 +4539,7 @@
    "finding_kinds": [
     "simultaneous"
    ],
-   "ficha_id": "sha256:a2fba62a126ef2713b6dd14a07aae518150964dec0be8fe1a6127e407f12fad5"
+   "ficha_id": "sha256:f4d4ec58d23d48fc9addbd3731735465b091a3409036855f950cfd04f532eb73"
   },
   {
    "name": "subsidios-tarifarios",
@@ -4628,28 +4569,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
-     "evaluated_at": "2026-12-21T05:17:19+00:00",
-     "current": true
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-22T00:23:48+00:00",
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.2,
+    "low": 0.0,
     "high": 0.7,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -4659,7 +4600,7 @@
     "signal",
     "simultaneous"
    ],
-   "ficha_id": "sha256:4c241cb97a38a0fa38abf19aaa52d13c49b320e73e7b76654dbcce285f97f35b"
+   "ficha_id": "sha256:aebc41d7271d68f6c0d03144a95d8ef22d29f35ab2f31e7c8e11bce8d7020ec9"
   },
   {
    "name": "tarifa-social-de-energia-eletrica-beneficiarios",
@@ -4671,7 +4612,7 @@
      "status": "missing",
      "rate": null,
      "reason": "l1_nothing_verifiable",
-     "evaluated_at": "2026-12-14T22:15:44+00:00",
+     "evaluated_at": "2026-12-21T13:06:47+00:00",
      "current": null
     },
     "L2": {
@@ -4689,38 +4630,36 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
-     "evaluated_at": "2026-12-21T05:17:19+00:00",
-     "current": true
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-22T00:23:48+00:00",
+     "current": null
     }
    },
    "qs": {
     "kind": "none",
     "factor": 1.0,
-    "coverage": 0.2,
-    "valid_layers": [
-     "L4"
-    ],
+    "coverage": 0,
+    "valid_layers": [],
     "band": null,
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:658444f5fb28775ccef53e2a8a9bdc52d0090e7ddee4847da0c29128bcf8d367"
+   "ficha_id": "sha256:73edf748ca38dab15aa96d1d39d6ffa3b8f6520a88485603da3cb6af91222ab8"
   },
   {
    "name": "tarifas-distribuidoras-energia-eletrica",
    "title": "Tarifas de aplicação das distribuidoras de energia elétrica",
    "resources": 4,
-   "last_change": "2026-12-21T05:17:19+00:00",
+   "last_change": "2026-12-22T00:23:48+00:00",
    "layers": {
     "L1": {
      "status": "missing",
      "rate": null,
      "reason": "l1_nothing_verifiable",
-     "evaluated_at": "2026-12-14T21:47:26+00:00",
+     "evaluated_at": "2026-12-21T12:21:55+00:00",
      "current": null
     },
     "L2": {
@@ -4738,36 +4677,34 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
-     "evaluated_at": "2026-12-21T05:17:19+00:00",
-     "current": true
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-22T00:23:48+00:00",
+     "current": null
     }
    },
    "qs": {
     "kind": "none",
     "factor": 1.0,
-    "coverage": 0.2,
-    "valid_layers": [
-     "L4"
-    ],
+    "coverage": 0,
+    "valid_layers": [],
     "band": null,
     "integrity_open": false
    },
-   "findings": 54,
+   "findings": 55,
    "finding_kinds": [
     "scope",
     "signal",
     "simultaneous"
    ],
-   "ficha_id": "sha256:c00a728db6ff2be9a32582136e60d093b3b8ea13e020dbe763f44b8083817dde"
+   "ficha_id": "sha256:e8e3ee69b6a40076190f68b0f148204068858298b8938e97b50b30cfe41c7f82"
   },
   {
    "name": "termo-de-intimacao-ti",
    "title": "Termo de Intimação (TI)",
    "resources": 2,
-   "last_change": "2026-12-21T05:17:19+00:00",
+   "last_change": "2026-12-22T00:23:48+00:00",
    "layers": {
     "L1": {
      "status": "valid",
@@ -4791,28 +4728,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
-     "evaluated_at": "2026-12-21T05:17:19+00:00",
-     "current": true
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-22T00:23:48+00:00",
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.5,
+    "low": 0.3,
     "high": 1.0,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -4820,13 +4757,13 @@
    "finding_kinds": [
     "simultaneous"
    ],
-   "ficha_id": "sha256:848398a0629d4871c07e3a552a16ea566eeabf2edc446596aca42cfd83054d25"
+   "ficha_id": "sha256:7dc9c6434750a1a06ba6f17ca35bc7d052844a742e4f4e09d25383d8a03537be"
   },
   {
    "name": "termo-de-notificacao",
    "title": "Termo de Notificação",
    "resources": 3,
-   "last_change": "2026-12-19T21:09:27+00:00",
+   "last_change": "2026-12-22T00:23:48+00:00",
    "layers": {
     "L1": {
      "status": "valid",
@@ -4850,28 +4787,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
-     "evaluated_at": "2026-12-21T05:17:19+00:00",
-     "current": true
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-22T00:23:48+00:00",
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.5,
+    "low": 0.3,
     "high": 1.0,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -4879,13 +4816,13 @@
    "finding_kinds": [
     "simultaneous"
    ],
-   "ficha_id": "sha256:f5dbe81311766d330d678ff3b4715fa80b1eea1c27bab8cc2727f441b08a059f"
+   "ficha_id": "sha256:4264312092e7ce222c276f80cd639dc89ae97195c9e1be91f9adb9579614a84d"
   },
   {
    "name": "termos-de-intimacao-das-penas-dos-editais-tipe",
    "title": "Termos de Intimação das Penas dos Editais (TIPE)",
    "resources": 10,
-   "last_change": "2026-12-20T11:57:35+00:00",
+   "last_change": "2026-12-22T00:23:48+00:00",
    "layers": {
     "L1": {
      "status": "valid",
@@ -4909,28 +4846,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
-     "evaluated_at": "2026-12-21T05:17:19+00:00",
-     "current": true
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-22T00:23:48+00:00",
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.2,
+    "low": 0.0,
     "high": 0.7,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -4939,7 +4876,7 @@
     "signal",
     "simultaneous"
    ],
-   "ficha_id": "sha256:b70ff0671ce5fd5bb715aed99c5dff07a1b1aac1f5057b30f0dd291dcb0e9777"
+   "ficha_id": "sha256:efeb10762456c4847aa456a0f3414f7e7d433251ec1747f5beb92910513409cd"
   },
   {
    "name": "tfsee",
@@ -4951,7 +4888,7 @@
      "status": "missing",
      "rate": null,
      "reason": "l1_nothing_verifiable",
-     "evaluated_at": "2026-12-14T21:47:29+00:00",
+     "evaluated_at": "2026-12-21T12:22:10+00:00",
      "current": null
     },
     "L2": {
@@ -4969,28 +4906,27 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
-     "evaluated_at": "2026-12-21T05:17:19+00:00",
-     "current": true
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-22T00:23:48+00:00",
+     "current": null
     }
    },
    "qs": {
     "kind": "none",
     "factor": 1.0,
-    "coverage": 0.2,
-    "valid_layers": [
-     "L4"
-    ],
+    "coverage": 0,
+    "valid_layers": [],
     "band": null,
     "integrity_open": false
    },
-   "findings": 39,
+   "findings": 40,
    "finding_kinds": [
+    "signal",
     "simultaneous"
    ],
-   "ficha_id": "sha256:18ee326ccdc9f6a8faa43b4b81c0d6ccf8119f430d15a895bbcc2f100d03f067"
+   "ficha_id": "sha256:5bee1e2b52bf3c9e0617e09806c92dea2ee9ac958fa61ca490b4af919fd4a18a"
   },
   {
    "name": "transmissao-e-distribuicao",
@@ -5002,7 +4938,7 @@
      "status": "missing",
      "rate": null,
      "reason": "l1_nothing_verifiable",
-     "evaluated_at": "2026-12-14T22:17:44+00:00",
+     "evaluated_at": "2026-12-21T13:10:01+00:00",
      "current": null
     },
     "L2": {
@@ -5020,32 +4956,30 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
-     "evaluated_at": "2026-12-21T05:17:19+00:00",
-     "current": true
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-22T00:23:48+00:00",
+     "current": null
     }
    },
    "qs": {
     "kind": "none",
     "factor": 1.0,
-    "coverage": 0.2,
-    "valid_layers": [
-     "L4"
-    ],
+    "coverage": 0,
+    "valid_layers": [],
     "band": null,
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:29954c52796cf02d97163a05f2e470d504b431074dfa14b578b597035c4850c5"
+   "ficha_id": "sha256:34a3d4528d5226d3607b8108c172f36917c8d32abf12ae540a8f7798c9fd0a83"
   },
   {
    "name": "usinas-termeletricas-por-tipo",
    "title": "Quantidade de usinas termelétricas por tipo",
    "resources": 2,
-   "last_change": "2026-12-21T05:17:19+00:00",
+   "last_change": "2026-12-21T14:54:54+00:00",
    "layers": {
     "L1": {
      "status": "missing",
@@ -5069,26 +5003,24 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
-     "evaluated_at": "2026-12-21T05:17:19+00:00",
-     "current": true
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-22T00:23:48+00:00",
+     "current": null
     }
    },
    "qs": {
     "kind": "none",
     "factor": 1.0,
-    "coverage": 0.2,
-    "valid_layers": [
-     "L4"
-    ],
+    "coverage": 0,
+    "valid_layers": [],
     "band": null,
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:68f5fbfe590a5b1272399e80ad76c21c785aeb5cc885e5c25f8b67d3f7cadb5d"
+   "ficha_id": "sha256:5837996d06d557c7c73d4ddbdfae5850d0d8cb4a0484d13a8490c9186ce94af0"
   }
  ]
 }

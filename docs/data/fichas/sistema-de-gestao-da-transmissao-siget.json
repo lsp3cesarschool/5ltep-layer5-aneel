@@ -4,27 +4,27 @@
   "title": "Sistema de Gestão da Transmissão - SIGET",
   "id": "beefe870-7452-4830-a7b0-6611e3d5eff6",
   "resources": 35,
-  "last_change": "2026-12-21T05:17:19+00:00",
+  "last_change": "2026-12-22T00:23:48+00:00",
   "last_type": "NOT_FINGERPRINTED",
-  "entity": "https://dadosabertos.aneel.gov.br/dataset/beefe870-7452-4830-a7b0-6611e3d5eff6#74b518158b3a",
+  "entity": "https://dadosabertos.aneel.gov.br/dataset/beefe870-7452-4830-a7b0-6611e3d5eff6#4db798f8fe13",
   "portal_page": "https://dadosabertos.aneel.gov.br/dataset/sistema-de-gestao-da-transmissao-siget"
  },
  "qs": {
   "kind": "partial",
   "factor": 1.0,
-  "coverage": 0.5,
+  "coverage": 0.3,
   "valid_layers": [
-   "L1",
-   "L4"
+   "L1"
   ],
   "integrity": [],
-  "low": 0.5,
+  "low": 0.3,
   "high": 1.0,
   "band": "undetermined",
   "eligible": false,
   "missing_layers": [
    "L2",
-   "L3"
+   "L3",
+   "L4"
   ]
  },
  "layers": {
@@ -32,7 +32,7 @@
    "status": "valid",
    "reason": null,
    "rate": 1.0,
-   "evaluated_at": "2026-12-14T21:47:33+00:00",
+   "evaluated_at": "2026-12-21T12:23:23+00:00",
    "current": false,
    "facts": {
     "level": 0,
@@ -61,42 +61,34 @@
    "signals": []
   },
   "L4": {
-   "status": "valid",
-   "reason": null,
+   "status": "expired",
+   "reason": "summary_too_old",
    "rate": 1.0,
-   "evaluated_at": "2026-12-21T05:17:19+00:00",
-   "current": true,
+   "evaluated_at": "2026-12-22T00:23:48+00:00",
+   "current": null,
    "facts": {
-    "observations": 27,
+    "observations": 29,
     "critical_in_window": 0,
-    "entity": "https://dadosabertos.aneel.gov.br/dataset/beefe870-7452-4830-a7b0-6611e3d5eff6#74b518158b3a"
+    "entity": "https://dadosabertos.aneel.gov.br/dataset/beefe870-7452-4830-a7b0-6611e3d5eff6#4db798f8fe13"
    },
-   "signals": [
-    {
-     "key": "L4:cross_check:sistema-de-gestao-da-transmissao-siget",
-     "count": 1,
-     "en": "unreconciled divergence in the independent cross-check",
-     "pt": "divergência não reconciliada no cross-check independente"
-    }
-   ]
+   "signals": []
   }
  },
  "findings": [
-  {
-   "layer": "L4",
-   "kind": "signal",
-   "key": "L4:cross_check:sistema-de-gestao-da-transmissao-siget",
-   "count": 1,
-   "when": null,
-   "en": "unreconciled divergence in the independent cross-check",
-   "pt": "divergência não reconciliada no cross-check independente"
-  },
   {
    "layer": "L4",
    "kind": "scope",
    "when": "2026-10-16T11:13:19+00:00",
    "en": "the dataset structure changed (SCHEMA_DRIFT): earlier evaluations no longer cover it",
    "pt": "a estrutura do conjunto mudou (SCHEMA_DRIFT): avaliações anteriores deixam de cobri-lo"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-12-21T14:54:54+00:00",
+   "count": 6,
+   "en": "CONTENT_MOD in 6 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 6 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
   },
   {
    "layer": "L4",
@@ -540,38 +532,7 @@
   }
  ],
  "outcomes": {
-  "open": [
-   {
-    "key": "L4:cross_check:sistema-de-gestao-da-transmissao-siget",
-    "layer": "L4",
-    "first_reported": "2026-12-21T12:53:56+00:00",
-    "count": 1,
-    "evaluated_at": "2026-12-21T05:17:19+00:00",
-    "status": "reported",
-    "en": "unreconciled divergence in the independent cross-check",
-    "pt": "divergência não reconciliada no cross-check independente",
-    "digests": {
-     "a1366325-1071-4eeb-94bd-27915747b177": "ddf5d0ec60dfa6dae75c1a44e7fcf8e02d7b3c5db1b9c03e997ed3eaf8c2e564",
-     "caec5e88-c904-45e5-bde4-d7e96ef139b6": "5048b39debbee1e5c81cd15db0fd445d84f0ad85a1e6618be392cc78ed263430",
-     "4343dcda-284a-4ede-b3b9-e809ea18385c": "0b0d2ad1d09c3c71915075f16f71cdce7b63b10489f91f66a04834c976aa5106",
-     "89caca18-e9a8-484c-8772-c67b456d801a": "5a5492cd58737bf5ea2b9c9f1a304a48f8d94c2f8a6c63cd04f94510407bfaca",
-     "7c4e7f67-b674-4223-89c5-83c95cea1450": "ea1f28559b617eee6e602a87ba6b9125681f841158d6efa50125b0b4a93b479a",
-     "59ab6779-505e-4aa9-8641-3e07aca25699": "bb64d36232e89d0db8e77c6897a6109e391a1ce70b54d5be17e9dc386ff29445",
-     "60e111c3-6ee1-412e-abe3-bc15af897537": "d631b9364dba71171937002c9a72a1f8819fd5dfbf82f8693b3f5c76d4c52ee3",
-     "1c345514-893d-44a1-8e7e-a9362137c356": "8cd6e992dcebc4a9f4ad181867c9e85e79da17c0f3493f9ce08f41300631a99f",
-     "1d342bc9-4cbd-4c07-9cd4-02f6927175b9": "fd2c4d61b30aa4c34f46eed0653dd3b66c0bd7a8e2681ad01b4046f2307c7e68",
-     "1effe1be-c6ff-4ffb-93b6-ed74228edea1": "81f3a8cc5579ad02c02a10c2335cbc03cb20a1a8b33ebdb960b05c4eed09624a",
-     "e5c1141e-c08c-46a5-bb55-68d66152033a": "026f7daf5490a88e2515b5c0704f0c092507d07890214ce3b22faa51c15ecb1e",
-     "4a6c2449-c073-4a4a-b639-4e5359a102bf": "8c9daad79ce8067b51016f52dd15d7cc6c53851e080124ad118ec9404b85077c",
-     "5e4e4916-fd70-44c7-a0eb-92bfb4efad6b": "2825308011f93521021cf51252142e47db93f70075ed929a5536b43d85263ff8",
-     "ce4a2151-9348-42cd-afa7-ff1144387d08": "6ed068657f475e811aa7d6b6a2b3d3592c659282ff1293c5a5f61d3b2dcb44cd",
-     "f6e911b4-1db8-434a-88aa-6580681773b8": "dc42f4ad325b933d706512b3607369ff8ed0e619e3c2579134aae495ad7a0729",
-     "d381c304-8483-4974-8055-2dc08c740ddb": "76ec3d99a06f2fa0fbf1c5d5ce7183669ca5807d2f13efed098990fba02173d9",
-     "d7ba6cc7-b5dc-4acd-b38a-e9968cc0a649": "e52502d2b985f6ea71caf2256159ee4db9809e20af1ebac5118c48f4fb927d8f",
-     "4a025d46-5e5e-4bb9-a63a-4f2ac90628d5": "c2bb578b50c0c119463bdb591ee54220ff9a8c5958857d556bd4ec9cb6cd3399"
-    }
-   }
-  ],
+  "open": [],
   "closed": [
    {
     "layer": "L4",
@@ -908,6 +869,40 @@
     "dataset": "sistema-de-gestao-da-transmissao-siget",
     "outcome": "remediated_observed",
     "at": "2026-12-20T10:45:49+00:00"
+   },
+   {
+    "layer": "L4",
+    "first_reported": "2026-12-21T12:53:56+00:00",
+    "count": 1,
+    "evaluated_at": "2026-12-21T05:17:19+00:00",
+    "status": "remediated_observed",
+    "en": "unreconciled divergence in the independent cross-check",
+    "pt": "divergência não reconciliada no cross-check independente",
+    "digests": {
+     "a1366325-1071-4eeb-94bd-27915747b177": "ddf5d0ec60dfa6dae75c1a44e7fcf8e02d7b3c5db1b9c03e997ed3eaf8c2e564",
+     "caec5e88-c904-45e5-bde4-d7e96ef139b6": "5048b39debbee1e5c81cd15db0fd445d84f0ad85a1e6618be392cc78ed263430",
+     "4343dcda-284a-4ede-b3b9-e809ea18385c": "0b0d2ad1d09c3c71915075f16f71cdce7b63b10489f91f66a04834c976aa5106",
+     "89caca18-e9a8-484c-8772-c67b456d801a": "5a5492cd58737bf5ea2b9c9f1a304a48f8d94c2f8a6c63cd04f94510407bfaca",
+     "7c4e7f67-b674-4223-89c5-83c95cea1450": "ea1f28559b617eee6e602a87ba6b9125681f841158d6efa50125b0b4a93b479a",
+     "59ab6779-505e-4aa9-8641-3e07aca25699": "bb64d36232e89d0db8e77c6897a6109e391a1ce70b54d5be17e9dc386ff29445",
+     "60e111c3-6ee1-412e-abe3-bc15af897537": "d631b9364dba71171937002c9a72a1f8819fd5dfbf82f8693b3f5c76d4c52ee3",
+     "1c345514-893d-44a1-8e7e-a9362137c356": "8cd6e992dcebc4a9f4ad181867c9e85e79da17c0f3493f9ce08f41300631a99f",
+     "1d342bc9-4cbd-4c07-9cd4-02f6927175b9": "fd2c4d61b30aa4c34f46eed0653dd3b66c0bd7a8e2681ad01b4046f2307c7e68",
+     "1effe1be-c6ff-4ffb-93b6-ed74228edea1": "81f3a8cc5579ad02c02a10c2335cbc03cb20a1a8b33ebdb960b05c4eed09624a",
+     "e5c1141e-c08c-46a5-bb55-68d66152033a": "026f7daf5490a88e2515b5c0704f0c092507d07890214ce3b22faa51c15ecb1e",
+     "4a6c2449-c073-4a4a-b639-4e5359a102bf": "8c9daad79ce8067b51016f52dd15d7cc6c53851e080124ad118ec9404b85077c",
+     "5e4e4916-fd70-44c7-a0eb-92bfb4efad6b": "2825308011f93521021cf51252142e47db93f70075ed929a5536b43d85263ff8",
+     "ce4a2151-9348-42cd-afa7-ff1144387d08": "6ed068657f475e811aa7d6b6a2b3d3592c659282ff1293c5a5f61d3b2dcb44cd",
+     "f6e911b4-1db8-434a-88aa-6580681773b8": "dc42f4ad325b933d706512b3607369ff8ed0e619e3c2579134aae495ad7a0729",
+     "d381c304-8483-4974-8055-2dc08c740ddb": "76ec3d99a06f2fa0fbf1c5d5ce7183669ca5807d2f13efed098990fba02173d9",
+     "d7ba6cc7-b5dc-4acd-b38a-e9968cc0a649": "e52502d2b985f6ea71caf2256159ee4db9809e20af1ebac5118c48f4fb927d8f",
+     "4a025d46-5e5e-4bb9-a63a-4f2ac90628d5": "c2bb578b50c0c119463bdb591ee54220ff9a8c5958857d556bd4ec9cb6cd3399"
+    },
+    "first_change_seen": "2026-12-22T12:37:11+00:00",
+    "key": "L4:cross_check:sistema-de-gestao-da-transmissao-siget",
+    "dataset": "sistema-de-gestao-da-transmissao-siget",
+    "outcome": "remediated_observed",
+    "at": "2026-12-22T12:37:11+00:00"
    }
   ]
  },
@@ -915,22 +910,22 @@
   "L1": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-15T00:41:25+00:00",
+   "generated_at": "2026-12-21T13:30:31+00:00",
    "files": [
     {
      "path": "results/layer1_summary.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer1-aneel/main/results/layer1_summary.json",
      "commit": {
-      "sha": "fe89e8614de985a54dc79e16f01183cd216ae361",
-      "date": "2026-12-15T00:41:25Z"
+      "sha": "a0c9e40baa889c0392fc07f62bd8033414da030d",
+      "date": "2026-12-21T13:30:32Z"
      }
     },
     {
      "path": "results/validation.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer1-aneel/main/results/validation.json",
      "commit": {
-      "sha": "fe89e8614de985a54dc79e16f01183cd216ae361",
-      "date": "2026-12-15T00:41:25Z"
+      "sha": "a0c9e40baa889c0392fc07f62bd8033414da030d",
+      "date": "2026-12-21T13:30:32Z"
      }
     }
    ],
@@ -979,30 +974,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-21T05:17:54.468849+00:00",
+   "generated_at": "2026-12-22T00:24:12.090824+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/layer4.json",
      "commit": {
-      "sha": "a560abcb825e975b8319dc980e55e35f64555ae6",
-      "date": "2026-12-21T05:17:55Z"
+      "sha": "f0dac636806cc3c95787e28c1fd661a72b2a9c92",
+      "date": "2026-12-22T00:24:12Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "f2b90f3a777258a6a8c65acd6d825c6016ae7d83",
-      "date": "2026-12-21T11:02:05Z"
+      "sha": "834204bae8a42f920f08c860f58a2458ef950191",
+      "date": "2026-12-22T10:36:23Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/data/hash_store.json",
      "commit": {
-      "sha": "a560abcb825e975b8319dc980e55e35f64555ae6",
-      "date": "2026-12-21T05:17:55Z"
+      "sha": "f0dac636806cc3c95787e28c1fd661a72b2a9c92",
+      "date": "2026-12-22T00:24:12Z"
      }
     }
    ],
@@ -1054,19 +1049,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-21T12:53:56+00:00",
+ "generated_at": "2026-12-22T12:37:11+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-aneel",
-  "commit": "4198246896670c0aa658c96eb38da429599c6171",
-  "run_id": "50805002909"
+  "commit": "c9803a88a8ef77afe44a3387a54f5b822ec4b78f",
+  "run_id": "51059190220"
  },
  "ficha": {
-  "id": "sha256:d4e1a74aee31acb08bbd8901044d2a7c95bbb8865366cdfa8e0d15ed8fb47bfc",
+  "id": "sha256:507cb460f430d21d9755ab3d1574baf299c02db33444af558bca24e53026d652",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=sistema-de-gestao-da-transmissao-siget",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-aneel/main/docs/data/fichas/sistema-de-gestao-da-transmissao-siget.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'sistema-de-gestao-da-transmissao-siget' (ANEEL), 2026-12-21, sha256:d4e1a74aee31acb0…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=sistema-de-gestao-da-transmissao-siget",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'sistema-de-gestao-da-transmissao-siget' (ANEEL), 2026-12-21, sha256:d4e1a74aee31acb0…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=sistema-de-gestao-da-transmissao-siget"
+   "en": "5L-TEP Layer 5 record of 'sistema-de-gestao-da-transmissao-siget' (ANEEL), 2026-12-22, sha256:507cb460f430d21d…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=sistema-de-gestao-da-transmissao-siget",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'sistema-de-gestao-da-transmissao-siget' (ANEEL), 2026-12-22, sha256:507cb460f430d21d…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=sistema-de-gestao-da-transmissao-siget"
   }
  }
 }
