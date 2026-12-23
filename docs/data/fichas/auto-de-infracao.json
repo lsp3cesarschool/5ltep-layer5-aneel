@@ -4,7 +4,7 @@
   "title": "Auto de Infração",
   "id": "4d690c9d-8158-4b04-ae44-7d3de8616271",
   "resources": 3,
-  "last_change": "2026-12-22T00:23:48+00:00",
+  "last_change": "2026-12-23T05:48:57+00:00",
   "last_type": "NOT_FINGERPRINTED",
   "entity": "https://dadosabertos.aneel.gov.br/dataset/4d690c9d-8158-4b04-ae44-7d3de8616271#2ea7c09b860a",
   "portal_page": "https://dadosabertos.aneel.gov.br/dataset/auto-de-infracao"
@@ -12,19 +12,19 @@
  "qs": {
   "kind": "partial",
   "factor": 1.0,
-  "coverage": 0.2,
+  "coverage": 0.7,
   "valid_layers": [
-   "L3"
+   "L2",
+   "L3",
+   "L4"
   ],
   "integrity": [],
-  "low": 0.19166000000000002,
-  "high": 0.9916600000000001,
+  "low": 0.6911737763371151,
+  "high": 0.9911737763371151,
   "band": "undetermined",
   "eligible": false,
   "missing_layers": [
-   "L1",
-   "L2",
-   "L4"
+   "L1"
   ]
  },
  "layers": {
@@ -43,35 +43,36 @@
    "signals": []
   },
   "L2": {
-   "status": "missing",
-   "reason": "l2_not_evaluated",
-   "rate": null,
-   "evaluated_at": "2026-12-16T15:33:58+00:00",
-   "current": null,
+   "status": "valid",
+   "reason": null,
+   "rate": 0.9983792544570502,
+   "evaluated_at": "2026-12-23T11:43:06+00:00",
+   "current": true,
    "facts": {
-    "rules": [],
-    "checks": 0,
-    "signals": 0,
-    "not_evaluated": [
-     {
-      "rule": "board-decision-before-appeal",
-      "reason": "source_portal_unreachable"
-     },
-     {
-      "rule": "fine-after-appeal-above-original",
-      "reason": "source_portal_unreachable"
-     },
-     {
-      "rule": "notice-received-before-issue",
-      "reason": "source_portal_unreachable"
-     },
-     {
-      "rule": "warning-with-fine-value",
-      "reason": "source_portal_unreachable"
-     }
-    ]
+    "rules": [
+     "board-decision-before-appeal",
+     "fine-after-appeal-above-original",
+     "notice-received-before-issue",
+     "warning-with-fine-value"
+    ],
+    "checks": 3702,
+    "signals": 6,
+    "not_evaluated": []
    },
-   "signals": []
+   "signals": [
+    {
+     "key": "L2:fine-after-appeal-above-original",
+     "count": 1,
+     "en": "1 signal(s) of rule 'Fine after appeal higher than the original' in 263 check(s)",
+     "pt": "1 sinal(is) da regra 'Multa após recurso maior que a original' em 263 verificação(ões)"
+    },
+    {
+     "key": "L2:notice-received-before-issue",
+     "count": 5,
+     "en": "5 signal(s) of rule 'Notice received before it was issued' in 1592 check(s)",
+     "pt": "5 sinal(is) da regra 'Recebimento do auto anterior à lavratura' em 1592 verificação(ões)"
+    }
+   ]
   },
   "L3": {
    "status": "valid",
@@ -98,13 +99,13 @@
    ]
   },
   "L4": {
-   "status": "expired",
-   "reason": "summary_too_old",
+   "status": "valid",
+   "reason": null,
    "rate": 1.0,
-   "evaluated_at": "2026-12-22T00:23:48+00:00",
-   "current": null,
+   "evaluated_at": "2026-12-23T05:48:57+00:00",
+   "current": true,
    "facts": {
-    "observations": 29,
+    "observations": 31,
     "critical_in_window": 0,
     "entity": "https://dadosabertos.aneel.gov.br/dataset/4d690c9d-8158-4b04-ae44-7d3de8616271#2ea7c09b860a"
    },
@@ -113,6 +114,24 @@
  },
  "findings": [
   {
+   "layer": "L2",
+   "kind": "signal",
+   "key": "L2:fine-after-appeal-above-original",
+   "count": 1,
+   "when": null,
+   "en": "1 signal(s) of rule 'Fine after appeal higher than the original' in 263 check(s)",
+   "pt": "1 sinal(is) da regra 'Multa após recurso maior que a original' em 263 verificação(ões)"
+  },
+  {
+   "layer": "L2",
+   "kind": "signal",
+   "key": "L2:notice-received-before-issue",
+   "count": 5,
+   "when": null,
+   "en": "5 signal(s) of rule 'Notice received before it was issued' in 1592 check(s)",
+   "pt": "5 sinal(is) da regra 'Recebimento do auto anterior à lavratura' em 1592 verificação(ões)"
+  },
+  {
    "layer": "L3",
    "kind": "signal",
    "key": "L3:aneel-autos-infracao",
@@ -120,14 +139,6 @@
    "when": null,
    "en": "1 anomaly flag(s) in the window ['2025-11', '2026-10']",
    "pt": "1 anomalia(s) sinalizada(s) na janela ['2025-11', '2026-10']"
-  },
-  {
-   "layer": "L2",
-   "kind": "evidence_lost",
-   "when": "2026-12-16T15:55:48+00:00",
-   "reason": "l2_not_evaluated",
-   "en": "L2 had evidence on this dataset and no longer has it",
-   "pt": "a L2 tinha evidência sobre este conjunto e deixou de ter"
   },
   {
    "layer": "L4",
@@ -193,6 +204,32 @@
      "f221158a-93a3-423f-b794-4312b6985a24": "a05192defd1399864639e899a5fbdc2ca6661e543a0aa1ff998edc7ce75b8d13"
     },
     "first_change_seen": "2026-10-19T10:42:30+00:00"
+   },
+   {
+    "key": "L2:fine-after-appeal-above-original",
+    "layer": "L2",
+    "first_reported": "2026-12-23T12:14:05+00:00",
+    "count": 1,
+    "evaluated_at": "2026-12-23T11:43:06+00:00",
+    "status": "reported",
+    "en": "1 signal(s) of rule 'Fine after appeal higher than the original' in 263 check(s)",
+    "pt": "1 sinal(is) da regra 'Multa após recurso maior que a original' em 263 verificação(ões)",
+    "digests": {
+     "f221158a-93a3-423f-b794-4312b6985a24": "0804ce21f23dd52474ae65ff4554cf0ab0107acf1afec75230505fa8b5f19444"
+    }
+   },
+   {
+    "key": "L2:notice-received-before-issue",
+    "layer": "L2",
+    "first_reported": "2026-12-23T12:14:05+00:00",
+    "count": 5,
+    "evaluated_at": "2026-12-23T11:43:06+00:00",
+    "status": "reported",
+    "en": "5 signal(s) of rule 'Notice received before it was issued' in 1592 check(s)",
+    "pt": "5 sinal(is) da regra 'Recebimento do auto anterior à lavratura' em 1592 verificação(ões)",
+    "digests": {
+     "f221158a-93a3-423f-b794-4312b6985a24": "0804ce21f23dd52474ae65ff4554cf0ab0107acf1afec75230505fa8b5f19444"
+    }
    }
   ],
   "closed": [
@@ -396,14 +433,14 @@
   "L2": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-16T15:33:58+00:00",
+   "generated_at": "2026-12-23T11:43:08+00:00",
    "files": [
     {
      "path": "docs/data/layer2.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer2-aneel/main/docs/data/layer2.json",
      "commit": {
-      "sha": "10088e6da0a506515c31ba74781f29a1b74c459d",
-      "date": "2026-12-16T15:34:17Z"
+      "sha": "a497d340e26288229169a42126d04692ffacc552",
+      "date": "2026-12-23T11:43:30Z"
      }
     }
    ],
@@ -436,30 +473,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-22T00:24:12.090824+00:00",
+   "generated_at": "2026-12-23T05:49:22.019904+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/layer4.json",
      "commit": {
-      "sha": "f0dac636806cc3c95787e28c1fd661a72b2a9c92",
-      "date": "2026-12-22T00:24:12Z"
+      "sha": "441b0a6e0fcba32a0c96314d26ac073e722eacd6",
+      "date": "2026-12-23T05:49:22Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "834204bae8a42f920f08c860f58a2458ef950191",
-      "date": "2026-12-22T10:36:23Z"
+      "sha": "94f147eae142a42ed3958eef643c5f5e1e832427",
+      "date": "2026-12-23T10:37:24Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/data/hash_store.json",
      "commit": {
-      "sha": "f0dac636806cc3c95787e28c1fd661a72b2a9c92",
-      "date": "2026-12-22T00:24:12Z"
+      "sha": "441b0a6e0fcba32a0c96314d26ac073e722eacd6",
+      "date": "2026-12-23T05:49:22Z"
      }
     }
    ],
@@ -511,19 +548,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-22T12:37:11+00:00",
+ "generated_at": "2026-12-23T12:14:05+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-aneel",
-  "commit": "c9803a88a8ef77afe44a3387a54f5b822ec4b78f",
-  "run_id": "51059190220"
+  "commit": "e53a6aeec9f645e9e87f8f25f098705add0cb89d",
+  "run_id": "51329479415"
  },
  "ficha": {
-  "id": "sha256:470571d63558925e0b3e578436f878a01217615d6e494be549a66bca5fbc99cf",
+  "id": "sha256:61c39a1ba66eed850a01c8c8c64c0b53f06a8d413e85f8edc2092fc7097ba8e7",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=auto-de-infracao",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-aneel/main/docs/data/fichas/auto-de-infracao.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'auto-de-infracao' (ANEEL), 2026-12-22, sha256:470571d63558925e…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=auto-de-infracao",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'auto-de-infracao' (ANEEL), 2026-12-22, sha256:470571d63558925e…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=auto-de-infracao"
+   "en": "5L-TEP Layer 5 record of 'auto-de-infracao' (ANEEL), 2026-12-23, sha256:61c39a1ba66eed85…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=auto-de-infracao",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'auto-de-infracao' (ANEEL), 2026-12-23, sha256:61c39a1ba66eed85…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=auto-de-infracao"
   }
  }
 }

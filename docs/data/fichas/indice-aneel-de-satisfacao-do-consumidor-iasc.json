@@ -4,7 +4,7 @@
   "title": "Índice ANEEL de Satisfação do Consumidor (IASC)",
   "id": "f216da23-4b7e-4bbe-9833-06905331a827",
   "resources": 2,
-  "last_change": "2026-12-22T00:23:48+00:00",
+  "last_change": "2026-12-22T22:55:53+00:00",
   "last_type": "NOT_FINGERPRINTED",
   "entity": "https://dadosabertos.aneel.gov.br/dataset/f216da23-4b7e-4bbe-9833-06905331a827#8d1d1ee593d5",
   "portal_page": "https://dadosabertos.aneel.gov.br/dataset/indice-aneel-de-satisfacao-do-consumidor-iasc"
@@ -12,8 +12,10 @@
  "qs": {
   "kind": "none",
   "factor": 1.0,
-  "coverage": 0,
-  "valid_layers": [],
+  "coverage": 0.2,
+  "valid_layers": [
+   "L4"
+  ],
   "integrity": [],
   "band": null
  },
@@ -51,13 +53,13 @@
    "signals": []
   },
   "L4": {
-   "status": "expired",
-   "reason": "summary_too_old",
+   "status": "valid",
+   "reason": null,
    "rate": 1.0,
-   "evaluated_at": "2026-12-22T00:23:48+00:00",
-   "current": null,
+   "evaluated_at": "2026-12-23T05:48:57+00:00",
+   "current": true,
    "facts": {
-    "observations": 29,
+    "observations": 31,
     "critical_in_window": 0,
     "entity": "https://dadosabertos.aneel.gov.br/dataset/f216da23-4b7e-4bbe-9833-06905331a827#8d1d1ee593d5"
    },
@@ -97,14 +99,14 @@
   "L2": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-16T15:33:58+00:00",
+   "generated_at": "2026-12-23T11:43:08+00:00",
    "files": [
     {
      "path": "docs/data/layer2.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer2-aneel/main/docs/data/layer2.json",
      "commit": {
-      "sha": "10088e6da0a506515c31ba74781f29a1b74c459d",
-      "date": "2026-12-16T15:34:17Z"
+      "sha": "a497d340e26288229169a42126d04692ffacc552",
+      "date": "2026-12-23T11:43:30Z"
      }
     }
    ],
@@ -137,30 +139,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-22T00:24:12.090824+00:00",
+   "generated_at": "2026-12-23T05:49:22.019904+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/layer4.json",
      "commit": {
-      "sha": "f0dac636806cc3c95787e28c1fd661a72b2a9c92",
-      "date": "2026-12-22T00:24:12Z"
+      "sha": "441b0a6e0fcba32a0c96314d26ac073e722eacd6",
+      "date": "2026-12-23T05:49:22Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "834204bae8a42f920f08c860f58a2458ef950191",
-      "date": "2026-12-22T10:36:23Z"
+      "sha": "94f147eae142a42ed3958eef643c5f5e1e832427",
+      "date": "2026-12-23T10:37:24Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/data/hash_store.json",
      "commit": {
-      "sha": "f0dac636806cc3c95787e28c1fd661a72b2a9c92",
-      "date": "2026-12-22T00:24:12Z"
+      "sha": "441b0a6e0fcba32a0c96314d26ac073e722eacd6",
+      "date": "2026-12-23T05:49:22Z"
      }
     }
    ],
@@ -212,19 +214,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-22T12:37:11+00:00",
+ "generated_at": "2026-12-23T12:14:05+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-aneel",
-  "commit": "c9803a88a8ef77afe44a3387a54f5b822ec4b78f",
-  "run_id": "51059190220"
+  "commit": "e53a6aeec9f645e9e87f8f25f098705add0cb89d",
+  "run_id": "51329479415"
  },
  "ficha": {
-  "id": "sha256:6e984a71ec811d529d48784061a47db1e1dca912234a3737fa642aaed4de8ae7",
+  "id": "sha256:a2d15217c974232a00d804bb57162ab28655bb023ea88bd0a83a90c2d83e9f36",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=indice-aneel-de-satisfacao-do-consumidor-iasc",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-aneel/main/docs/data/fichas/indice-aneel-de-satisfacao-do-consumidor-iasc.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'indice-aneel-de-satisfacao-do-consumidor-iasc' (ANEEL), 2026-12-22, sha256:6e984a71ec811d52…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=indice-aneel-de-satisfacao-do-consumidor-iasc",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'indice-aneel-de-satisfacao-do-consumidor-iasc' (ANEEL), 2026-12-22, sha256:6e984a71ec811d52…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=indice-aneel-de-satisfacao-do-consumidor-iasc"
+   "en": "5L-TEP Layer 5 record of 'indice-aneel-de-satisfacao-do-consumidor-iasc' (ANEEL), 2026-12-23, sha256:a2d15217c974232a…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=indice-aneel-de-satisfacao-do-consumidor-iasc",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'indice-aneel-de-satisfacao-do-consumidor-iasc' (ANEEL), 2026-12-23, sha256:a2d15217c974232a…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=indice-aneel-de-satisfacao-do-consumidor-iasc"
   }
  }
 }
