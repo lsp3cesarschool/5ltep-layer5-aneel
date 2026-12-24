@@ -4,7 +4,7 @@
   "title": "Empreendimento hidrelétrico em estudo",
   "id": "fb81a809-e0eb-4acb-b589-3130380cd9f4",
   "resources": 3,
-  "last_change": "2026-12-22T22:55:53+00:00",
+  "last_change": "2026-12-24T05:52:53+00:00",
   "last_type": "NOT_FINGERPRINTED",
   "entity": "https://dadosabertos.aneel.gov.br/dataset/fb81a809-e0eb-4acb-b589-3130380cd9f4#7a16cb30429d",
   "portal_page": "https://dadosabertos.aneel.gov.br/dataset/empreendimento-hidreletrico-em-estudo"
@@ -56,10 +56,10 @@
    "status": "valid",
    "reason": null,
    "rate": 1.0,
-   "evaluated_at": "2026-12-23T05:48:57+00:00",
+   "evaluated_at": "2026-12-24T05:52:53+00:00",
    "current": true,
    "facts": {
-    "observations": 31,
+    "observations": 34,
     "critical_in_window": 0,
     "entity": "https://dadosabertos.aneel.gov.br/dataset/fb81a809-e0eb-4acb-b589-3130380cd9f4#7a16cb30429d"
    },
@@ -156,30 +156,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-23T05:49:22.019904+00:00",
+   "generated_at": "2026-12-24T05:53:20.514535+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/layer4.json",
      "commit": {
-      "sha": "441b0a6e0fcba32a0c96314d26ac073e722eacd6",
-      "date": "2026-12-23T05:49:22Z"
+      "sha": "29580b7efd36784890526170589e707bfec64a22",
+      "date": "2026-12-24T05:53:21Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "94f147eae142a42ed3958eef643c5f5e1e832427",
-      "date": "2026-12-23T10:37:24Z"
+      "sha": "ff2316d2b604672871b497b9f2f6ba8006f8eeb5",
+      "date": "2026-12-24T10:46:55Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/data/hash_store.json",
      "commit": {
-      "sha": "441b0a6e0fcba32a0c96314d26ac073e722eacd6",
-      "date": "2026-12-23T05:49:22Z"
+      "sha": "29580b7efd36784890526170589e707bfec64a22",
+      "date": "2026-12-24T05:53:21Z"
      }
     }
    ],
@@ -231,19 +231,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-23T12:14:05+00:00",
+ "generated_at": "2026-12-24T12:22:11+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-aneel",
-  "commit": "e53a6aeec9f645e9e87f8f25f098705add0cb89d",
-  "run_id": "51329479415"
+  "commit": "e8eaae15b4099c2e9592ee80ac6d62847535c825",
+  "run_id": "51584009666"
  },
  "ficha": {
-  "id": "sha256:58f8573848c76681a77913c4fa48d34b6518f06fa4e2a2ffd5923fd0550363f0",
+  "id": "sha256:bff639cb773adbf801e7726a2bbbbf81d961542d5d8eefe7d2794105b524f291",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=empreendimento-hidreletrico-em-estudo",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-aneel/main/docs/data/fichas/empreendimento-hidreletrico-em-estudo.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'empreendimento-hidreletrico-em-estudo' (ANEEL), 2026-12-23, sha256:58f8573848c76681…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=empreendimento-hidreletrico-em-estudo",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'empreendimento-hidreletrico-em-estudo' (ANEEL), 2026-12-23, sha256:58f8573848c76681…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=empreendimento-hidreletrico-em-estudo"
+   "en": "5L-TEP Layer 5 record of 'empreendimento-hidreletrico-em-estudo' (ANEEL), 2026-12-24, sha256:bff639cb773adbf8…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=empreendimento-hidreletrico-em-estudo",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'empreendimento-hidreletrico-em-estudo' (ANEEL), 2026-12-24, sha256:bff639cb773adbf8…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=empreendimento-hidreletrico-em-estudo"
   }
  }
 }

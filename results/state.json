@@ -1,6 +1,6 @@
 {
- "round": "2026-12-23T12:14:05+00:00",
- "rounds": 72,
+ "round": "2026-12-24T12:22:11+00:00",
+ "rounds": 73,
  "datasets": {
   "atendimento-ocorrencias-emergenciais": {
    "signals": {
@@ -47,24 +47,26 @@
      "first_reported": "2026-12-23T12:14:05+00:00",
      "count": 1,
      "evaluated_at": "2026-12-23T11:43:06+00:00",
-     "status": "reported",
+     "status": "not_reassessed",
      "en": "1 signal(s) of rule 'Fine after appeal higher than the original' in 263 check(s)",
      "pt": "1 sinal(is) da regra 'Multa após recurso maior que a original' em 263 verificação(ões)",
      "digests": {
       "f221158a-93a3-423f-b794-4312b6985a24": "0804ce21f23dd52474ae65ff4554cf0ab0107acf1afec75230505fa8b5f19444"
-     }
+     },
+     "first_change_seen": "2026-12-24T12:22:11+00:00"
     },
     "L2:notice-received-before-issue": {
      "layer": "L2",
      "first_reported": "2026-12-23T12:14:05+00:00",
      "count": 5,
      "evaluated_at": "2026-12-23T11:43:06+00:00",
-     "status": "reported",
+     "status": "not_reassessed",
      "en": "5 signal(s) of rule 'Notice received before it was issued' in 1592 check(s)",
      "pt": "5 sinal(is) da regra 'Recebimento do auto anterior à lavratura' em 1592 verificação(ões)",
      "digests": {
       "f221158a-93a3-423f-b794-4312b6985a24": "0804ce21f23dd52474ae65ff4554cf0ab0107acf1afec75230505fa8b5f19444"
-     }
+     },
+     "first_change_seen": "2026-12-24T12:22:11+00:00"
     }
    },
    "in_universe": true,
@@ -583,6 +585,73 @@
    },
    "lost": {}
   },
+  "siga-sistema-de-informacoes-de-geracao-da-aneel": {
+   "signals": {
+    "L2:pch-outside-5000-30000-kw": {
+     "layer": "L2",
+     "first_reported": "2026-12-23T12:14:05+00:00",
+     "count": 73,
+     "evaluated_at": "2026-12-23T11:43:06+00:00",
+     "status": "not_reassessed",
+     "en": "73 signal(s) of rule 'Small hydropower plant (PCH) outside 5,000-30,000 kW' in 534 check(s)",
+     "pt": "73 sinal(is) da regra 'Pequena central hidrelétrica (PCH) fora da faixa de 5.000 a 30.000 kW' em 534 verificação(ões)",
+     "digests": {
+      "11ec447d-698d-4ab8-977f-b424d5deee6a": "13ca5deb86617ded0735ca74b9b39b8033a7fb4450e8586824e492e53efa7825",
+      "2f65a1b0-19b8-4360-8238-b34ab4693d55": "ea535661bca05d4be6965739004157e31e3934d53c0e468c361c95ecc1404ac6"
+     },
+     "first_change_seen": "2026-12-24T12:22:11+00:00"
+    },
+    "L2:physical-guarantee-above-granted-power": {
+     "layer": "L2",
+     "first_reported": "2026-12-23T12:14:05+00:00",
+     "count": 5,
+     "evaluated_at": "2026-12-23T11:43:06+00:00",
+     "status": "not_reassessed",
+     "en": "5 signal(s) of rule 'Physical guarantee above the granted power' in 24767 check(s)",
+     "pt": "5 sinal(is) da regra 'Garantia física maior que a potência outorgada' em 24767 verificação(ões)",
+     "digests": {
+      "11ec447d-698d-4ab8-977f-b424d5deee6a": "13ca5deb86617ded0735ca74b9b39b8033a7fb4450e8586824e492e53efa7825",
+      "2f65a1b0-19b8-4360-8238-b34ab4693d55": "ea535661bca05d4be6965739004157e31e3934d53c0e468c361c95ecc1404ac6"
+     },
+     "first_change_seen": "2026-12-24T12:22:11+00:00"
+    },
+    "L2:plant-coordinates-outside-brazil": {
+     "layer": "L2",
+     "first_reported": "2026-12-23T12:14:05+00:00",
+     "count": 499,
+     "evaluated_at": "2026-12-23T11:43:06+00:00",
+     "status": "not_reassessed",
+     "en": "499 signal(s) of rule 'Plant coordinates missing or outside Brazil' in 24767 check(s)",
+     "pt": "499 sinal(is) da regra 'Coordenada da usina ausente ou fora do Brasil' em 24767 verificação(ões)",
+     "digests": {
+      "11ec447d-698d-4ab8-977f-b424d5deee6a": "13ca5deb86617ded0735ca74b9b39b8033a7fb4450e8586824e492e53efa7825",
+      "2f65a1b0-19b8-4360-8238-b34ab4693d55": "ea535661bca05d4be6965739004157e31e3934d53c0e468c361c95ecc1404ac6"
+     },
+     "first_change_seen": "2026-12-24T12:22:11+00:00"
+    },
+    "L4:cross_check:siga-sistema-de-informacoes-de-geracao-da-aneel": {
+     "layer": "L4",
+     "first_reported": "2026-12-24T12:22:11+00:00",
+     "count": 1,
+     "evaluated_at": "2026-12-24T05:52:53+00:00",
+     "status": "reported",
+     "en": "unreconciled divergence in the independent cross-check",
+     "pt": "divergência não reconciliada no cross-check independente",
+     "digests": {
+      "11ec447d-698d-4ab8-977f-b424d5deee6a": "13ca5deb86617ded0735ca74b9b39b8033a7fb4450e8586824e492e53efa7825",
+      "2f65a1b0-19b8-4360-8238-b34ab4693d55": "ea535661bca05d4be6965739004157e31e3934d53c0e468c361c95ecc1404ac6"
+     }
+    }
+   },
+   "in_universe": true,
+   "presence": {
+    "L1": true,
+    "L2": true,
+    "L3": false,
+    "L4": true
+   },
+   "lost": {}
+  },
   "acrescimo-da-potencia-instalada": {
    "signals": {},
    "in_universe": true,
@@ -1035,24 +1104,7 @@
    "lost": {}
   },
   "relacao-de-empreendimentos-de-geracao-distribuida": {
-   "signals": {
-    "L4:cross_check:relacao-de-empreendimentos-de-geracao-distribuida": {
-     "layer": "L4",
-     "first_reported": "2026-12-23T12:14:05+00:00",
-     "count": 1,
-     "evaluated_at": "2026-12-23T05:48:57+00:00",
-     "status": "reported",
-     "en": "unreconciled divergence in the independent cross-check",
-     "pt": "divergência não reconciliada no cross-check independente",
-     "digests": {
-      "b1bd71e7-d0ad-4214-9053-cbd58e9564a7": "02b85de2398dcfd1a398ab89103888754e06f69d446001a106ea6e329eab42b9",
-      "5f903d78-25ae-4a3f-a2bd-9a93351c59fb": "8a9dd844bbe1d75ac94a4d1ef6a5674586b995b30ed63fcaaaa8060446409383",
-      "49fa9ca0-f609-4ae3-a6f7-b97bd0945a3a": "7596c94951f55b520d0b0be710cb4731853a033d722ac694962cc1ab17179e6f",
-      "c189442a-18f0-44eb-9c89-3b48147a4d65": "21ea832d46bdfc2dc579b5bd6aad7d42bb6960b09bb071ad7345cc36906697d1",
-      "bd1d3783-b389-49d8-a828-a56e193d0671": "e6a5ea1e37893d17d8f033b84e0adf3182d2539a6b0b077b46bc72e1876ba17c"
-     }
-    }
-   },
+   "signals": {},
    "in_universe": true,
    "presence": {
     "L1": false,
@@ -1117,57 +1169,6 @@
    },
    "lost": {}
   },
-  "siga-sistema-de-informacoes-de-geracao-da-aneel": {
-   "signals": {
-    "L2:pch-outside-5000-30000-kw": {
-     "layer": "L2",
-     "first_reported": "2026-12-23T12:14:05+00:00",
-     "count": 73,
-     "evaluated_at": "2026-12-23T11:43:06+00:00",
-     "status": "reported",
-     "en": "73 signal(s) of rule 'Small hydropower plant (PCH) outside 5,000-30,000 kW' in 534 check(s)",
-     "pt": "73 sinal(is) da regra 'Pequena central hidrelétrica (PCH) fora da faixa de 5.000 a 30.000 kW' em 534 verificação(ões)",
-     "digests": {
-      "11ec447d-698d-4ab8-977f-b424d5deee6a": "13ca5deb86617ded0735ca74b9b39b8033a7fb4450e8586824e492e53efa7825",
-      "2f65a1b0-19b8-4360-8238-b34ab4693d55": "ea535661bca05d4be6965739004157e31e3934d53c0e468c361c95ecc1404ac6"
-     }
-    },
-    "L2:physical-guarantee-above-granted-power": {
-     "layer": "L2",
-     "first_reported": "2026-12-23T12:14:05+00:00",
-     "count": 5,
-     "evaluated_at": "2026-12-23T11:43:06+00:00",
-     "status": "reported",
-     "en": "5 signal(s) of rule 'Physical guarantee above the granted power' in 24767 check(s)",
-     "pt": "5 sinal(is) da regra 'Garantia física maior que a potência outorgada' em 24767 verificação(ões)",
-     "digests": {
-      "11ec447d-698d-4ab8-977f-b424d5deee6a": "13ca5deb86617ded0735ca74b9b39b8033a7fb4450e8586824e492e53efa7825",
-      "2f65a1b0-19b8-4360-8238-b34ab4693d55": "ea535661bca05d4be6965739004157e31e3934d53c0e468c361c95ecc1404ac6"
-     }
-    },
-    "L2:plant-coordinates-outside-brazil": {
-     "layer": "L2",
-     "first_reported": "2026-12-23T12:14:05+00:00",
-     "count": 499,
-     "evaluated_at": "2026-12-23T11:43:06+00:00",
-     "status": "reported",
-     "en": "499 signal(s) of rule 'Plant coordinates missing or outside Brazil' in 24767 check(s)",
-     "pt": "499 sinal(is) da regra 'Coordenada da usina ausente ou fora do Brasil' em 24767 verificação(ões)",
-     "digests": {
-      "11ec447d-698d-4ab8-977f-b424d5deee6a": "13ca5deb86617ded0735ca74b9b39b8033a7fb4450e8586824e492e53efa7825",
-      "2f65a1b0-19b8-4360-8238-b34ab4693d55": "ea535661bca05d4be6965739004157e31e3934d53c0e468c361c95ecc1404ac6"
-     }
-    }
-   },
-   "in_universe": true,
-   "presence": {
-    "L1": true,
-    "L2": true,
-    "L3": false,
-    "L4": true
-   },
-   "lost": {}
-  },
   "sigec-sistema-de-gestao-de-creditos": {
    "signals": {},
    "in_universe": true,
@@ -1180,7 +1181,37 @@
    "lost": {}
   },
   "sistema-de-gestao-da-transmissao-siget": {
-   "signals": {},
+   "signals": {
+    "L4:cross_check:sistema-de-gestao-da-transmissao-siget": {
+     "layer": "L4",
+     "first_reported": "2026-12-24T12:22:11+00:00",
+     "count": 1,
+     "evaluated_at": "2026-12-24T05:52:53+00:00",
+     "status": "reported",
+     "en": "unreconciled divergence in the independent cross-check",
+     "pt": "divergência não reconciliada no cross-check independente",
+     "digests": {
+      "a1366325-1071-4eeb-94bd-27915747b177": "eae61deaa4ec78b3be0751d127512ef208e5db088f5ad9974aa01a8a0f262e5b",
+      "caec5e88-c904-45e5-bde4-d7e96ef139b6": "93da617928a83b6ee6c2315b32bfda3261e076019fcbf55b0fa33dda8216470c",
+      "4343dcda-284a-4ede-b3b9-e809ea18385c": "0d2ff5fbf3f534c5ab6015c0ad864be619f2918bbd819b29f80b39eab102010d",
+      "89caca18-e9a8-484c-8772-c67b456d801a": "e1febb9bebc2558d3fbcbb9e79607649ac989e6ee2c5a010229e68ffb399cf49",
+      "7c4e7f67-b674-4223-89c5-83c95cea1450": "97eef84b5ef85074f8dc73fec18977c1d04e0e2c0277a631d994926781c0bc64",
+      "59ab6779-505e-4aa9-8641-3e07aca25699": "2963c108f5a8d129afb91673ee5d247602d5aabd4c3a67207242427cd548fef6",
+      "60e111c3-6ee1-412e-abe3-bc15af897537": "e201477ecba156eda9a019cd9ae2e89593664d1804e5a16338ce090cc67e7e38",
+      "1c345514-893d-44a1-8e7e-a9362137c356": "475e4cf3f18c5056456a9509c96552f34e89f12b9f7e16e450044539c8b4b8b7",
+      "1d342bc9-4cbd-4c07-9cd4-02f6927175b9": "79cf655fa78679c38f7b74a188406de3f5af55b26adc935c9093e05f0b829598",
+      "1effe1be-c6ff-4ffb-93b6-ed74228edea1": "237bcc969cc0bcc48eec4594dd7996db0541e8082a0c60b6edea6cde42e4fb5c",
+      "e5c1141e-c08c-46a5-bb55-68d66152033a": "22af3cab28aae9fe3f1e105fad004dba34b70a3427aabf7335fe6cb89f34e168",
+      "4a6c2449-c073-4a4a-b639-4e5359a102bf": "cc13ede62284d452acaffbfac88400a08b88cc8a3350b92dd83bcc31dea132aa",
+      "5e4e4916-fd70-44c7-a0eb-92bfb4efad6b": "b7c189d4d2142f22e77dcbfa2cf30c79b0f6fbf39e17c4fb85e863f6790ee879",
+      "ce4a2151-9348-42cd-afa7-ff1144387d08": "c05eb3ad519277810e0bd64302b4405536fd6c879bcb263d29d2f473ac169f41",
+      "f6e911b4-1db8-434a-88aa-6580681773b8": "79852d1a88faa5c9bafdaaccd8b400b6d04ebd8d5c2d668dc93d3e92724bd86b",
+      "d381c304-8483-4974-8055-2dc08c740ddb": "afca9e893edcc4332c6426a8f683ef5b6f9fc2f1b9b92c4b5555edad8dfbbe92",
+      "d7ba6cc7-b5dc-4acd-b38a-e9968cc0a649": "7eca943510ccbfc5de21d88c495f53eaf891592d95452cbfdd24cbd79fa6bdd9",
+      "4a025d46-5e5e-4bb9-a63a-4f2ac90628d5": "dc37e9f7bcc71ad2131dd647a1607c5d51ef2a73719858f11044dda38f2ff96d"
+     }
+    }
+   },
    "in_universe": true,
    "presence": {
     "L1": true,
@@ -3947,2045 +3978,2066 @@
    "dataset": "componentes-tarifarias",
    "outcome": "remediated_observed",
    "at": "2026-12-23T12:14:05+00:00"
+  },
+  {
+   "layer": "L4",
+   "first_reported": "2026-12-23T12:14:05+00:00",
+   "count": 1,
+   "evaluated_at": "2026-12-23T05:48:57+00:00",
+   "status": "remediated_observed",
+   "en": "unreconciled divergence in the independent cross-check",
+   "pt": "divergência não reconciliada no cross-check independente",
+   "digests": {
+    "b1bd71e7-d0ad-4214-9053-cbd58e9564a7": "02b85de2398dcfd1a398ab89103888754e06f69d446001a106ea6e329eab42b9",
+    "5f903d78-25ae-4a3f-a2bd-9a93351c59fb": "8a9dd844bbe1d75ac94a4d1ef6a5674586b995b30ed63fcaaaa8060446409383",
+    "49fa9ca0-f609-4ae3-a6f7-b97bd0945a3a": "7596c94951f55b520d0b0be710cb4731853a033d722ac694962cc1ab17179e6f",
+    "c189442a-18f0-44eb-9c89-3b48147a4d65": "21ea832d46bdfc2dc579b5bd6aad7d42bb6960b09bb071ad7345cc36906697d1",
+    "bd1d3783-b389-49d8-a828-a56e193d0671": "e6a5ea1e37893d17d8f033b84e0adf3182d2539a6b0b077b46bc72e1876ba17c"
+   },
+   "first_change_seen": "2026-12-24T12:22:11+00:00",
+   "key": "L4:cross_check:relacao-de-empreendimentos-de-geracao-distribuida",
+   "dataset": "relacao-de-empreendimentos-de-geracao-distribuida",
+   "outcome": "remediated_observed",
+   "at": "2026-12-24T12:22:11+00:00"
   }
  ],
  "digests": {
   "3b3eb013-8831-4ca9-a582-01010ff4e0fb": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "acrescimo-da-potencia-instalada",
    "sha256": "8d4c9a8e421ad3ccfb21bd12d0d112e3015811670085fde82ba87f2dd5afb5db",
    "at": "2026-12-14T22:19:25+00:00"
   },
   "20ef769f-a072-489d-9df4-c834529f8a78": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "agentes-de-geracao-de-energia-eletrica",
    "sha256": "0635c0ecda3afbb5a2b086ff7f2eb09b00006cff143baeee0161b58243b8c51b",
    "at": "2026-12-14T20:40:18+00:00"
   },
   "64250fc9-4f7a-4d97-b0d4-3c090e005e1c": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "agentes-do-setor-eletrico",
    "sha256": "d15480034916e8fc132539484b71939ca79534356c70cc9bce3e68fab9c7dd2c",
    "at": "2026-12-14T20:40:21+00:00"
   },
   "485b47f2-7929-4bff-bdde-0414f73bc266": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "atendimento-mmgd-mini-e-micro-geracao-distribuida",
    "sha256": "b4831a70eebc72206b82ad57f17bf1332384b89fbfc2032d048173ec42518d4e",
    "at": "2026-12-14T20:40:21+00:00"
   },
   "c0f86267-a2e2-4840-8c65-91dd2f9147d7": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "atendimento-mmgd-mini-e-micro-geracao-distribuida",
    "sha256": "130e36738f8a257c5b78d91dcc8e5da94a4fbdcc1084b35e09d975baa3de0889",
    "at": "2026-12-14T20:40:22+00:00"
   },
   "99a8a17c-6360-4c40-83fe-3810620d666b": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "atendimento-mmgd-mini-e-micro-geracao-distribuida",
    "sha256": "9d6ec0c692e68ea201f34aa0d120e4ec933e4bc89a2be2663584e88f89ddad59",
    "at": "2026-12-14T20:40:22+00:00"
   },
   "7bdb5144-33a3-41f2-ba66-9de6698243da": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "atendimento-mmgd-mini-e-micro-geracao-distribuida",
    "sha256": "91402b904e3fdf699cb44e242f0758d467046191ed5bb4f64452acb4a587ea8e",
    "at": "2026-12-14T20:40:23+00:00"
   },
   "5d803f7e-68eb-4af1-a166-81285465da74": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "atendimento-mmgd-mini-e-micro-geracao-distribuida",
    "sha256": "fb00b3fb569defe73e9147b02cf4b0925c47b7fce280e1a1108311a4d0ca0bb7",
    "at": "2026-12-14T20:40:23+00:00"
   },
   "73b00e68-66b1-4a72-8d72-b7baab47048c": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "atendimento-ocorrencias-emergenciais",
    "sha256": "980aa04269873feefb0f60c0a0a082265908551f5df767f2aa5a315764cfdcdf",
    "at": "2026-12-14T21:31:22+00:00"
   },
   "3710b245-88f0-4aa6-8cfb-8b1426e9021d": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "atos-de-outorgas-de-geracao",
    "sha256": "e5cc5259b025c07c49c18aa18a5fa2126850cebdb32a715fe4cca48340401ca9",
    "at": "2026-12-14T20:40:32+00:00"
   },
   "5a4aba15-b8f7-4f80-807e-6a12a89b89fb": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "audiencias-e-consultas-publicas",
    "sha256": "0a9e945b7005b209ce983bb059c053ea72a231913a03dc9e44e683a6217a3751",
    "at": "2026-12-14T22:17:44+00:00"
   },
   "f221158a-93a3-423f-b794-4312b6985a24": {
-   "layer": "L2",
+   "layer": "L2 (previous round)",
    "dataset": "auto-de-infracao",
    "sha256": "0804ce21f23dd52474ae65ff4554cf0ab0107acf1afec75230505fa8b5f19444",
    "at": "2026-12-23T11:41:40+00:00"
   },
   "5879ca80-b3bd-45b1-a135-d9b77c1d5b36": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "bandeiras-tarifarias",
    "sha256": "a470305069a3b2571cfe1b41c11ef638ad0cd1bcabeeae955a20d670bf375cfa",
    "at": "2026-12-14T22:19:25+00:00"
   },
   "0591b8f6-fe54-437b-b72b-1aa2efd46e42": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "bandeiras-tarifarias",
    "sha256": "168e190f6ae8345ce7634ba70f6c2ea72e8ab9b7b08b0868ba84de5829cb36bb",
    "at": "2026-12-14T20:55:52+00:00"
   },
   "e62b61dd-0a27-41b6-b1d2-19faa6c61501": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "bandeiras-tarifarias",
    "sha256": "64ed8791af3fe32fe17e179a0c695ec69e1c955da410096ee2b6999b84e41832",
    "at": "2026-12-14T20:55:53+00:00"
   },
   "4318d38a-0bcd-421d-afb1-fb88b0c92a87": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "base-de-dados-geografica-da-distribuidora-bdgd",
    "sha256": "fb33840420dd87339c1ef11c29356c7682f9b3be68281a9fdcdc1b6068215469",
    "at": "2026-12-14T22:19:25+00:00"
   },
   "f6671cba-f269-42ef-8eb3-62cb3bfa0b98": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "base-de-dados-geografica-da-distribuidora-bdgd",
    "sha256": "2b5f1d46a89f6a95271c137c394e7a3bf6430c5dc63b8f9fbb11b8eb7ed6322e",
    "at": "2026-12-14T22:19:43+00:00"
   },
   "684a68fd-4278-4af1-bcf2-c02810dd7c0c": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "ac0534e5bdcb9c620ad11854f1a868a7d1557d6037ee470640fb41307ecc4222",
    "at": "2026-12-14T22:19:43+00:00"
   },
   "237f3f67-4795-4bd7-a4d2-5f6071ef39af": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "098c125d954b570c8ab6c5b704f396fd1265dcbf5801267d73e8ceb1ce2630c3",
    "at": "2026-12-14T22:19:44+00:00"
   },
   "0bd1f129-39c5-4edc-b272-3f1d11181cca": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "6e6d3ebe0db193ce51a7d2fc9e0d8c8124725dc882da62ed7e102ae23890e740",
    "at": "2026-12-14T22:19:45+00:00"
   },
   "f77bb713-cc06-406a-baa8-246acc357ff5": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "93e49098bb036c9e2eb67e75034f1e41372cfba2eaaaa605d1d31f22c8df1430",
    "at": "2026-12-14T22:19:45+00:00"
   },
   "cdf1b068-7c76-462a-ab57-d6619ad290fa": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "78d87e3f282699f2cb6ef2f4507ea10f6cd772f5dbcd5b433dfddc154a43f9f7",
    "at": "2026-12-14T22:19:46+00:00"
   },
   "e390baae-5304-4a94-854f-0905094b3357": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "7f29a25c83ffaa864c2daf3e13699b4f28eb7f080d9d7d0f534b7de375de1d82",
    "at": "2026-12-14T22:19:47+00:00"
   },
   "4fae7803-c71e-4c52-a221-112eea7135ab": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "25eb6abcf721a1805b7d2e8505fc7e61d96f1a9624cca37fde8be781ad6efeba",
    "at": "2026-12-14T22:19:47+00:00"
   },
   "e5231715-4245-4c18-9e67-f52ea56816be": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "81922660ea7848c1f63fde5d5a679fd50b42eb1b150ec14e0897450acbd6242e",
    "at": "2026-12-14T22:19:48+00:00"
   },
   "673841d3-260a-4bd7-9e39-928fe96114f5": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "0c6b6b0b6db84d117328aa8288989077477c235ddd9e3b5608c8bed8bb68bfb7",
    "at": "2026-12-14T22:20:09+00:00"
   },
   "69e189d5-8d75-44cd-a933-afcf75f2909f": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "32642a2ffd61f61c5f3384c1eda91459f9ddfaa78e4f9e9da7e3d964b384cae2",
    "at": "2026-12-14T22:20:35+00:00"
   },
   "fff5e6ce-ec39-476a-bb95-9b509159b7a5": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "b5b47d580a2dc5d4575f7703d985972f56ab1a0ee5f89fdf794a85f5468a24bf",
    "at": "2026-12-14T22:21:04+00:00"
   },
   "a8a9bd1b-319c-4819-9856-28cd82d5afce": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "d1e299f25b396c5aab031d70840c8eac5dd6f3b4ca44cfe87df046e0f3b001c8",
    "at": "2026-12-14T22:22:10+00:00"
   },
   "b6393c37-44ab-4a6c-a4b8-75815bf1bb7c": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "84b693a0a32f3b7bcd2176e218924765a6a84c22410719d41af0156960797d48",
    "at": "2026-12-14T22:22:50+00:00"
   },
   "19566828-abda-4c70-a970-040ae3beee28": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "02064cd9519cc217c890ba6a4a6bcba1f3991170d143ff9b5dee9c9e931293ee",
    "at": "2026-12-14T22:23:24+00:00"
   },
   "e7cd0297-c8b4-4cd1-8d9d-cb8e9e1dfc74": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "ea124c1d022ad225cdb1921039ca93424a0a4cd46e5c19f813038c41ebd0939f",
    "at": "2026-12-14T22:24:34+00:00"
   },
   "9776db17-b1af-47a7-bc6c-ac8ef40113ae": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "154c1b42ab2e5d36757edd9fa285b0c31dd322ad91ac27b8f7d21ad917281b60",
    "at": "2026-12-14T22:25:56+00:00"
   },
   "162f9745-85b0-42cc-a98a-b7e8cdb5dbfc": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "ab42e1e094f638c3632536aec3cb755499ace4759d5fef47627f962338b72878",
    "at": "2026-12-14T22:26:36+00:00"
   },
   "c1fa52b2-223d-4c46-8b9e-b01470b16d6e": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "f52228ba4077821399def8f26e4560471966e5afa7cb42a4f795792f726fae88",
    "at": "2026-12-14T22:27:15+00:00"
   },
   "437571fd-9f8f-4320-8072-31ed04c97408": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "6c4302d744d8502124e8983040a8aee35ce90f72c08c67d0575388eadb4b1a04",
    "at": "2026-12-14T22:28:04+00:00"
   },
   "11100b9b-344e-4176-aa76-31cf07d92d65": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "185eaa53bb2b77f19f702a89cae13001030b679b91759c0595e3205ca550180c",
    "at": "2026-12-14T22:28:52+00:00"
   },
   "99fee086-4cb5-4321-ab76-072318ed73ec": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "73eb293f9fdc348b3e808967ee72424f0a16b9561389a526d98c9a401dc57ed4",
    "at": "2026-12-14T22:30:48+00:00"
   },
   "c9cbca33-8614-4b03-b000-6a4a859a4bf2": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "b36958e0f57d05360c71cf3c55fdb4120c144766df9b9d0cc43bc70041459933",
    "at": "2026-12-14T22:31:22+00:00"
   },
   "85bda7bd-f371-4f04-b153-8026546b173e": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "71b843955a8e613e7f8a214293d886c9ec3c6668dc91571a46dcadf0c729c1bc",
    "at": "2026-12-14T22:31:57+00:00"
   },
   "c1f064bd-5bff-4263-94d1-68884be850ba": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "c545393b3839e7e6c8a3cbd00b7620d83fbb7dab4a15a27e10899e6af74b5929",
    "at": "2026-12-14T22:33:04+00:00"
   },
   "944d0114-0d8d-4315-aea4-034189aa4b23": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "010eb2cd1b5d9f6024446c685ab18b6f61a8fb43b4e3c7d5e6323a8ced8613b5",
    "at": "2026-12-14T22:33:51+00:00"
   },
   "0c3526c9-3318-48b4-ab11-8c0bac57fbad": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "8eecc94daf9bf47264ee555a2918d7f4d96fea377fe7162bd8a4bb2ec200cf55",
    "at": "2026-12-14T22:34:48+00:00"
   },
   "26babd50-d887-4694-a8ba-b2f0bec5d8c1": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "d64a82ac638bed6afbedcef8bc9ea15f44b7421947c077a1944f9f375ea2152c",
    "at": "2026-12-14T22:35:42+00:00"
   },
   "65547189-5d1f-4e99-8efe-a3923fcd47cc": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "3c149438e3d61e9342b087e0e9e55af4dc001471345d598bdd2adb6a40a8f573",
    "at": "2026-12-14T22:36:24+00:00"
   },
   "8a09ff6c-e997-4ab3-a07b-c136d462a4d4": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "fa470147a49065a9a73c6666e9da87f45b5245151b2dc38585e328caab29746c",
    "at": "2026-12-14T22:37:38+00:00"
   },
   "7a3809d0-0d63-490a-be4f-1722db5f519c": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "f1cf1edbf9cf519d4f6da72ed778071ceb419fb012d72c04628cd83bfecb8a40",
    "at": "2026-12-14T22:38:39+00:00"
   },
   "9c019271-832b-4a79-9802-5b3120e08039": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "5ee334c0aff3187e9db2b0fafc367a395f89babf6a6bec1b4c26943fb6d7882c",
    "at": "2026-12-14T22:39:30+00:00"
   },
   "34fa1179-233e-4fe7-8657-56225afb6e1b": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "c907531227519d80c312a89d001f112d2433b60303c07839165abfe8be746b27",
    "at": "2026-12-14T22:40:26+00:00"
   },
   "a053ec33-4b70-415f-a011-313c9dfc952b": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "017e8687d26f674c02c596666fb08b0b4bbf58642b20d06822b150eccd7f0b0a",
    "at": "2026-12-14T22:41:26+00:00"
   },
   "502cbb9c-5763-4bca-ae4f-e9b29acba4f8": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "c1c783d02777263bd1bfda04d9d0c189fd82fd5478d57f6bdece8c2dc99fb2e2",
    "at": "2026-12-14T22:42:38+00:00"
   },
   "26589323-58a4-4b1b-a09c-8b4898f9348f": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "8621fc18aac1788069ffda3789c403b218585bcf883a28e1c41359ecb5cc66c8",
    "at": "2026-12-14T22:43:24+00:00"
   },
   "0c9855fe-40de-46b7-a32a-577994f86722": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "16a02f1eda9710d88666986a3f34703ec339b5b9f7e0074879d137a24a5b2946",
    "at": "2026-12-14T22:44:35+00:00"
   },
   "5fd04691-4570-4459-ba65-39b17c5e963b": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "0be13d5213e6a846d676ababe16e63c27c6ae7faff24a523323a9d51d98243e2",
    "at": "2026-12-14T22:45:22+00:00"
   },
   "9c571497-e30f-44e1-bf83-42d5f3e68658": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "568faefec4fc843d72946f5f07af74be61e6fbae773cdc15db19ca6691ee8e85",
    "at": "2026-12-14T22:47:07+00:00"
   },
   "8337fe53-94a9-4ab1-abfe-48293aa103fa": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "51be967a515208b05a2e012fb764ec568ecc8bec6e3bef9195f7afa243fa537c",
    "at": "2026-12-14T22:47:41+00:00"
   },
   "78d58050-f7bf-4e17-9af0-706e182e05e7": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "ec567be97127b0d0c1c02eac3f98e1710e9981390cd0b2831042d673fa17fb8b",
    "at": "2026-12-14T22:48:27+00:00"
   },
   "3d52ac29-59a7-4fd9-a206-68f57e5e6f18": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "ed06c56e28d2d0a9fb7ae339f50dc7a377b137fca0cca5358409bd85b82a5037",
    "at": "2026-12-14T22:49:27+00:00"
   },
   "d3dd0704-9c99-45c1-b298-c28f63bb6848": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "10e83aec3a6e0a2571c359a76cb77f39a98250bc7552d00314a8f70d460540ab",
    "at": "2026-12-14T22:50:07+00:00"
   },
   "992aa5fb-6a2d-4bf8-8abe-174ba6c95dfe": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "838112d5b0c1898627202f6b5ae93353d6fe0d430962ed5e8d619ce80cf1ed3a",
    "at": "2026-12-14T22:52:09+00:00"
   },
   "d0437ed9-45a4-4f62-8a7d-90b27c87726e": {
-   "layer": "L1 (previous round)",
+   "layer": "L1 (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "67d8a4b87de94926937258e92291efa1df93c09b5d9f6e1bcb245f268d35df09",
    "at": "2026-12-21T13:12:11+00:00"
   },
   "2e6d3d91-50c9-44b0-9967-cf0edaf7b2df": {
-   "layer": "L1 (previous round)",
+   "layer": "L1 (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "4a46d24366266e33a9339a1142bf9de631148d24be51d88507828bab904225fd",
    "at": "2026-12-21T13:14:12+00:00"
   },
   "99edb958-2828-402b-ba5b-a4a4e91f20f9": {
-   "layer": "L1 (previous round)",
+   "layer": "L1 (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "d49cf598b62c1728a082b1e26d48c0a651096cb0f1ab4e5f01b86eeaee585dcb",
    "at": "2026-12-21T13:15:51+00:00"
   },
   "1975a3f7-b6a9-4e97-98c1-38becb743ef7": {
-   "layer": "L1 (previous round)",
+   "layer": "L1 (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "bf61beec3bb5f659cbfb89c7ca2a41ec45e36a2fa746f98cc4daf27095124652",
    "at": "2026-12-21T13:17:24+00:00"
   },
   "effb57ee-20ed-4266-abce-ba33e44f53dc": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "efcb6e6bc788a6b0965daf81832ea465c029c69cb1bbe309447830a41efff799",
    "at": "2026-12-14T23:00:28+00:00"
   },
   "0523ee9b-cb55-4a02-a839-cb92b81775fd": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "67f79adb4ebd8409dd2e5fb666f0fe77d6f6bb15159fb42a6a5212768e126848",
    "at": "2026-12-14T23:01:24+00:00"
   },
   "6b7efcac-f042-4278-97d4-90bd3cec84e9": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "8d27af4b14fb2d33c599096f8460c25256402b5d98080a79dffe61df3e9ade00",
    "at": "2026-12-14T23:04:11+00:00"
   },
   "73e519ed-dbfa-4533-8dc0-fc4b8448b3c1": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "130a0a7e3d37d498f65581a0f9d5070b25b74cda5d7e758cec4db59b7130a777",
    "at": "2026-12-15T00:37:36+00:00"
   },
   "9730a17d-f721-4521-b200-9346d0dfa8a3": {
-   "layer": "L1 (previous round)",
+   "layer": "L1 (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "8abc79664d744f7b9114d6978e32912d3e0fea3a7d9d05ff7352be90223af683",
    "at": "2026-12-21T13:20:47+00:00"
   },
   "9e7d8d2f-7188-42b2-bc99-12e8f19d77b9": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "1edca7ca17febc51e456d6e4697fd450337f391fcba40c0b5158a870abb8495d",
    "at": "2026-12-14T23:09:50+00:00"
   },
   "dcaf68ca-510d-4520-a290-84f3cfc215eb": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "277c867ec7d3e960153751f9cdda5c2ed1ca02a7f452a97de729b0c575c05cc1",
    "at": "2026-12-14T23:10:46+00:00"
   },
   "fb8580e8-61a1-43ed-8ed8-59335187d9ff": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "3171dc77480ecb338dd104a70c982b3c524ce92a08f39c12704a42ccfbb11e37",
    "at": "2026-12-15T00:38:14+00:00"
   },
   "736586f3-9ccc-49de-a3b5-ff1e6e26b780": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "2b89b455c289e01467c3c9226a3cfd458747c03c59e3b7bb7982d50d889d6137",
    "at": "2026-12-14T23:11:38+00:00"
   },
   "cd93c9f6-fd79-417a-808f-422c74e1d0e5": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "cb599a8fa2136090e09d1ec1cd406f4ca975e641d19ef89242645ee5d811da39",
    "at": "2026-12-14T23:12:28+00:00"
   },
   "e6585c3a-2a93-4083-bf24-bbcea6964865": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "5bf49c3529726e283a100437f1982fd1a8548dcbff3c3c662e413a2f73d4e2cb",
    "at": "2026-12-14T23:14:13+00:00"
   },
   "6ec535e2-b6b1-4f7d-824a-3f0d3e4682d1": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "ce91e699c4ba58ebecbb9d047aef18f433bdd19b767c61f5d87bec2e5d281daa",
    "at": "2026-12-14T23:15:08+00:00"
   },
   "db06581c-a4b4-4211-8a1b-9bb134306d82": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "086cfbf80220a1d12492047f3f20631e31738761769d0c00b2fdbfdf68db14ff",
    "at": "2026-12-14T23:16:05+00:00"
   },
   "dca9a28e-8649-421d-ac92-bae336ffd8f6": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "92b6ae0519afdf6c0ba68e71f8741a2c4ad1d34060cb1dc916b420dcd23d6449",
    "at": "2026-12-14T23:17:14+00:00"
   },
   "5f2b0a13-d869-4057-9f42-bb0074df7e61": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "9534a4d2dd56584709c2d462f17123ab333eb61a7a4081264d54338b55b8ebdd",
    "at": "2026-12-14T23:20:07+00:00"
   },
   "224ea6ff-60de-4b5d-bfbd-a4d1c9c4c46a": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "81b3556bfcbac953dd2f10ab7b5ad5665349e3ef4a9f6dc3faf4fa568f380742",
    "at": "2026-12-14T23:20:44+00:00"
   },
   "d97c6259-f38a-4d44-89a7-c9be79b144f0": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "954cb47fab02b031ae87eeb12b9f46134ad0352a64ecc489e52bc8f67984d9a3",
    "at": "2026-12-14T23:21:37+00:00"
   },
   "40b39033-16e5-43d5-892f-ff6d68129df3": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "2aeb280e9e70cfa35d52ea071c4b9780738f0405fba4aa893aba8837e75b4192",
    "at": "2026-12-14T23:23:37+00:00"
   },
   "74402f0b-a475-4eca-837e-b4f8dcf2ffeb": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "79dfe225b5959511b0722c50e012e7250b023ffbd07e4c911b49eb72782725f4",
    "at": "2026-12-14T23:24:24+00:00"
   },
   "75e1c189-010c-4186-a2b6-2d889ada6927": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "70a0947bd178417d2811a501093f0bf59b47824fd8ddf8ea54ca97e0060d48d3",
    "at": "2026-12-14T23:25:55+00:00"
   },
   "20a283ca-7c3e-42d5-8f7b-2f2fde25c980": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "6b301f18451a812f0bfb82930ba6eaf8df3545c2f639a1b54c1dd042bebf7666",
    "at": "2026-12-14T23:27:35+00:00"
   },
   "bd8004f6-2b36-45a9-b10f-cb05e7787451": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "c826fa0ab558e173de5c1c073c2d23263c386ff64cb57bc9f3ebc50d1e809831",
    "at": "2026-12-14T23:28:32+00:00"
   },
   "8e2c96fb-78a6-478c-97aa-707ad33db5b3": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "52f8156331b6c5a2fac79eff2f78c83162980cb8e0b95a6df53025ad5165ae5f",
    "at": "2026-12-14T23:30:27+00:00"
   },
   "456a0e7c-f4d3-401e-8cec-b4299253b4ee": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "82ca033a1bd48f185c34680a8d89f345523c2da1857422007330d46a0a7de2c9",
    "at": "2026-12-14T23:32:02+00:00"
   },
   "4cefdddd-675a-4b6b-b188-466242cb0aca": {
-   "layer": "L1 (previous round)",
+   "layer": "L1 (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "ad37724070d72d6e1b61d1ed3f51f7bfc9e08b93c4c72e6af13765fb8755c76f",
    "at": "2026-12-21T13:24:23+00:00"
   },
   "bef7067c-4bc9-49d8-9646-9d6acbfbeb20": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "f255442da14ced427e64c7d964c932c2fc179285f165cf648e97ce2b7277cb57",
    "at": "2026-12-14T23:36:04+00:00"
   },
   "c134f271-4234-44f1-827f-46cd8bd11acc": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "00033ef9ea2463412a01c0b31ae0ad50ef3555e4b02703c85f0463a962e62df4",
    "at": "2026-12-14T23:37:29+00:00"
   },
   "40f5d88e-4016-4785-9046-40850519cb52": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "0c1c4d981b1c792ad37ded28ded4c6ba9fc013cd80bb0bac5731909072f2517b",
    "at": "2026-12-14T23:38:27+00:00"
   },
   "91611e61-03b5-4abc-81ee-b73af4662767": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "d2f35aabac8cd403b97f03bf38f9c30c32197eea01701798e14d7bbe8dcd9dba",
    "at": "2026-12-14T23:39:34+00:00"
   },
   "2f80cdc0-1663-4769-b9df-68746e9f7dbb": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "bea1bac85d79106f61ebb9f22048dc9b3e8e0fdbbe8c2cd084b08dee7d873a46",
    "at": "2026-12-14T23:42:10+00:00"
   },
   "7ba4a293-5cc6-402c-a24f-0f4c4e33c9f4": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "1852d059332b81254bd63de12b00576295b58344a44ea2bd600913f1d83903b2",
    "at": "2026-12-14T23:43:05+00:00"
   },
   "957ba099-71ac-4e4d-8709-8940cc20983f": {
-   "layer": "L1 (previous round)",
+   "layer": "L1 (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "04f2d0fe0053258801e1d29b8ba5396e428b3dd186a97823cbf14e9dbb805fe2",
    "at": "2026-12-21T12:26:36+00:00"
   },
   "10f19d45-7dad-49a6-9927-bf0d8abb7cbe": {
-   "layer": "L1 (previous round)",
+   "layer": "L1 (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "62a8baefd5e2573e804c1df08cc3268d3de4de45b6f9de3e43346dd63ff5c9c7",
    "at": "2026-12-21T12:27:49+00:00"
   },
   "71187a48-7808-439d-a62c-940c994c7af0": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "e40b8c645663adfd8b3b99fc0ff161c6093c945dcf8b00bfb069e43fd435c552",
    "at": "2026-12-14T23:48:11+00:00"
   },
   "02a5bce6-a0ae-412b-b255-4fd997ad65c4": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "143c5580d9711c3afe46c5d28792ba80a39219f52da51f33acfc27a7eeed9523",
    "at": "2026-12-14T23:48:51+00:00"
   },
   "65372c6d-2040-40a6-bc00-4b464d79689d": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "4f8a94de0dce659f30b33a6739c225d22ae61a921288c430b895ff16523142e5",
    "at": "2026-12-14T23:49:49+00:00"
   },
   "3fa9d3c1-7c48-429d-9713-ffdb208eefc6": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "6f7d5f2cd33d7102b844619b0ddfe3334410653564010c60a3fd7ea2285609e5",
    "at": "2026-12-14T23:51:14+00:00"
   },
   "13504845-7bc0-4ca6-a39b-72fdb6a2ac78": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "281826e5a8ca1d77ffddccd1ff5a0a80af1f25fafed8860053f246d08703018d",
    "at": "2026-12-14T23:52:54+00:00"
   },
   "61d9fd67-2946-42a8-b633-dfc307ac696d": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "038fd0e4171740c9060374cbff944f672d44eede60662d91808da0c4f813c72e",
    "at": "2026-12-14T23:53:36+00:00"
   },
   "15f117db-cd9a-421d-bb44-d897e30c673d": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "4127526e1b96621d6d06fd5fe526577679a930ecf5a724ae5152898cf86cd9ec",
    "at": "2026-12-14T23:54:20+00:00"
   },
   "8415fa69-65a6-413c-910a-922f4590603b": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "ef449d9577d9f09b2ee473c63268ac0c472dafea8b1df1494c921a5c7bda202c",
    "at": "2026-12-14T23:56:17+00:00"
   },
   "cd5ac512-a450-4e31-8c20-54612032e887": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "979880fdd704af682def08cb7d79cbf3674f8064f01ff42a675d0238a1c93db9",
    "at": "2026-12-14T23:57:08+00:00"
   },
   "7d41d4bb-418c-4665-9fb9-0b50499a8eea": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "485cb2254599bb6eb6a936e6d0a907f7c3dcb11564c1f59b98304f308e55e190",
    "at": "2026-12-14T23:58:08+00:00"
   },
   "16c4065a-1e32-425a-af8b-990027f03c1d": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "3bd0f2f87ddbb7ff2c781a0a312de97e6e4c7045f76e5c270581727be3ae4077",
    "at": "2026-12-14T23:59:54+00:00"
   },
   "e8b75d08-89d0-4bb8-a412-59f71465333b": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "7ccb836b4be361b8dd970a22431e37975062683106593d34ca61b15490d7e0dc",
    "at": "2026-12-15T00:02:26+00:00"
   },
   "d31f2c92-eac1-42bf-93b5-738f539863db": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "1e514feee3137244db7a6f39372b1e4c9f8f7e9c4e7178bbe2b12636b9575941",
    "at": "2026-12-15T00:08:12+00:00"
   },
   "f65391d7-1ed8-4dcd-9981-b72bf93825c9": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "32dd90189bde037497565427509dfb1b7f03c656b82c2c0debbf795190c20508",
    "at": "2026-12-15T00:09:29+00:00"
   },
   "ffa4d920-8243-4ff3-a46f-57496748322b": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "3d3363d21b48aacf08740e1d984be5751f1a78d929f8195bf417901fa5886100",
    "at": "2026-12-15T00:10:20+00:00"
   },
   "7fc31e48-0e3c-444a-a26e-869f8ba7bdbe": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "d4946cbc2b12047805219cebdb438a2362c32afddb5261f601dcd22ec7beff26",
    "at": "2026-12-15T00:11:15+00:00"
   },
   "6e0153b1-e938-4c67-8c01-e7742c7228e8": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "2cb4975e032211e1b09f9e49b2d1e7287774075424bce08c3e237361bfd5c784",
    "at": "2026-12-15T00:12:30+00:00"
   },
   "f99097fa-6abd-4ce0-96a1-7c231343be43": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "0eba50d7912a0d8baddb2f88f017a2747cd641152674aeb639ca9946d4d52f35",
    "at": "2026-12-15T00:14:23+00:00"
   },
   "d4d13b7f-16a4-4f42-836c-ae717e4c546a": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "02f1e9735028ecf1bd1a6f28561e239b33d9246cce76a87b553f1fbe96b14aa5",
    "at": "2026-12-15T00:15:43+00:00"
   },
   "00202b52-3c74-4e87-89ab-d4af87e29530": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "45b7ce895dd6cb0810cc79f84610413332e0da7e64983b0a98c3df9004fae1d6",
    "at": "2026-12-15T00:16:51+00:00"
   },
   "cf43fb13-a8e7-46b9-92ce-bb19e3c15189": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "22eb8badb07587f7a71284e92983f59b93c2fee895f228ad45ba909a34810dde",
    "at": "2026-12-15T00:18:11+00:00"
   },
   "55b448fd-d402-47c3-9d86-c7b68b09bec4": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "4f2a66393330751006b5c5b9ad019e3bb4592367aa811815106258f6e402e3d7",
    "at": "2026-12-15T00:18:53+00:00"
   },
   "3ca864da-a2e4-4028-a609-0adf74208f53": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "fd39c0fddd83d6c977810c841519e042a6f1e6c097c64f70d6898cf36a19347e",
    "at": "2026-12-15T00:20:02+00:00"
   },
   "f7c68322-44de-4bec-97d6-73307508d21f": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "32ed0c4075537f6732ea3505bc282ea45d4fb4e9afc464a958a8a905c2f40f90",
    "at": "2026-12-15T00:21:40+00:00"
   },
   "d9852c6d-6678-44fe-9f1d-a6f94bb5eb6a": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "b48d2c171e2f5dc5b41c3fb043a510dc5b0047b97e99541ab498b4e6d8a09d1e",
    "at": "2026-12-15T00:22:22+00:00"
   },
   "0c67ed8d-db5e-4db6-b503-a0691acb1763": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "2c8be55c959dbb42eafbf591b81f4dbe9d7beea568ce13fd82af038d0f6a9226",
    "at": "2026-12-15T00:24:05+00:00"
   },
   "879116ac-6de8-43ae-bc9d-baf41d265983": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "436dfb6088a49829aaa2da198a16a6a2345d5c7983ace502b4ebeaaa7bae0daf",
    "at": "2026-12-15T00:24:37+00:00"
   },
   "6439f884-4b99-4026-82b8-c41eceeaa2cf": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "9fb50e497490d6432c502bffd174bd3023322469a4406ae5b321852eb381e5f7",
    "at": "2026-12-15T00:25:48+00:00"
   },
   "ff5c84d0-227d-4340-8b15-4e583dd94120": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "beneficiarios-da-cde",
    "sha256": "045c5fda342a0d71430df774e326b80b141b4c3f0dacc4720a466c066f115b36",
    "at": "2026-12-15T00:26:22+00:00"
   },
   "705b6121-1287-425c-a7d2-91975a2448ee": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "bpr-banco-de-precos-de-referencia-linha-de-transmissao",
    "sha256": "c558e521f4389aacf60e33c238d5d0f7821119a9346539d665928d8054b4f010",
    "at": "2026-12-14T20:40:32+00:00"
   },
   "1c42a999-abb2-45b1-9e6c-97171896c5f4": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "bpr-banco-de-precos-de-referencia-linha-de-transmissao",
    "sha256": "ee4d2c5a488ff050a2f9acab05aca5693750988be9cf02dd8742beb6387ea569",
    "at": "2026-12-14T20:40:33+00:00"
   },
   "b5514d3a-b366-43cc-9089-92ddefd2cc01": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "bpr-banco-de-precos-de-referencia-linha-de-transmissao",
    "sha256": "e744686774a3017f66563fd27fe807658b294ff7fe5930b2c25a2bdedf7f9ec0",
    "at": "2026-12-14T20:40:34+00:00"
   },
   "e5726271-be65-4c59-b1f0-7b7e294dc335": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "bpr-banco-de-precos-de-referencia-linha-de-transmissao",
    "sha256": "001a63582ded0b4948151a4ed4a598c1bdc337ffdcdae2ba6512bdd189d18570",
    "at": "2026-12-14T20:40:35+00:00"
   },
   "66d8304b-d9c6-453a-be25-ca4143cde795": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "bpr-banco-de-precos-de-referencia-linha-de-transmissao",
    "sha256": "ca01ae6a5310fd945b6233e8e4976e7dbdc2d05dd1809e3d9220a62bbdc64e25",
    "at": "2026-12-14T20:40:36+00:00"
   },
   "08d3ceee-0534-4d11-b2df-7bace8e5120b": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "bpr-banco-de-precos-de-referencia-linha-de-transmissao",
    "sha256": "bfd438a795d6ad3d32fa4606877e3fbaa4ff708f345b2c47bbaf2c42a1eb5f63",
    "at": "2026-12-14T20:40:36+00:00"
   },
   "bff7eaff-b9f0-4fed-9963-93321af29235": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "bpr-banco-de-precos-de-referencia-linha-de-transmissao",
    "sha256": "37c5c392f97b58eacea83bf929dea4e62e9b0dd7a6282d660a1e6bca7ad4f856",
    "at": "2026-12-14T20:40:37+00:00"
   },
   "8fc72cbd-59a2-4396-b158-a24365f3c7c1": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "bpr-banco-de-precos-de-referencia-linha-de-transmissao",
    "sha256": "dac4956d9e3fab6c711a5169eaf0f1011877ca5cadef2c27406be3a4f3d2ae0b",
    "at": "2026-12-14T20:40:37+00:00"
   },
   "66f877c7-bd46-40b1-a4a0-03987b8551ff": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "bpr-banco-de-precos-de-referencia-linha-de-transmissao",
    "sha256": "e1d312ca1727c629cd089632bbf3edbdb4f3712c59bcd3626d7bbfb645d78ab7",
    "at": "2026-12-14T20:40:38+00:00"
   },
   "5780873e-7654-43cc-89b7-bf3690a82383": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "bpr-banco-de-precos-de-referencia-linha-de-transmissao",
    "sha256": "67f04258d9431ffd08e8e9f5ef54ec662ed2bdfbc0afe7865ebf87d6e59a36fd",
    "at": "2026-12-14T20:40:39+00:00"
   },
   "3c36896c-34aa-4b0c-938f-095c85b839fb": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "bpr-banco-de-precos-de-referencia-linha-de-transmissao",
    "sha256": "09eb70b8c41b2e9d79a02ec200770a599ba23748cc3a74b18162515aa277033a",
    "at": "2026-12-14T20:40:40+00:00"
   },
   "938a49a7-3095-40b4-a34f-a1051e65303a": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "bpr-banco-de-precos-de-referencia-linha-de-transmissao",
    "sha256": "48263c7162e0b51b626031147c0a05a2f92b08f5e258e17a601b32be8a526bce",
    "at": "2026-12-14T20:40:41+00:00"
   },
   "912f189a-4737-48d3-9298-5ea0422194bb": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "bpr-banco-de-precos-de-referencia-linha-de-transmissao",
    "sha256": "dc7cd775a0b8571961e4f2cfe217cb3e08f6f3610ebc66c5c8fba692a2bba359",
    "at": "2026-12-14T20:40:42+00:00"
   },
   "06e653ad-bd1d-414d-991c-c162a019c043": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "bpr-banco-de-precos-de-referencia-linha-de-transmissao",
    "sha256": "631cc9f3dabce2cb187fd8260e440ba47d11ceedd17b51ecac947f52c5f1c7a9",
    "at": "2026-12-14T20:40:43+00:00"
   },
   "3e582b2d-4481-4f43-8a5d-27ca7c67c8cd": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "bpr-banco-de-precos-de-referencia-linha-de-transmissao",
    "sha256": "ac108a038f95048410dafdd5ff1a1b63d64180d079b6efa2eb8c1c5a2930a0fd",
    "at": "2026-12-14T20:40:44+00:00"
   },
   "6253aeaf-0abc-45df-b12e-f424aeee2fd3": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "bpr-banco-de-precos-de-referencia-linha-de-transmissao",
    "sha256": "af2842439df1114668fdb157ced4e77963507c7d21b6b4fed69c92d8f76450e2",
    "at": "2026-12-14T20:40:44+00:00"
   },
   "494d6e24-8c7d-4388-9cc0-699359069f3b": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "bpr-banco-de-precos-de-referencia-linha-de-transmissao",
    "sha256": "3d918edee2fb5a85f3c793a429c68c1bdd9bcfe87a8510b133bc1f66acd1ba2f",
    "at": "2026-12-14T20:40:45+00:00"
   },
   "adcedba4-4dfa-414e-b448-bb329cf3b0c1": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "bpr-banco-de-precos-de-referencia-linha-de-transmissao",
    "sha256": "f550e2e9a31567b84cdd9ba174d95402d28ef59cca27dbd1f647433490dee8d7",
    "at": "2026-12-14T20:40:45+00:00"
   },
   "7a8b9418-15dc-4bef-a071-9aa114dfa045": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "bpr-banco-de-precos-de-referencia-linha-de-transmissao",
    "sha256": "6582d1f89860a7c147b4c80dc8d2bbfb761ab40b048dfa651379457bb7c9d428",
    "at": "2026-12-14T20:40:49+00:00"
   },
   "4e1ade4b-3117-43eb-8f65-4f06b0cb727c": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "bpr-banco-de-precos-de-referencia-linha-de-transmissao",
    "sha256": "3aa7e84bf2dab81e2c0665bdb4f875302c0d1541917676f0443d7615b03140ce",
    "at": "2026-12-14T20:40:50+00:00"
   },
   "bfefedc6-98a3-485f-bf3a-927a4532ebca": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "bpr-banco-de-precos-de-referencia-linha-de-transmissao",
    "sha256": "8be68806b00e5b25ff7fe7e114d3f565bf88360020c42636aaca52abf630d57a",
    "at": "2026-12-14T20:40:51+00:00"
   },
   "643e7631-2cd3-49c6-8496-b0ee1e59bdf0": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "bpr-banco-de-precos-de-referencia-linha-de-transmissao",
    "sha256": "49b1747b9196e640caeab89ece55cc70ce70e32e2458c27a5799317819cf0fcd",
    "at": "2026-12-14T20:40:51+00:00"
   },
   "1e9a5a72-6a83-47a7-bc70-6f965cdc98be": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "bpr-banco-de-precos-de-referencia-linha-de-transmissao",
    "sha256": "88b9c49dcc4ccdcb7f979fc63203fc7451f4b099b73db0316f4925a29d5fff54",
    "at": "2026-12-14T20:40:52+00:00"
   },
   "f7ca78ee-29d7-49c4-b2d8-2acc0f4b652b": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "bpr-banco-de-precos-de-referencia-linha-de-transmissao",
    "sha256": "d6548b7ef3b2b2513e9815777e1b90c51daaf14610b5dd6bbbce123d805686fd",
    "at": "2026-12-14T20:40:54+00:00"
   },
   "459217b8-3b75-4682-b1c2-576c797a72ef": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "bpr-banco-de-precos-de-referencia-linha-de-transmissao",
    "sha256": "ac6a0875d33a5f1527f38a12d3a4db5015f7bbf1eab11c3ada5f33e4347674bc",
    "at": "2026-12-14T20:40:54+00:00"
   },
   "e0d1245c-5781-4f41-b12f-27ada075b561": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "bpr-banco-de-precos-de-referencia-subestacao",
    "sha256": "79210435eba3da9428adb6b870353c7c6515ecb3ea5e8ebcf1f53af9955fa9ca",
    "at": "2026-12-14T20:41:00+00:00"
   },
   "b3a41102-9ee0-43bd-ba8e-48c3ed082266": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "bpr-banco-de-precos-de-referencia-subestacao",
    "sha256": "b968216f5d78c61e12398b02e2811cb8beb97b076d635f75657829b91abc8c42",
    "at": "2026-12-14T20:41:01+00:00"
   },
   "baffda83-011a-4999-abc1-c4747766bd1d": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "bpr-banco-de-precos-de-referencia-subestacao",
    "sha256": "e5b3949134564f299e0d81e4becad15214428d80692bd4001ec74869f030a77f",
    "at": "2026-12-14T20:41:02+00:00"
   },
   "bd74c7b9-d6b7-4bec-927d-c12aad551201": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "bpr-banco-de-precos-de-referencia-subestacao",
    "sha256": "c1d615c5d4c4df87be307dded5df37c80b64c26ad0ac41985b63866f151e2525",
    "at": "2026-12-14T20:41:04+00:00"
   },
   "6fbee0f8-2617-4879-a69a-6b7892f12dad": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "capacidade-instalada-por-unidade-da-federacao",
    "sha256": "86cb7ae600a8fb85cec819f6e410c479bcddcaf1231790689c083f91b03f46ac",
    "at": "2026-12-15T00:28:16+00:00"
   },
   "9e63214b-f262-46cb-a0e1-cb3c634368a0": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "cfurh",
    "sha256": "76f4266bc6691c4b18603d84852653f160a5838bec0ac4034ee89146ffbaa81a",
    "at": "2026-12-14T21:36:35+00:00"
   },
   "003b55b9-0864-4645-b3c3-b1d91c58bfba": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "cfurh",
    "sha256": "8e55308a135f9b637f4c1d8dc2b29f900a9fa8b3df02d02ff91ee92e5461081d",
    "at": "2026-12-14T21:36:36+00:00"
   },
   "96f5df6c-459b-49bc-b3f4-f0f00fcaccf0": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "cfurh",
    "sha256": "32395b1b75596a3462cd8f71bc12cb2f72ef255168c7a4edba0371e3933ac725",
    "at": "2026-12-14T21:36:37+00:00"
   },
   "518a4804-6c34-4559-8034-9f2cfe4a4049": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "cfurh",
    "sha256": "4ce5dd1ba235e7b82c055bb3b9b26a3dedc11ae76eeca5c56a42fb977b47849d",
    "at": "2026-12-14T21:36:37+00:00"
   },
   "21ee5fa9-669b-4220-bbc6-c077079f3cfe": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "cfurh",
    "sha256": "bf94e7e40df4d6b461c07f7287a83847d1c88fb125885344bbaac4c496febf84",
    "at": "2026-12-14T21:36:38+00:00"
   },
   "df09e492-0927-4873-8488-31d854a14709": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "cfurh",
    "sha256": "7619223a1875c543c66752b76f4c1e3d24a8b0669eae2381edac3fb84ddc45a4",
    "at": "2026-12-14T21:36:40+00:00"
   },
   "6ad76203-68d8-48c1-a338-a6ff5e6167a7": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "cfurh",
    "sha256": "0f66c70b1a55585268819f3642b745e5f8233709a41acfff9bdd9351164d53c5",
    "at": "2026-12-14T21:37:45+00:00"
   },
   "93e532ec-5060-4ff8-8881-963624f2f065": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "cfurh",
    "sha256": "e3ea904dd0d42aaa0e7fafcfc13601f4f20532dd62bdcda27057442b2cc9f4f6",
    "at": "2026-12-14T21:38:07+00:00"
   },
   "61d26571-537c-43ad-832c-50247236763b": {
-   "layer": "L1 (previous round)",
+   "layer": "L1 (previous round) (previous round)",
    "dataset": "componentes-tarifarias",
    "sha256": "d1d73f5f92f73af5542ed070b0333a9f2adf517ff2a50aa1dfabd44eab53e654",
    "at": "2026-12-21T11:50:09+00:00"
   },
   "5f3f8fbf-7110-457c-8218-1e3a9ac472eb": {
-   "layer": "L1 (previous round)",
+   "layer": "L1 (previous round) (previous round)",
    "dataset": "componentes-tarifarias",
    "sha256": "871f18ebb6a60a1db06709fcdda3593b59cc5eadd4da2414329bd7d9f74a408a",
    "at": "2026-12-21T11:51:11+00:00"
   },
   "7b103c10-0045-4f05-99dc-f6d91cb67c0d": {
-   "layer": "L1 (previous round)",
+   "layer": "L1 (previous round) (previous round)",
    "dataset": "componentes-tarifarias",
    "sha256": "4b24a602ca85316e8dc1f6a90792e5e5ae483220ad0dffda6483bb592b80f5a9",
    "at": "2026-12-21T11:27:10+00:00"
   },
   "b03ef3a3-0a85-4623-99f2-2760db30351e": {
-   "layer": "L1 (previous round)",
+   "layer": "L1 (previous round) (previous round)",
    "dataset": "componentes-tarifarias",
    "sha256": "e2f444ad455a93d5560cee322352d5b68ac410c1e84940f620993c5204fdabc4",
    "at": "2026-12-21T11:52:04+00:00"
   },
   "b1b10eca-ebe5-42ab-8ac0-456fdf5c0f6e": {
-   "layer": "L1 (previous round)",
+   "layer": "L1 (previous round) (previous round)",
    "dataset": "componentes-tarifarias",
    "sha256": "c2e20b343c0292e3ad44c5774123a73f3102f358df24a5ba350212a7b46cacc9",
    "at": "2026-12-21T11:29:09+00:00"
   },
   "61bee465-54cc-4996-ba47-b4a31e6463be": {
-   "layer": "L1 (previous round)",
+   "layer": "L1 (previous round) (previous round)",
    "dataset": "componentes-tarifarias",
    "sha256": "6988910f3ac0ccbac6a80b9263f75b714243ca24f0f6ece245cbafd710c91cdc",
    "at": "2026-12-21T11:53:00+00:00"
   },
   "daf955f9-7d92-4fe0-b4cd-1fbc69b8a3a8": {
-   "layer": "L1 (previous round)",
+   "layer": "L1 (previous round) (previous round)",
    "dataset": "componentes-tarifarias",
    "sha256": "af5c5feda4c280f88e77efd664cd817206c6cf10d6cae930092bc0129b03feaa",
    "at": "2026-12-21T11:54:08+00:00"
   },
   "359fddf2-d1b4-4167-9c5d-b8cdfc580a53": {
-   "layer": "L1 (previous round)",
+   "layer": "L1 (previous round) (previous round)",
    "dataset": "componentes-tarifarias",
    "sha256": "d78b0283f74028c4cd9d734fafb8883767297c94e18e86edc59ae87f408f06d9",
    "at": "2026-12-21T11:32:11+00:00"
   },
   "133e7a3d-1ef6-4494-9ebd-e1a0935a0762": {
-   "layer": "L1 (previous round)",
+   "layer": "L1 (previous round) (previous round)",
    "dataset": "componentes-tarifarias",
    "sha256": "f9100c499227b5a1e30fd4cdb9d97d6a86bead3ca067d545095f3d18b8d318e6",
    "at": "2026-12-21T11:55:23+00:00"
   },
   "9e40e8a7-664f-4dab-a868-e5781fcf604b": {
-   "layer": "L1 (previous round)",
+   "layer": "L1 (previous round) (previous round)",
    "dataset": "componentes-tarifarias",
    "sha256": "4e2da728112432e53caa0c0a8a2461a407cee3c836c447d84386daa53aed2eca",
    "at": "2026-12-21T11:56:56+00:00"
   },
   "ab0f6630-9e5d-41a1-8097-343bf09d7c16": {
-   "layer": "L1 (previous round)",
+   "layer": "L1 (previous round) (previous round)",
    "dataset": "componentes-tarifarias",
    "sha256": "76539afbc9c43d2fc5911dd181db87c7753dd48e54ad0d43efb73cdb23334e49",
    "at": "2026-12-21T11:24:31+00:00"
   },
   "8bfa100a-fd79-4daf-8fab-8b14d02fd08a": {
-   "layer": "L1 (previous round)",
+   "layer": "L1 (previous round) (previous round)",
    "dataset": "componentes-tarifarias",
    "sha256": "6167c3f2151bdcd43616830cbfcc0828e6b2f2eff9afabdbaf5c61f64c4a34b3",
    "at": "2026-12-21T11:35:08+00:00"
   },
   "70ac08d1-53fc-4ceb-9c22-3a3a2c70e9fa": {
-   "layer": "L1 (previous round)",
+   "layer": "L1 (previous round) (previous round)",
    "dataset": "componentes-tarifarias",
    "sha256": "7ab7063ffec317d67c5226e60c9a5bc78ecc587b89e56987eb2f5d0c03c0ca10",
    "at": "2026-12-21T11:37:35+00:00"
   },
   "a4060165-3a0c-404f-926c-83901088b67c": {
-   "layer": "L1 (previous round)",
+   "layer": "L1 (previous round) (previous round)",
    "dataset": "componentes-tarifarias",
    "sha256": "f1d04ad445c6a7e92d3f2cf50bfd02cb939a53c054a116bf27899039836b8ff2",
    "at": "2026-12-21T11:48:34+00:00"
   },
   "e8717aa8-2521-453f-bf16-fbb9a16eea39": {
-   "layer": "L1 (previous round)",
+   "layer": "L1 (previous round) (previous round)",
    "dataset": "componentes-tarifarias",
    "sha256": "fe232de602618763bb79580d08ff249f9e04187246658844cbbfbc8b5a191f3d",
    "at": "2026-12-21T11:59:47+00:00"
   },
   "ef4129fc-d72b-47db-9a79-d49f5c5ee879": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "composicao-societaria-polimero",
    "sha256": "5263ef8009f7ba00bf1dc9ee321bb71ceb858a5378881cfe660085c34da4ee38",
    "at": "2026-12-14T22:19:24+00:00"
   },
   "90430056-d594-4f42-8b89-6c15839e5377": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "conta-desenvolvimento-energetico-cde-custeio-dos-beneficios-tarifarios",
    "sha256": "53889fe85f50c1ceb5e0ff8b857f07e09c0eaae698a028884d482948b7a4717f",
    "at": "2026-12-14T20:52:32+00:00"
   },
   "a77cacce-6a49-44c7-af20-508aecd4539d": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "ctr-curva-de-carga",
    "sha256": "b31999eaf46b49c011bbd6896b4915bdccaa8d0c18f64fb611754c539a8a2e48",
    "at": "2026-12-14T20:53:13+00:00"
   },
   "b0418edb-038d-4fde-b624-c318d376a734": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "ctr-curva-de-carga",
    "sha256": "b1ced9924276c734f918c9507e1a81f057c22f4fb3d225441c3a6bef62e40bd6",
    "at": "2026-12-14T20:54:15+00:00"
   },
   "cdb7f515-f90c-4727-8ff8-109d78991dcb": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "empreendimento-hidreletrico-em-estudo",
    "sha256": "b0963ced6bdec52a40bcb73ab2abbc0de229bb02a463bd0e42dca0930f736af3",
    "at": "2026-12-14T20:54:17+00:00"
   },
   "e61fd029-5e78-43be-bed4-873b7b11f04c": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "empreendimentos-em-operacao",
    "sha256": "a33d150cf38aacfd2bd60885d21b409f90b93ac691d9cbdcd474b55c930cde11",
    "at": "2026-12-14T21:01:07+00:00"
   },
   "c45842cd-b870-4d81-82e3-c35d2f46855d": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "evento-situacao-de-emergencia",
    "sha256": "0a584965eca76865e5c5376bc50277cdb358101f7c6e70eb33fa2b43875e413b",
    "at": "2026-12-14T22:19:24+00:00"
   },
   "3bd4b2a5-c9bd-41af-bf0f-0f63b429d05b": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "evento-situacao-de-emergencia",
    "sha256": "933f8bb82e6c9e18da28f2f4d3e87b2d0f56c2faf712447735bff8cc28eb88d4",
    "at": "2026-12-14T22:19:25+00:00"
   },
   "c1399837-ed14-4955-a7e0-7027b0caf980": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "fsb-fiscalizacao-de-seguranca-de-barragens",
    "sha256": "ec470b422d9ffe10e72536bfc88bc8b8e3ab21878fc8e8bcdcaf3598d3e62501",
    "at": "2026-12-14T20:54:30+00:00"
   },
   "a59f9b7a-3f1b-4781-991a-78d5deda01f1": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "gcem-gestao-de-informacoes-de-campos-eletromagneticos",
    "sha256": "a0bc5aa3a08f8b2081e9ddcda935e968229ddc6ab898013e5dd0d068d54eedf5",
    "at": "2026-12-14T20:54:43+00:00"
   },
   "883aaff9-f475-4ac7-b308-25cc272e4fe5": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "gcem-gestao-de-informacoes-de-campos-eletromagneticos",
    "sha256": "919e18cc2cb8a11ffcc2a3fcef0d4d55b9a4b9325fa5b551cdab6ffe7ee1160f",
    "at": "2026-12-14T20:54:52+00:00"
   },
   "8dd3acbe-0d0f-40c4-bafc-da270c639ed9": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "indger-indicadores-gerenciais-da-distribuicao",
    "sha256": "066af6adbb16076c01dccf707c7bf329432a3ddb81956214519754ba6df88efc",
    "at": "2026-12-14T21:32:16+00:00"
   },
   "fd10c9d4-cb76-4020-a322-e79afb13eaf7": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "indger-indicadores-gerenciais-da-distribuicao",
    "sha256": "05418c629f0357464b39d58039cd7dc6ab883f64f2c7d79d49a791518206046b",
    "at": "2026-12-14T21:32:40+00:00"
   },
   "a19a3bee-2554-4d70-b031-a7eb4875ce42": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "indger-indicadores-gerenciais-da-distribuicao",
    "sha256": "d42abe1d34f565d0a3ad5d461f05da03d89e326d2505b92172f084d5188b2e74",
    "at": "2026-12-14T21:33:19+00:00"
   },
   "515d8462-6c58-4727-afc3-dbad332fa231": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "indger-indicadores-gerenciais-da-distribuicao",
    "sha256": "9d37db0f010d172b6fca1c629eb7468d70319480cd17d8b6dccd35dd03eee0a9",
    "at": "2026-12-14T21:33:29+00:00"
   },
   "2dbe9459-3161-4d48-b949-3d40b73cf4c0": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "indger-indicadores-gerenciais-da-distribuicao",
    "sha256": "6a8aaf71a2b1e16cc1fcd8fb206aac2ce8d1dc6f628c765264548ca8f28a7ff0",
    "at": "2026-12-14T21:33:45+00:00"
   },
   "4493985c-baea-429c-9df5-3030422c71d7": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "indicadores-coletivos-de-continuidade-dec-e-fec",
    "sha256": "a83e9ee0857c1857352f7f323fb6686eaaa6c62f3c8a33595bd6ca6810912c49",
    "at": "2026-12-14T20:01:23+00:00"
   },
   "b4dbdc46-a8a3-4e5d-9565-9f23b1156496": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "indicadores-coletivos-de-continuidade-dec-e-fec",
    "sha256": "f01d3efa6f6fc5970d3bd5bf2f506c14ac0f090957352201e842f9fb508f6c10",
    "at": "2026-12-14T21:29:36+00:00"
   },
   "33818f8c-bb8f-4a81-b89b-cacbd0a79e75": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "indicadores-coletivos-de-continuidade-dec-e-fec",
    "sha256": "3923286d119833fe993a28078b95119528b72330fbe4c0137fbc12199a5879e2",
    "at": "2026-12-14T21:29:44+00:00"
   },
   "364d945e-a18b-4111-ab1b-73aa0f7b06b1": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "indicadores-coletivos-de-continuidade-dec-e-fec",
    "sha256": "ee2c6ef77622434702433fd882e4103e5f26e553a64330a228c74cab0453df3e",
    "at": "2026-12-14T21:50:35+00:00"
   },
   "8cdad784-07c1-4a67-a285-2f2adce5df70": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "indicadores-coletivos-de-continuidade-dec-e-fec",
    "sha256": "a3929da9c9cb0f2ed1e217e6f8ebaa520ec6b89ad57ef750ca66dfcb3ead3d0d",
    "at": "2026-12-14T21:51:46+00:00"
   },
   "fd69e1dd-fd66-4269-b60c-cc0b7eb221b4": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "indicadores-coletivos-de-continuidade-dec-e-fec",
    "sha256": "b04c7f4579870443b70b2a3c016d88baad9d77d9c686ce079cd1d31daedfa80a",
    "at": "2026-12-14T21:29:53+00:00"
   },
   "3c780aca-38cf-406d-9d45-f07a9216eef2": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "indicadores-coletivos-de-continuidade-dec-e-fec",
    "sha256": "29a677a0b9a4205f62df5200264a9d33745210d74930ea7a8a9952e12e6b266c",
    "at": "2026-12-14T21:30:07+00:00"
   },
   "17fc99b7-e707-4ec4-9553-a43d7a41f7a6": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "indicadores-coletivos-de-continuidade-dec-e-fec",
    "sha256": "28c6a5f9a475227c9ab2ae5f177444590fa01fe6adf209db1126a5b9de08ad68",
    "at": "2026-12-15T00:37:01+00:00"
   },
   "b6755d51-f537-4e0f-8fd8-d2cead66178a": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "indicadores-de-conformidade-do-nivel-de-tensao-em-regime-permanente",
    "sha256": "00cde77965431432b8ea1a92b2825a3660bede6956394492a8dfb8907e728242",
    "at": "2026-12-14T21:49:14+00:00"
   },
   "476d0490-a225-4de7-89a8-bb7a189f0868": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "indicadores-de-conformidade-do-nivel-de-tensao-em-regime-permanente",
    "sha256": "e296ee1e56caf81e75eed7d5cf7d8bbfa91b549587b5d61305580eed4d8b959a",
    "at": "2026-12-14T21:49:53+00:00"
   },
   "33e71481-7f94-493e-8a35-8c23a928c842": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "indicadores-de-conformidade-do-nivel-de-tensao-em-regime-permanente",
    "sha256": "c974bc7e29b7693cc489c3345e5ababe69a75eace5696128d8589d9d811ae0ec",
    "at": "2026-12-15T00:28:18+00:00"
   },
   "153c0076-28cf-45ac-bf6e-e9ac29b25d21": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "indicadores-de-qualidade-do-atendimento-telefonico",
    "sha256": "2f929033a0fee509e00203f9d4996e83a6b4d6aa08a496ec1e7258f700ffea47",
    "at": "2026-12-14T21:30:08+00:00"
   },
   "7abd3a47-1e1a-4a33-933b-48d658a6f912": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "indice-aneel-de-satisfacao-do-consumidor-iasc",
    "sha256": "99f4c617c101bad8a205e3de0b4c184caca5679217b42549a6262bd2584c8162",
    "at": "2026-12-15T00:28:29+00:00"
   },
   "0bb73b5d-b2e1-417d-9873-6de6b2d397d1": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "indqual-inadimplencia",
    "sha256": "75584bf4f22c4c9c146f1bc5993b9d39fc56ff723e069e21dfe750d9737d4c31",
    "at": "2026-12-14T21:33:55+00:00"
   },
   "11f8d9bd-6d99-4d69-8edb-45c058da746f": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "indqual-inadimplencia",
    "sha256": "d5eff5ec8cd407454c616bbf9384638596fc4d40a3320fb35b8b1c1fd5cf9182",
    "at": "2026-12-15T00:28:30+00:00"
   },
   "3f841488-80a8-42f2-a6ca-e0c593b228de": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "indqual-municipio",
    "sha256": "5266ddad92c5ae6df164f76ac9e8061aed1e96f16da8da0f1e640d1691ca71a1",
    "at": "2026-12-14T21:33:55+00:00"
   },
   "246e926b-a686-42fc-b55f-32e4046834de": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "interrupcoes-de-energia-eletrica-nas-redes-de-distribuicao",
    "sha256": "7abb02349962302b003bac7051cd5a97aad103c958c53643733603bf0efb7a43",
    "at": "2026-12-14T21:01:52+00:00"
   },
   "8fcce0f2-4ea2-42ea-b7ac-00fd8feab03c": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "interrupcoes-de-energia-eletrica-nas-redes-de-distribuicao",
    "sha256": "e8323cb3cff4f0e4b40ec93f00de7b3be8894afcefdabd46ef98cd4f9e66a69d",
    "at": "2026-12-14T21:02:49+00:00"
   },
   "965d2abb-91fe-4fab-b463-8c84f2e02188": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "interrupcoes-de-energia-eletrica-nas-redes-de-distribuicao",
    "sha256": "f0c986a6d432cb116fa3b399876c64988a010c6525b0e74bf0baaf53a3077702",
    "at": "2026-12-14T21:03:20+00:00"
   },
   "58201617-8364-4e7f-975d-21f8b8c7436f": {
-   "layer": "L1 (previous round)",
+   "layer": "L1 (previous round) (previous round)",
    "dataset": "interrupcoes-de-energia-eletrica-nas-redes-de-distribuicao",
    "sha256": "a6b9e1a5d2a95857fb2f01628168ea1dd275c37a019b467a9851a2febde1970a",
    "at": "2026-12-21T13:25:26+00:00"
   },
   "42d778de-4a10-4b54-a00a-87c8ff35db6f": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "interrupcoes-de-energia-eletrica-nas-redes-de-distribuicao",
    "sha256": "94ea746fc121ea91e3a53971c2d14a9dc27fae5ca2eca0150cdb5b8c906c2b21",
    "at": "2026-12-14T21:09:35+00:00"
   },
   "7d081751-3f4c-4ede-96b5-1bf2e46b61ca": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "interrupcoes-de-energia-eletrica-nas-redes-de-distribuicao",
    "sha256": "4db0a4825589f4cbdb9e556fb0ed5101dcc01d3e9f4ce96b5efb09537cdb71e6",
    "at": "2026-12-14T21:10:04+00:00"
   },
   "cce72c2b-a4cb-4b98-818f-3ac56bbf2a78": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "interrupcoes-de-energia-eletrica-nas-redes-de-distribuicao",
    "sha256": "b0d11ecec1bc21c31103e917359b31bb7f56208a3d6b4ac0651574aa57da028c",
    "at": "2026-12-14T21:11:22+00:00"
   },
   "cc091bb8-b308-46b2-98ec-c2fd58e7194b": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "interrupcoes-de-energia-eletrica-nas-redes-de-distribuicao",
    "sha256": "93e6f0ec93bb0cc0d7eb96afbb088f0536f63dfd55cc129ce48b7f2bbd93e604",
    "at": "2026-12-14T21:12:16+00:00"
   },
   "1aa6ad85-05b8-4471-9ca4-316566214ba9": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "interrupcoes-de-energia-eletrica-nas-redes-de-distribuicao",
    "sha256": "47b1e6d9fdbd8e476b5b6466cfd007f7ccf67c7bb65b50aabf772b4e2af30924",
    "at": "2026-12-14T21:13:53+00:00"
   },
   "33a21bd6-4893-42fc-bc05-888154f7511e": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "interrupcoes-de-energia-eletrica-nas-redes-de-distribuicao",
    "sha256": "e256f8a671fc82ec67626fa768d6cd2c9bd4e4d7a2e04a24ff675d791333da6a",
    "at": "2026-12-14T21:14:36+00:00"
   },
   "75419902-c692-498b-a6ef-85f6d4beb5b2": {
-   "layer": "L1 (previous round)",
+   "layer": "L1 (previous round) (previous round)",
    "dataset": "liberacao-para-operacao-comercial-de-empreendimentos-de-geracao",
    "sha256": "26b39c6c0f9b2ed06ed42eca5931b55a5ef96fdcb6c8c84157c74b1bdfb86f79",
    "at": "2026-12-21T11:57:07+00:00"
   },
   "60b47530-6189-445f-acfa-882cb43bef8d": {
-   "layer": "L1 (previous round)",
+   "layer": "L1 (previous round) (previous round)",
    "dataset": "liberacao-para-operacao-comercial-de-empreendimentos-de-geracao",
    "sha256": "15e639d1a4033aad72781920f5c2b9628d886deca32abeca6f42e45e62532db6",
    "at": "2026-12-21T11:57:11+00:00"
   },
   "6c3e074c-d9ab-4840-8c6c-7993faa36ddb": {
-   "layer": "L1 (previous round)",
+   "layer": "L1 (previous round) (previous round)",
    "dataset": "manifestacoes-no-1o-e-2o-niveis-da-distribuidora",
    "sha256": "e7a7f924660ce35ad7ff9d92ce5690821e2834e00bb1912f86279632fcf9751d",
    "at": "2026-12-21T12:05:30+00:00"
   },
   "426f4fb2-6a89-452a-8236-cc48153ee607": {
-   "layer": "L1 (previous round)",
+   "layer": "L1 (previous round) (previous round)",
    "dataset": "manifestacoes-no-1o-e-2o-niveis-da-distribuidora",
    "sha256": "ded549b53b6c07c7280676b0b857705f064bc4dd3a95a2c99b59fa25b601988a",
    "at": "2026-12-21T12:05:44+00:00"
   },
   "4af32411-da8b-492c-ae15-8f615e35d2e2": {
-   "layer": "L1 (previous round)",
+   "layer": "L1 (previous round) (previous round)",
    "dataset": "manifestacoes-no-1o-e-2o-niveis-da-distribuidora",
    "sha256": "2866658f28276fb72eed5da87e33be39aa99db1a1e3a2f30d95c434df2f74cb1",
    "at": "2026-12-21T12:06:07+00:00"
   },
   "83839c4e-78f9-4f68-bcb7-51dcfcf05c9c": {
-   "layer": "L1 (previous round)",
+   "layer": "L1 (previous round) (previous round)",
    "dataset": "manifestacoes-no-1o-e-2o-niveis-da-distribuidora",
    "sha256": "d85a5b282587ce846ab8ab4a7e5a258fdeb5f21c76423b8568cfc31fcd1c9326",
    "at": "2026-12-21T12:08:30+00:00"
   },
   "8c42c510-6549-4285-817c-58738914be19": {
-   "layer": "L1 (previous round)",
+   "layer": "L1 (previous round) (previous round)",
    "dataset": "manifestacoes-no-1o-e-2o-niveis-da-distribuidora",
    "sha256": "712145222037050a01f94d3f6a80d822674da2a70fdb9dc2ec4c917cd678649d",
    "at": "2026-12-21T12:11:24+00:00"
   },
   "290433a8-a5f8-4117-a450-44d3e62ead22": {
-   "layer": "L1 (previous round)",
+   "layer": "L1 (previous round) (previous round)",
    "dataset": "manifestacoes-no-1o-e-2o-niveis-da-distribuidora",
    "sha256": "fc2e72e40c07114c11fbe134f9494891110d7d774fc5f521db3a59398fb7403c",
    "at": "2026-12-21T12:11:42+00:00"
   },
   "908f7282-7a43-41e9-8303-edcab69c2706": {
-   "layer": "L1 (previous round)",
+   "layer": "L1 (previous round) (previous round)",
    "dataset": "manifestacoes-no-1o-e-2o-niveis-da-distribuidora",
    "sha256": "5238c9342dedf2d0a47603befbdd3fc0f3e28665616ab50f32393a323d3c72e7",
    "at": "2026-12-21T12:12:31+00:00"
   },
   "0060645e-c42c-454d-af8c-f0c06b0988ab": {
-   "layer": "L1 (previous round)",
+   "layer": "L1 (previous round) (previous round)",
    "dataset": "manifestacoes-no-1o-e-2o-niveis-da-distribuidora",
    "sha256": "8da3e40c27d8defd2106ca37adf205337cf04a9b6fe3af05a99bd82e31384288",
    "at": "2026-12-21T12:13:23+00:00"
   },
   "a9ea21c7-1b2b-4c91-97b4-3d9732c77cec": {
-   "layer": "L1 (previous round)",
+   "layer": "L1 (previous round) (previous round)",
    "dataset": "manifestacoes-no-1o-e-2o-niveis-da-distribuidora",
    "sha256": "d110d1dba3712d0ac010a36b415296b6f14969b81bb4159bb64adc6af5e1b47c",
    "at": "2026-12-21T12:16:32+00:00"
   },
   "d0f619ef-1bbe-40d1-849c-35b47172df8e": {
-   "layer": "L1 (previous round)",
+   "layer": "L1 (previous round) (previous round)",
    "dataset": "manifestacoes-no-1o-e-2o-niveis-da-distribuidora",
    "sha256": "13fc0400624e65bad3f88b375c8d18fe92d39861e00d01509c48b2125ac38244",
    "at": "2026-12-21T12:17:12+00:00"
   },
   "845b550c-e454-4cac-a8e7-ab7f1732fa6d": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "ocorrencias-emergenciais-nas-redes-de-distribuicao",
    "sha256": "1cce152dabdee2e5ac419cbec61a920953a4f04890309a38479ce01d0bad7e73",
    "at": "2026-12-14T21:15:18+00:00"
   },
   "5a7f1a13-2ec1-406c-b542-3bcba96c8a9e": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "ocorrencias-emergenciais-nas-redes-de-distribuicao",
    "sha256": "65c22d100561fbda4338fcf74ac54530277f4b636fa5a7772ce3cb1d1e44c5f3",
    "at": "2026-12-14T21:17:01+00:00"
   },
   "770611ff-cec4-4b18-82e0-b06375a462f0": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "ocorrencias-emergenciais-nas-redes-de-distribuicao",
    "sha256": "77d73228855d372ae104c3d61365435b145d3c4e6b910451479e539c13b9d9d1",
    "at": "2026-12-14T21:18:05+00:00"
   },
   "f41804fe-b3c3-4f39-b777-c48c602affb1": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "ocorrencias-emergenciais-nas-redes-de-distribuicao",
    "sha256": "bf8cd50ca168770eb28b8871f3cd00e2abf29e8cd2eed865fd5d7aadce0547bd",
    "at": "2026-12-14T21:19:41+00:00"
   },
   "ca188f2f-2384-4690-af3a-048f44575c74": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "ocorrencias-emergenciais-nas-redes-de-distribuicao",
    "sha256": "ccd4fd0befd14e18c7f8840b1764ddec83610384eb19ecd237d39c98b023304f",
    "at": "2026-12-14T21:21:00+00:00"
   },
   "4ecf2f60-65de-4874-b293-330927720ccf": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "ocorrencias-emergenciais-nas-redes-de-distribuicao",
    "sha256": "1649b631a2ef1840117770da1c70e7626cc2e9702f7e45026c12287b598dd7d2",
    "at": "2026-12-14T21:22:31+00:00"
   },
   "4796181d-5156-4ce5-8729-43f4e71e2d45": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "ocorrencias-emergenciais-nas-redes-de-distribuicao",
    "sha256": "e5cf4ba0476510f140ade38632831806e2e48ceba0687feecc80bfbb73bab714",
    "at": "2026-12-14T21:24:31+00:00"
   },
   "d6024771-f068-414a-8476-656e5fb83aea": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "ocorrencias-emergenciais-nas-redes-de-distribuicao",
    "sha256": "050a33cc4675e8c07d44fc447e1297fc98823d833e0f1b4824783607b2e53b5f",
    "at": "2026-12-14T21:26:11+00:00"
   },
   "04e2d968-76a5-4433-91c2-c1d5d43147c0": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "ocorrencias-emergenciais-nas-redes-de-distribuicao",
    "sha256": "56341652ef5406ac0a3385632334eff0a0afea5147488769c0b6426a791b1872",
    "at": "2026-12-14T21:27:24+00:00"
   },
   "040c840a-b9fa-4c63-bd3c-f1a99640366b": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "ocorrencias-emergenciais-nas-redes-de-distribuicao",
    "sha256": "73da77360b6522309ce44f12d1cc56735724dc65e0b38af8db7c14afc1403b6c",
    "at": "2026-12-14T21:27:58+00:00"
   },
   "65fdd6a5-2073-4e97-99df-b5f750042add": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "ouvidoria-setorial-aneel",
    "sha256": "03310281e1fab5f5dd6bf852c79243fa5e416de9ede8172b86a4c8f49c1f47c1",
    "at": "2026-12-15T00:28:47+00:00"
   },
   "e5ee09c7-e7fc-43b7-ac1f-0e2d98db9fce": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "ouvidoria-setorial-aneel",
    "sha256": "0e577843281d96afed031811f1705348e7af38e9a5b995c20b6e7c7f7f7990ea",
    "at": "2026-12-15T00:28:59+00:00"
   },
   "4632bf42-3ae4-44df-92c8-1b6a18423948": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "ouvidoria-setorial-aneel",
    "sha256": "44e97bff6f71a496a2311385c8928c11f0e08a5cc9133edb8a883d1da5e97220",
    "at": "2026-12-15T00:29:07+00:00"
   },
   "289ed6b6-1650-4261-b8de-ef1f207bd589": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "ouvidoria-setorial-aneel",
    "sha256": "0544ff137c769ff39d37c43012e23f651fffd0d62257c9481ecc0ee21af3b4c2",
    "at": "2026-12-15T00:29:16+00:00"
   },
   "561a3eca-8c3b-4c8a-b11e-a31f7d6a1032": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "ouvidoria-setorial-aneel",
    "sha256": "aa9ca3e74f31eb0bc0d0dc7ddf532dde05c4caa7d6474b53f741b703861edf19",
    "at": "2026-12-15T00:29:26+00:00"
   },
   "a07c92fc-b60b-4589-b579-edefe2bf99ea": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "ouvidoria-setorial-aneel",
    "sha256": "7f87fad3eba70b845bac8992e445b0d7da25c153e130d15dc62527b8dd5133e8",
    "at": "2026-12-15T00:29:36+00:00"
   },
   "42419fa2-6720-4349-a91b-3ed65126aed2": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "ouvidoria-setorial-aneel",
    "sha256": "1ff6a21985a660c957f9aebeca6ad8a6d15a245b5cbecfb973c648a1667c0139",
    "at": "2026-12-15T00:29:47+00:00"
   },
   "43dbf8bf-5d91-417b-b977-d28cc4107f96": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "ouvidoria-setorial-aneel",
    "sha256": "6c1ed1ff1d07716f8cdce5ee192aa75f1c39cb236118e19f4dbfa066b2ff49c8",
    "at": "2026-12-15T00:29:57+00:00"
   },
   "927c458a-760c-470f-9967-f9f5e8809095": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "ouvidoria-setorial-aneel",
    "sha256": "0c2641ceb87ecd5f43031220a209df46ab178c093732a1619d2380e14a4bd754",
    "at": "2026-12-15T00:30:09+00:00"
   },
   "56d51b86-debe-4911-8d56-f2ebd9d444ff": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "ouvidoria-setorial-aneel",
    "sha256": "d8a4d2d91cf7ec155d07c42a3a9f40f4890c8564e8faa8f97a9fb4a838301f3a",
    "at": "2026-12-15T00:30:30+00:00"
   },
   "0b15d4cf-4d19-49e9-9ad8-8c81670182c7": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "ouvidoria-setorial-aneel",
    "sha256": "63fed67c920fb65a3245488d03182f0cb6c871ef9b1ac5f9edb3f6ec67404e68",
    "at": "2026-12-15T00:30:46+00:00"
   },
   "93d50388-a4dd-4c31-a9e6-065ade8078f3": {
-   "layer": "L1 (previous round)",
+   "layer": "L1 (previous round) (previous round)",
    "dataset": "ouvidoria-setorial-aneel",
    "sha256": "214fb73af838e5cef17b50633aeeea7b05c3217cbc1581fa1202949dbb5a035b",
    "at": "2026-12-21T12:00:00+00:00"
   },
   "1ee51181-9d1f-40f1-ae6e-61719d276b28": {
-   "layer": "L1 (previous round)",
+   "layer": "L1 (previous round) (previous round)",
    "dataset": "ouvidoria-setorial-aneel",
    "sha256": "bf24f9bf059c94bbc1e288330013f25b33806829cfd22ca5a70c977878e6d7b1",
    "at": "2026-12-21T12:00:22+00:00"
   },
   "43386a8b-4781-44ec-a082-fa7fdfe33186": {
-   "layer": "L1 (previous round)",
+   "layer": "L1 (previous round) (previous round)",
    "dataset": "pautas-e-atas-das-reunioes-publicas-da-diretoria",
    "sha256": "fd1daa1c0598743fea9b11a1291e15ea44f709ac7d03745f10fc0314a6b7dc3a",
    "at": "2026-12-21T12:03:53+00:00"
   },
   "30b8fbb7-4d7a-49d1-8985-97e9bb7d65e0": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "pdd",
    "sha256": "91d3350756f39cedd4702e0da9e11631db5463dfcdb1e9b021eed2b8c52086c8",
    "at": "2026-12-14T21:28:47+00:00"
   },
   "28686698-544b-48e2-af58-ad4f7616246c": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "projetos-de-eficiencia-energetica",
    "sha256": "609ba3df518e87fd2fd241311138b02ba06990a1b2beab383be64e17039f60a4",
    "at": "2026-12-14T20:54:53+00:00"
   },
   "252a83cf-9c79-43be-8814-1fdea94a64f9": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "projetos-de-eficiencia-energetica",
    "sha256": "14ea79675b7355df5db76dd60e89c3b8272ddd7e4183cf9a5568c55a82b11320",
    "at": "2026-12-14T20:55:10+00:00"
   },
   "e12d5430-f747-4fc7-b620-2460ed02cc17": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "projetos-de-eficiencia-energetica",
    "sha256": "e3cd8b5385c9b78c0ee8d02fe703d3b533820e34523ffdfd7ee68994dfa49af9",
    "at": "2026-12-14T20:55:13+00:00"
   },
   "3a7aee00-b6ee-4913-9670-f6b60f4a7bea": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "projetos-de-p-d-em-energia-eletrica",
    "sha256": "5decd03d8914aed499aab31eb79b675d2a6fdc750351133acf2ddb2b7a9762b5",
    "at": "2026-12-14T20:55:13+00:00"
   },
   "11473878-1059-44f8-abf0-677212ff247b": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "qualidade-do-atendimento-comercial",
    "sha256": "3be4d2e9d34b06e1c5e605164bc9e612189441c15e7ae6d9188d7f80fc25852f",
    "at": "2026-12-14T21:34:07+00:00"
   },
   "e3724332-7de8-4273-8f0d-b20ebb91bf7c": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "qualidade-do-atendimento-comercial",
    "sha256": "28c6a5f9a475227c9ab2ae5f177444590fa01fe6adf209db1126a5b9de08ad68",
    "at": "2026-12-15T00:37:02+00:00"
   },
   "4a615df8-4c25-48fa-bbea-873a36a79518": {
-   "layer": "L1 (previous round)",
+   "layer": "L1 (previous round) (previous round)",
    "dataset": "ralie-relatorio-de-acompanhamento-da-expansao-da-oferta-de-geracao-de-energia-eletrica",
    "sha256": "636c7739af1b5af91da3ca1cd46c2d9bc910ec52d51f403047022ccbab378d33",
    "at": "2026-12-21T11:57:15+00:00"
   },
   "6b476bbe-e269-4133-a808-5309860cffb6": {
-   "layer": "L1 (previous round)",
+   "layer": "L1 (previous round) (previous round)",
    "dataset": "ralie-relatorio-de-acompanhamento-da-expansao-da-oferta-de-geracao-de-energia-eletrica",
    "sha256": "f108412da156a73fc3c33a5d70bf9639c76e650457dcd5ab22224c0e1c340a08",
    "at": "2026-12-21T11:57:22+00:00"
   },
   "8a794ee4-3d41-4ce7-a80a-ae7702a16b7b": {
-   "layer": "L1 (previous round)",
+   "layer": "L1 (previous round) (previous round)",
    "dataset": "ralie-relatorio-de-acompanhamento-da-expansao-da-oferta-de-geracao-de-energia-eletrica",
    "sha256": "15f69dff6e295560cee7a85c0d14cfaed8f5e32bafa27cf4dcfdfa106fcfb684",
    "at": "2026-12-21T11:57:25+00:00"
   },
   "f08f3f8f-db6f-4c3b-9f4f-7179d099c255": {
-   "layer": "L1 (previous round)",
+   "layer": "L1 (previous round) (previous round)",
    "dataset": "ralie-relatorio-de-acompanhamento-da-expansao-da-oferta-de-geracao-de-energia-eletrica",
    "sha256": "e2e0b472ba9a3e8f8890b1d6e4616bbbda4016648547332f85266df0f915e000",
    "at": "2026-12-21T11:57:48+00:00"
   },
   "2e47d5a5-ec9c-4f9e-b58d-08fcf37461f4": {
-   "layer": "L1 (previous round)",
+   "layer": "L1 (previous round) (previous round)",
    "dataset": "ralie-relatorio-de-acompanhamento-da-expansao-da-oferta-de-geracao-de-energia-eletrica",
    "sha256": "97283847e992dc1be3f4e16eadf6f3c0d851f8a9bb45495c5709f85c5ac81142",
    "at": "2026-12-21T11:57:51+00:00"
   },
   "c8adddf9-bed6-4f25-989d-69e463fa0ade": {
-   "layer": "L1 (previous round)",
+   "layer": "L1 (previous round) (previous round)",
    "dataset": "ralie-relatorio-de-acompanhamento-da-expansao-da-oferta-de-geracao-de-energia-eletrica",
    "sha256": "f2f1e63f24091ee20abc900e10f7aa4383816554abcb16883296c9d0a5d508da",
    "at": "2026-12-21T11:57:55+00:00"
   },
   "b1bd71e7-d0ad-4214-9053-cbd58e9564a7": {
-   "layer": "L2",
+   "layer": "L2 (previous round)",
    "dataset": "relacao-de-empreendimentos-de-geracao-distribuida",
    "sha256": "02b85de2398dcfd1a398ab89103888754e06f69d446001a106ea6e329eab42b9",
    "at": "2026-12-23T11:41:40+00:00"
   },
   "5f903d78-25ae-4a3f-a2bd-9a93351c59fb": {
-   "layer": "L1 (previous round)",
+   "layer": "L1 (previous round) (previous round)",
    "dataset": "relacao-de-empreendimentos-de-geracao-distribuida",
    "sha256": "8a9dd844bbe1d75ac94a4d1ef6a5674586b995b30ed63fcaaaa8060446409383",
    "at": "2026-12-21T12:02:03+00:00"
   },
   "49fa9ca0-f609-4ae3-a6f7-b97bd0945a3a": {
-   "layer": "L1 (previous round)",
+   "layer": "L1 (previous round) (previous round)",
    "dataset": "relacao-de-empreendimentos-de-geracao-distribuida",
    "sha256": "7596c94951f55b520d0b0be710cb4731853a033d722ac694962cc1ab17179e6f",
    "at": "2026-12-21T12:24:14+00:00"
   },
   "c189442a-18f0-44eb-9c89-3b48147a4d65": {
-   "layer": "L1 (previous round)",
+   "layer": "L1 (previous round) (previous round)",
    "dataset": "relacao-de-empreendimentos-de-geracao-distribuida",
    "sha256": "21ea832d46bdfc2dc579b5bd6aad7d42bb6960b09bb071ad7345cc36906697d1",
    "at": "2026-12-21T12:02:10+00:00"
   },
   "bd1d3783-b389-49d8-a828-a56e193d0671": {
-   "layer": "L1 (previous round)",
+   "layer": "L1 (previous round) (previous round)",
    "dataset": "relacao-de-empreendimentos-de-geracao-distribuida",
    "sha256": "e6a5ea1e37893d17d8f033b84e0adf3182d2539a6b0b077b46bc72e1876ba17c",
    "at": "2026-12-21T12:02:24+00:00"
   },
   "a1328fc1-f06b-437d-8893-57ac2c8103df": {
-   "layer": "L2",
+   "layer": "L2 (previous round)",
    "dataset": "resultado-de-leiloes",
    "sha256": "cb60139208de004647954695230574eeab3f5a1dbd415555e7710ac81476fe14",
    "at": "2026-12-23T11:41:40+00:00"
   },
   "453cb742-8089-4c16-aaf2-42088b5553dc": {
-   "layer": "L2",
+   "layer": "L2 (previous round)",
    "dataset": "resultado-de-leiloes",
    "sha256": "46e23abcdf6cb16bb3cd5fec15ce48fc11ed04d752bf4b5cdc447445ba7af04d",
    "at": "2026-12-23T11:41:40+00:00"
   },
   "0ed659f8-eb6c-4fe9-8784-36df0e07c74a": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "reunioes-publicas-da-diretoria",
    "sha256": "973ed2fe8897017647d4248de8fce79332c7ac31c6622e465774a33e33888547",
    "at": "2026-12-14T20:55:14+00:00"
   },
   "349ca6b0-8e1b-4e1e-991d-b3d9edf6e368": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "samp",
    "sha256": "da9052164df7426723277fb639e6d9ef815a19475658dbde3c80867e9ccf1f7f",
    "at": "2026-12-15T00:31:09+00:00"
   },
   "620bd3ee-7ad4-4e23-ae64-251e22a58303": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "samp",
    "sha256": "b42a20e436dc2a26f7830f7736f4fc586c29d3694279bb0f1c2be56ac3a31ae1",
    "at": "2026-12-15T00:31:26+00:00"
   },
   "81fb84e5-2305-41b4-bc97-7673bc327796": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "samp",
    "sha256": "a935acb23cee84900ef4b423a149a65b53d91441a775a42e160f61ad30ca09e7",
    "at": "2026-12-15T00:31:58+00:00"
   },
   "28fa2d25-233d-4a96-9345-fdc13fa76d6c": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "samp",
    "sha256": "dcd41cf15d536b468282713f839d663db332406a4390361924ec37f915d77210",
    "at": "2026-12-15T00:32:14+00:00"
   },
   "a8ea4590-2202-4b50-a32d-74b1dc1280a7": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "samp",
    "sha256": "198fce79bd0b835c34dfcb9483e2243dbd634609591d23cf849b6951ca9e5036",
    "at": "2026-12-15T00:32:36+00:00"
   },
   "944c4215-96d1-4646-ac9b-8c8146168eca": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "samp",
    "sha256": "433ae04aa0c81af1597887af34903680f1583a7a0a2fa78da7061342950bf074",
    "at": "2026-12-15T00:32:57+00:00"
   },
   "0e414659-5840-4db3-8639-2ae678e15600": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "samp",
    "sha256": "e431a9937e1d5d350e9a43603de7aca5809ff4277278e0208570886d2d3d423c",
    "at": "2026-12-15T00:33:20+00:00"
   },
   "475a41c8-905d-46c6-8fc9-fe9a8a9c6868": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "samp",
    "sha256": "9fdbdbcb99c2cc309d14368317393fc183eb9d78cd0ea5552a113647e8d9e4fb",
    "at": "2026-12-15T00:33:36+00:00"
   },
   "9c25ad95-a433-482c-9847-4f7c5c2b3df0": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "samp",
    "sha256": "40f6fad49e99617f7cc6c31151950245b97d10506f600c46048185a2e295c231",
    "at": "2026-12-15T00:33:54+00:00"
   },
   "b2f4411d-90db-4455-91c7-ebe399ba93c5": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "samp",
    "sha256": "a2eb096cf1627f2416e13ebfc3abc3d5328f80c5a68020a4413f362858b615b6",
    "at": "2026-12-15T00:34:20+00:00"
   },
   "53fa913e-32bc-4765-b7c4-2c0544e33eb3": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "samp",
    "sha256": "7497a8b3a0593e6dfb80559f2389c04c9827dd3af2f1ac38f06cfd56830a1e4a",
    "at": "2026-12-15T00:34:41+00:00"
   },
   "b53ee5a1-26f0-47f3-8dea-ae6894d714ac": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "samp",
    "sha256": "569d7cadfdeedb721340d04d50376a8b3a036e090021a51b85642b7c2451733d",
    "at": "2026-12-15T00:34:58+00:00"
   },
   "1a35925f-8f7d-4074-973e-42dfbaa99636": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "samp",
    "sha256": "944220053488ef690d7d61c0ba175a737724948a6242f59ad3fe78bb91c2c977",
    "at": "2026-12-15T00:35:18+00:00"
   },
   "f5421c87-81c5-42e4-bbf0-33af4cc98800": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "samp",
    "sha256": "6790689f138e1a7f6eceecac0781c010baf7839b29b5c77c144f84c910d181e4",
    "at": "2026-12-15T00:35:38+00:00"
   },
   "4a84f3c8-9dc8-4448-bba8-cc2dfbc26ca2": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "samp",
    "sha256": "bde30e777e4d9f8e98432c204f5780f828d9d612e8a31e04d29a5906c1cddf7b",
    "at": "2026-12-15T00:35:58+00:00"
   },
   "6ab6596e-170d-42e8-af93-9de024ebe36b": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "samp",
    "sha256": "6b56078cae2438d89506b578de1e4441afea187fea2d6e27763459fd4e66dd98",
    "at": "2026-12-15T00:36:18+00:00"
   },
   "641003d6-4e87-4095-9416-ae5fbb5c94d3": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "samp",
    "sha256": "43d6a5c097b97df70423f604fab14017db18a406a2da539f0584e63900305404",
    "at": "2026-12-15T00:36:39+00:00"
   },
   "29f9fec9-34dd-454b-8f3c-6b4ca5b22f2c": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "samp",
    "sha256": "803ef6726c0bdb234c03e5c849028e2a4dca2c2643b030deb873250508072177",
    "at": "2026-12-15T00:37:01+00:00"
   },
   "84906f77-0bb4-4527-b9a0-cb6c2b525661": {
-   "layer": "L1 (previous round)",
+   "layer": "L1 (previous round) (previous round)",
    "dataset": "samp",
    "sha256": "3b11b13b30d8af48f6a5af84992f82a522983360dd8272c30c535d1aae921bd8",
    "at": "2026-12-21T11:39:24+00:00"
   },
   "7e097631-46ad-4051-8954-9ef8fb594fdc": {
-   "layer": "L1 (previous round)",
+   "layer": "L1 (previous round) (previous round)",
    "dataset": "samp",
    "sha256": "39ee4e9176506ad6b30e8c6e9d2725e08294f4100a7609452e7b4a910c644bf8",
    "at": "2026-12-21T11:41:36+00:00"
   },
   "b9ad890b-d500-4294-bd36-1108acc54832": {
-   "layer": "L1 (previous round)",
+   "layer": "L1 (previous round) (previous round)",
    "dataset": "samp",
    "sha256": "7b6ca276167302034b96358fa1bcb196edc995db7380d2cceafcd7c975ea114e",
    "at": "2026-12-21T11:43:04+00:00"
   },
   "ff80dd21-eade-4eb5-9ca8-d802c883940e": {
-   "layer": "L1 (previous round)",
+   "layer": "L1 (previous round) (previous round)",
    "dataset": "samp",
    "sha256": "f18af972d53dc4b494ebab70363496344e37d10bebab6f3652c58e5f755e0cbf",
    "at": "2026-12-21T11:45:28+00:00"
   },
   "6fac5605-5df0-469d-be08-04ee22934f60": {
-   "layer": "L1 (previous round)",
+   "layer": "L1 (previous round) (previous round)",
    "dataset": "samp",
    "sha256": "0ede3764417a536948b1320626699a0f96b1bea5a9f70fcca8e0645e72fcc267",
    "at": "2026-12-21T11:22:08+00:00"
   },
   "56f1c242-5017-4cef-a365-0a96fffb0f2b": {
-   "layer": "L1 (previous round)",
+   "layer": "L1 (previous round) (previous round)",
    "dataset": "samp",
    "sha256": "8684a6f9f30bed0e72033125f424517015479e8271786258066cc282c56c022d",
    "at": "2026-12-21T11:46:23+00:00"
   },
   "9f03a034-fb01-4daa-b6a6-e25a84d979ed": {
-   "layer": "L1 (previous round)",
+   "layer": "L1 (previous round) (previous round)",
    "dataset": "samp-balanco",
    "sha256": "002639cfa4a347b1318e0d0db95d4c0e2fe5bd12a57e193fcf1b922daa8da703",
    "at": "2026-12-21T11:43:42+00:00"
   },
   "87764789-84c3-4592-a845-cb2b317f6142": {
-   "layer": "L1 (previous round)",
+   "layer": "L1 (previous round) (previous round)",
    "dataset": "scs-sistema-de-controle-de-subvencoes-e-programas-sociais",
    "sha256": "5aba3bd719a646d62c3557935f07e287f6ec8d8fce143252e918796c8cb33bdc",
    "at": "2026-12-21T11:52:06+00:00"
   },
   "ebe17185-a400-4f7a-a680-87c7d67f43dc": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "seguranca-do-trabalho-e-das-instalacoes",
    "sha256": "d63ca000ed197da9933564f98490d88f622896d64db0036c136744982c49240e",
    "at": "2026-12-14T21:30:13+00:00"
   },
   "f5afe5c7-75b2-47e3-97d6-06b2bdd142dc": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "seguranca-do-trabalho-e-das-instalacoes",
    "sha256": "d22d027c11da878f82e7777c65dc6b4c6c99db015ce5270ed7a7eae230885880",
    "at": "2026-12-14T21:28:48+00:00"
   },
   "11ec447d-698d-4ab8-977f-b424d5deee6a": {
-   "layer": "L2",
+   "layer": "L2 (previous round)",
    "dataset": "siga-sistema-de-informacoes-de-geracao-da-aneel",
    "sha256": "13ca5deb86617ded0735ca74b9b39b8033a7fb4450e8586824e492e53efa7825",
    "at": "2026-12-23T11:41:40+00:00"
   },
   "2f65a1b0-19b8-4360-8238-b34ab4693d55": {
-   "layer": "L1 (previous round)",
+   "layer": "L1 (previous round) (previous round)",
    "dataset": "siga-sistema-de-informacoes-de-geracao-da-aneel",
    "sha256": "ea535661bca05d4be6965739004157e31e3934d53c0e468c361c95ecc1404ac6",
    "at": "2026-12-21T12:00:28+00:00"
   },
   "eca732ac-4f08-401f-b1cf-f9eff88a9b20": {
-   "layer": "L1 (previous round)",
+   "layer": "L1 (previous round) (previous round)",
    "dataset": "sigec-sistema-de-gestao-de-creditos",
    "sha256": "87248dea4453e6c17b40df03e5e2b88055363fb43b9d8988c33883b277383192",
    "at": "2026-12-21T12:00:32+00:00"
   },
   "0bf361e5-dc58-4380-95f0-b61a55ec3423": {
-   "layer": "L1 (previous round)",
+   "layer": "L1 (previous round) (previous round)",
    "dataset": "sigec-sistema-de-gestao-de-creditos",
    "sha256": "e052672062ecdf43ba35052ff1a98ddf82316306399cde08267a5a9ce94d4fb2",
    "at": "2026-12-21T12:01:07+00:00"
   },
   "a1366325-1071-4eeb-94bd-27915747b177": {
-   "layer": "L1 (previous round)",
+   "layer": "L1 (previous round) (previous round)",
    "dataset": "sistema-de-gestao-da-transmissao-siget",
    "sha256": "eae61deaa4ec78b3be0751d127512ef208e5db088f5ad9974aa01a8a0f262e5b",
    "at": "2026-12-21T12:23:23+00:00"
   },
   "caec5e88-c904-45e5-bde4-d7e96ef139b6": {
-   "layer": "L1 (previous round)",
+   "layer": "L1 (previous round) (previous round)",
    "dataset": "sistema-de-gestao-da-transmissao-siget",
    "sha256": "93da617928a83b6ee6c2315b32bfda3261e076019fcbf55b0fa33dda8216470c",
    "at": "2026-12-21T12:04:06+00:00"
   },
   "4343dcda-284a-4ede-b3b9-e809ea18385c": {
-   "layer": "L1 (previous round)",
+   "layer": "L1 (previous round) (previous round)",
    "dataset": "sistema-de-gestao-da-transmissao-siget",
    "sha256": "0d2ff5fbf3f534c5ab6015c0ad864be619f2918bbd819b29f80b39eab102010d",
    "at": "2026-12-21T12:04:12+00:00"
   },
   "89caca18-e9a8-484c-8772-c67b456d801a": {
-   "layer": "L1 (previous round)",
+   "layer": "L1 (previous round) (previous round)",
    "dataset": "sistema-de-gestao-da-transmissao-siget",
    "sha256": "e1febb9bebc2558d3fbcbb9e79607649ac989e6ee2c5a010229e68ffb399cf49",
    "at": "2026-12-21T12:04:19+00:00"
   },
   "7c4e7f67-b674-4223-89c5-83c95cea1450": {
-   "layer": "L1 (previous round)",
+   "layer": "L1 (previous round) (previous round)",
    "dataset": "sistema-de-gestao-da-transmissao-siget",
    "sha256": "97eef84b5ef85074f8dc73fec18977c1d04e0e2c0277a631d994926781c0bc64",
    "at": "2026-12-21T12:04:25+00:00"
   },
   "59ab6779-505e-4aa9-8641-3e07aca25699": {
-   "layer": "L1 (previous round)",
+   "layer": "L1 (previous round) (previous round)",
    "dataset": "sistema-de-gestao-da-transmissao-siget",
    "sha256": "2963c108f5a8d129afb91673ee5d247602d5aabd4c3a67207242427cd548fef6",
    "at": "2026-12-21T12:04:35+00:00"
   },
   "60e111c3-6ee1-412e-abe3-bc15af897537": {
-   "layer": "L1 (previous round)",
+   "layer": "L1 (previous round) (previous round)",
    "dataset": "sistema-de-gestao-da-transmissao-siget",
    "sha256": "e201477ecba156eda9a019cd9ae2e89593664d1804e5a16338ce090cc67e7e38",
    "at": "2026-12-21T12:04:45+00:00"
   },
   "1c345514-893d-44a1-8e7e-a9362137c356": {
-   "layer": "L1 (previous round)",
+   "layer": "L1 (previous round) (previous round)",
    "dataset": "sistema-de-gestao-da-transmissao-siget",
    "sha256": "475e4cf3f18c5056456a9509c96552f34e89f12b9f7e16e450044539c8b4b8b7",
    "at": "2026-12-21T12:04:54+00:00"
   },
   "1d342bc9-4cbd-4c07-9cd4-02f6927175b9": {
-   "layer": "L1 (previous round)",
+   "layer": "L1 (previous round) (previous round)",
    "dataset": "sistema-de-gestao-da-transmissao-siget",
    "sha256": "79cf655fa78679c38f7b74a188406de3f5af55b26adc935c9093e05f0b829598",
    "at": "2026-12-21T12:05:05+00:00"
   },
   "1effe1be-c6ff-4ffb-93b6-ed74228edea1": {
-   "layer": "L1 (previous round)",
+   "layer": "L1 (previous round) (previous round)",
    "dataset": "sistema-de-gestao-da-transmissao-siget",
    "sha256": "237bcc969cc0bcc48eec4594dd7996db0541e8082a0c60b6edea6cde42e4fb5c",
    "at": "2026-12-21T12:05:11+00:00"
   },
   "e5c1141e-c08c-46a5-bb55-68d66152033a": {
-   "layer": "L1 (previous round)",
+   "layer": "L1 (previous round) (previous round)",
    "dataset": "sistema-de-gestao-da-transmissao-siget",
    "sha256": "22af3cab28aae9fe3f1e105fad004dba34b70a3427aabf7335fe6cb89f34e168",
    "at": "2026-12-21T12:05:16+00:00"
   },
   "4a6c2449-c073-4a4a-b639-4e5359a102bf": {
-   "layer": "L1 (previous round)",
+   "layer": "L1 (previous round) (previous round)",
    "dataset": "sistema-de-gestao-da-transmissao-siget",
    "sha256": "cc13ede62284d452acaffbfac88400a08b88cc8a3350b92dd83bcc31dea132aa",
    "at": "2026-12-21T12:05:22+00:00"
   },
   "5e4e4916-fd70-44c7-a0eb-92bfb4efad6b": {
-   "layer": "L1 (previous round)",
+   "layer": "L1 (previous round) (previous round)",
    "dataset": "sistema-de-gestao-da-transmissao-siget",
    "sha256": "b7c189d4d2142f22e77dcbfa2cf30c79b0f6fbf39e17c4fb85e863f6790ee879",
    "at": "2026-12-21T12:21:23+00:00"
   },
   "ce4a2151-9348-42cd-afa7-ff1144387d08": {
-   "layer": "L1 (previous round)",
+   "layer": "L1 (previous round) (previous round)",
    "dataset": "sistema-de-gestao-da-transmissao-siget",
    "sha256": "c05eb3ad519277810e0bd64302b4405536fd6c879bcb263d29d2f473ac169f41",
    "at": "2026-12-21T12:21:26+00:00"
   },
   "f6e911b4-1db8-434a-88aa-6580681773b8": {
-   "layer": "L1 (previous round)",
+   "layer": "L1 (previous round) (previous round)",
    "dataset": "sistema-de-gestao-da-transmissao-siget",
    "sha256": "79852d1a88faa5c9bafdaaccd8b400b6d04ebd8d5c2d668dc93d3e92724bd86b",
    "at": "2026-12-21T12:21:30+00:00"
   },
   "d381c304-8483-4974-8055-2dc08c740ddb": {
-   "layer": "L1 (previous round)",
+   "layer": "L1 (previous round) (previous round)",
    "dataset": "sistema-de-gestao-da-transmissao-siget",
    "sha256": "afca9e893edcc4332c6426a8f683ef5b6f9fc2f1b9b92c4b5555edad8dfbbe92",
    "at": "2026-12-21T12:21:33+00:00"
   },
   "d7ba6cc7-b5dc-4acd-b38a-e9968cc0a649": {
-   "layer": "L1 (previous round)",
+   "layer": "L1 (previous round) (previous round)",
    "dataset": "sistema-de-gestao-da-transmissao-siget",
    "sha256": "7eca943510ccbfc5de21d88c495f53eaf891592d95452cbfdd24cbd79fa6bdd9",
    "at": "2026-12-21T12:21:37+00:00"
   },
   "4a025d46-5e5e-4bb9-a63a-4f2ac90628d5": {
-   "layer": "L1 (previous round)",
+   "layer": "L1 (previous round) (previous round)",
    "dataset": "sistema-de-gestao-da-transmissao-siget",
    "sha256": "dc37e9f7bcc71ad2131dd647a1607c5d51ef2a73719858f11044dda38f2ff96d",
    "at": "2026-12-21T12:03:09+00:00"
   },
   "bed05cd1-636e-4a94-839c-0a08c0a7a9db": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "slc-sistema-de-licitacoes-e-contratos",
    "sha256": "ec880f0d94e806a7c7428ead1b5099d60183da92d1042c17c6849cd7b32c472f",
    "at": "2026-12-14T20:55:18+00:00"
   },
   "325c828c-1cde-485e-9571-a412fa64f768": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "subsidios-tarifarios",
    "sha256": "bc05f0d6ed571c16fb6ddf73c9208c1cacd55109e97203baaf8fc1bc323bc3ce",
    "at": "2026-12-14T20:55:46+00:00"
   },
   "fcf2906c-7c32-4b9b-a637-054e7a5234f4": {
-   "layer": "L1 (previous round)",
+   "layer": "L1 (previous round) (previous round)",
    "dataset": "tarifas-distribuidoras-energia-eletrica",
    "sha256": "65ae79375ffd079ac908dca9b5f3017e86fea05bd1aea7e2632b19bf432d6184",
    "at": "2026-12-21T12:21:55+00:00"
   },
   "186f7895-2d71-4c68-93c9-57de0e5c5498": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "termo-de-intimacao-ti",
    "sha256": "62e43e1192d003a8a06a2c976726b71f3bfb0719b828ad8d49c4158e388044fd",
    "at": "2026-12-14T20:55:47+00:00"
   },
   "3aec3f42-5004-44e1-8b9c-4562084196f6": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "termo-de-notificacao",
    "sha256": "b0bf06d44087bf5871015fd97ca1aaa76b0b4c3dea786cdf9040707f6d1b5bc9",
    "at": "2026-12-14T20:55:47+00:00"
   },
   "84ba04eb-0a82-423c-9aac-aab4ce8102a3": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "termos-de-intimacao-das-penas-dos-editais-tipe",
    "sha256": "74f38df2c73281cbe9f755c8d954d0461432e510bd7cdf4ff23e9c64ea345f09",
    "at": "2026-12-14T20:55:48+00:00"
   },
   "9914bb13-27a9-45c0-8d31-ae2473fbecc4": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "termos-de-intimacao-das-penas-dos-editais-tipe",
    "sha256": "c039caadaa90506d6f353458373f65d62ffea1323c9c85d5ee558516bc914335",
    "at": "2026-12-14T20:55:48+00:00"
   },
   "0e3cb385-65d2-4b9e-ae50-f1e217e4e3bf": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "termos-de-intimacao-das-penas-dos-editais-tipe",
    "sha256": "1df566fe38b77dd54c2d0461e88d30108245812ca35052d1c102861bb51f1070",
    "at": "2026-12-14T20:55:49+00:00"
   },
   "d4549533-b969-43fa-a1d4-7b75d7868a03": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "termos-de-intimacao-das-penas-dos-editais-tipe",
    "sha256": "3e8ddf7bcc7cd2e869caf17983b68b71d164af3b2ec1463a1eaebf33f6e61f18",
    "at": "2026-12-14T20:55:50+00:00"
   },
   "18c5fcae-1b7f-40a4-b092-d47344d4d195": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "termos-de-intimacao-das-penas-dos-editais-tipe",
    "sha256": "026b197822e0ad45d3598816b1a98a5c8b02b17b6e8edafca2b514267af263d4",
    "at": "2026-12-14T20:55:51+00:00"
   },
   "3ff1ab0a-0d0c-4fc6-b52e-050ee6ea19bd": {
-   "layer": "L1 (previous round)",
+   "layer": "L1 (previous round) (previous round)",
    "dataset": "tfsee",
    "sha256": "833143d44d0c727433031efc7dad92a52b5a64dd83442ef37fd0aafa09d9db93",
    "at": "2026-12-21T12:22:10+00:00"
   },
   "0803a420-10ba-473a-941c-e2b569e3ad2b": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "usinas-termeletricas-por-tipo",
    "sha256": "4bfa5161a3e6e28762f7ee78cf56b956a6827e96350059ba900ebc5b5aaab4be",
    "at": "2026-12-15T00:37:01+00:00"
