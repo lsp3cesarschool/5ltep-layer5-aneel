@@ -1,0 +1,706 @@
+{
+ "dataset": {
+  "name": "relacao-de-empreendimentos-de-geracao-distribuida",
+  "title": "Relação de empreendimentos de Mini e Micro Geração Distribuída",
+  "id": "5e0fafd2-21b9-4d5b-b622-40438d40aba2",
+  "resources": 12,
+  "last_change": "2026-12-27T05:29:15+00:00",
+  "last_type": "NOT_FINGERPRINTED",
+  "entity": "https://dadosabertos.aneel.gov.br/dataset/5e0fafd2-21b9-4d5b-b622-40438d40aba2#561a1e632bfb",
+  "portal_page": "https://dadosabertos.aneel.gov.br/dataset/relacao-de-empreendimentos-de-geracao-distribuida"
+ },
+ "qs": {
+  "kind": "partial",
+  "factor": 1.0,
+  "coverage": 0.5,
+  "valid_layers": [
+   "L2",
+   "L4"
+  ],
+  "integrity": [],
+  "low": 0.5,
+  "high": 1.0,
+  "band": "undetermined",
+  "eligible": false,
+  "missing_layers": [
+   "L1",
+   "L3"
+  ]
+ },
+ "layers": {
+  "L1": {
+   "status": "missing",
+   "reason": "l1_nothing_verifiable",
+   "rate": null,
+   "evaluated_at": "2026-12-21T12:24:14+00:00",
+   "current": null,
+   "facts": {
+    "level": 1,
+    "tables": 5,
+    "verifiable": 0,
+    "conformant": 0
+   },
+   "signals": []
+  },
+  "L2": {
+   "status": "valid",
+   "reason": null,
+   "rate": 1.0,
+   "evaluated_at": "2026-12-23T11:43:04+00:00",
+   "current": false,
+   "facts": {
+    "rules": [
+     "microgeneration-above-75-kw",
+     "minigeneration-outside-range",
+     "municipality-state"
+    ],
+    "checks": 9853536,
+    "signals": 0,
+    "not_evaluated": []
+   },
+   "signals": []
+  },
+  "L3": {
+   "status": "missing",
+   "reason": "not_reached",
+   "rate": null,
+   "evaluated_at": null,
+   "current": null,
+   "facts": {},
+   "signals": []
+  },
+  "L4": {
+   "status": "valid",
+   "reason": null,
+   "rate": 1.0,
+   "evaluated_at": "2026-12-27T05:29:15+00:00",
+   "current": true,
+   "facts": {
+    "observations": 43,
+    "critical_in_window": 0,
+    "entity": "https://dadosabertos.aneel.gov.br/dataset/5e0fafd2-21b9-4d5b-b622-40438d40aba2#561a1e632bfb"
+   },
+   "signals": [
+    {
+     "key": "L4:cross_check:relacao-de-empreendimentos-de-geracao-distribuida",
+     "count": 1,
+     "en": "unreconciled divergence in the independent cross-check",
+     "pt": "divergência não reconciliada no cross-check independente"
+    }
+   ]
+  }
+ },
+ "findings": [
+  {
+   "layer": "L4",
+   "kind": "signal",
+   "key": "L4:cross_check:relacao-de-empreendimentos-de-geracao-distribuida",
+   "count": 1,
+   "when": null,
+   "en": "unreconciled divergence in the independent cross-check",
+   "pt": "divergência não reconciliada no cross-check independente"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-12-23T13:34:21+00:00",
+   "count": 6,
+   "en": "CONTENT_MOD in 6 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 6 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-12-23T05:48:57+00:00",
+   "count": 3,
+   "en": "CONTENT_MOD in 3 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 3 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-12-21T14:54:54+00:00",
+   "count": 6,
+   "en": "CONTENT_MOD in 6 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 6 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-12-19T11:52:14+00:00",
+   "count": 7,
+   "en": "CONTENT_MOD in 7 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 7 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-12-18T12:29:36+00:00",
+   "count": 7,
+   "en": "CONTENT_MOD in 7 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 7 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-12-17T12:50:21+00:00",
+   "count": 6,
+   "en": "CONTENT_MOD in 6 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 6 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-12-16T17:01:20+00:00",
+   "count": 6,
+   "en": "CONTENT_MOD in 6 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 6 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-12-16T05:51:33+00:00",
+   "count": 9,
+   "en": "CONTENT_MOD in 9 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 9 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-12-15T09:58:26+00:00",
+   "count": 16,
+   "en": "CONTENT_MOD in 16 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 16 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-12-14T07:41:05+00:00",
+   "count": 4,
+   "en": "CONTENT_MOD in 4 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 4 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-12-13T13:10:22+00:00",
+   "count": 7,
+   "en": "CONTENT_MOD in 7 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 7 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-12-12T05:44:06+00:00",
+   "count": 12,
+   "en": "CONTENT_MOD in 12 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 12 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-12-10T14:16:19+00:00",
+   "count": 9,
+   "en": "CONTENT_MOD in 9 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 9 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-12-09T20:36:35+00:00",
+   "count": 8,
+   "en": "CONTENT_MOD in 8 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 8 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-12-09T03:36:03+00:00",
+   "count": 7,
+   "en": "CONTENT_MOD in 7 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 7 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-12-08T01:49:16+00:00",
+   "count": 51,
+   "en": "CONTENT_MOD in 51 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 51 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-11-10T14:45:18+00:00",
+   "count": 7,
+   "en": "CONTENT_MOD in 7 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 7 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-11-08T13:13:17+00:00",
+   "count": 7,
+   "en": "CONTENT_MOD in 7 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 7 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-11-07T12:51:21+00:00",
+   "count": 7,
+   "en": "CONTENT_MOD in 7 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 7 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-11-07T05:47:42+00:00",
+   "count": 3,
+   "en": "CONTENT_MOD in 3 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 3 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-11-06T19:16:11+00:00",
+   "count": 6,
+   "en": "CONTENT_MOD in 6 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 6 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-11-05T19:51:26+00:00",
+   "count": 10,
+   "en": "CONTENT_MOD in 10 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 10 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-11-03T23:13:44+00:00",
+   "count": 9,
+   "en": "CONTENT_MOD in 9 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 9 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-11-01T21:56:45+00:00",
+   "count": 5,
+   "en": "CONTENT_MOD in 5 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 5 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-10-31T12:11:14+00:00",
+   "count": 7,
+   "en": "CONTENT_MOD in 7 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 7 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-10-10T12:21:38+00:00",
+   "count": 6,
+   "en": "CONTENT_MOD in 6 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 6 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-10-08T13:17:54+00:00",
+   "count": 6,
+   "en": "CONTENT_MOD in 6 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 6 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-10-08T05:51:26+00:00",
+   "count": 4,
+   "en": "CONTENT_MOD in 4 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 4 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-10-03T11:33:04+00:00",
+   "count": 6,
+   "en": "CONTENT_MOD in 6 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 6 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+  }
+ ],
+ "outcomes": {
+  "open": [
+   {
+    "key": "L4:cross_check:relacao-de-empreendimentos-de-geracao-distribuida",
+    "layer": "L4",
+    "first_reported": "2026-12-27T11:44:23+00:00",
+    "count": 1,
+    "evaluated_at": "2026-12-27T05:29:15+00:00",
+    "status": "reported",
+    "en": "unreconciled divergence in the independent cross-check",
+    "pt": "divergência não reconciliada no cross-check independente",
+    "digests": {
+     "b1bd71e7-d0ad-4214-9053-cbd58e9564a7": "02b85de2398dcfd1a398ab89103888754e06f69d446001a106ea6e329eab42b9",
+     "5f903d78-25ae-4a3f-a2bd-9a93351c59fb": "8a9dd844bbe1d75ac94a4d1ef6a5674586b995b30ed63fcaaaa8060446409383",
+     "49fa9ca0-f609-4ae3-a6f7-b97bd0945a3a": "7596c94951f55b520d0b0be710cb4731853a033d722ac694962cc1ab17179e6f",
+     "c189442a-18f0-44eb-9c89-3b48147a4d65": "21ea832d46bdfc2dc579b5bd6aad7d42bb6960b09bb071ad7345cc36906697d1",
+     "bd1d3783-b389-49d8-a828-a56e193d0671": "e6a5ea1e37893d17d8f033b84e0adf3182d2539a6b0b077b46bc72e1876ba17c"
+    }
+   }
+  ],
+  "closed": [
+   {
+    "layer": "L4",
+    "first_reported": "2026-10-31T10:53:23+00:00",
+    "count": 1,
+    "evaluated_at": "2026-10-31T05:22:30+00:00",
+    "status": "remediated_observed",
+    "en": "unreconciled divergence in the independent cross-check",
+    "pt": "divergência não reconciliada no cross-check independente",
+    "digests": {
+     "b1bd71e7-d0ad-4214-9053-cbd58e9564a7": "12e80101ea00c5e52e61d9bc3811fbf29d7a3dbc9a23eca0a0bfa0baea71fe21",
+     "5f903d78-25ae-4a3f-a2bd-9a93351c59fb": "5a16c6521b66c538ae9e58a028afb9f4d4d8e5c0c17c706063eb287db2b82229",
+     "49fa9ca0-f609-4ae3-a6f7-b97bd0945a3a": "02626d088cb7e0394f4126a531ddb8113c3c00d27a66f11a9ac9e9439049e5bd",
+     "c189442a-18f0-44eb-9c89-3b48147a4d65": "91d77f8ed2c8fd32a99bb340082583bb965e2676542cc9915cb3fb5f65c33a95",
+     "bd1d3783-b389-49d8-a828-a56e193d0671": "7ab98fe4c7f35a002a5a346178c494fdda8a562a9858482d17c98f6c1c5a0ee9"
+    },
+    "first_change_seen": "2026-11-01T11:48:05+00:00",
+    "key": "L4:cross_check:relacao-de-empreendimentos-de-geracao-distribuida",
+    "dataset": "relacao-de-empreendimentos-de-geracao-distribuida",
+    "outcome": "remediated_observed",
+    "at": "2026-11-02T13:27:09+00:00"
+   },
+   {
+    "layer": "L4",
+    "first_reported": "2026-11-03T12:44:34+00:00",
+    "count": 1,
+    "evaluated_at": "2026-11-02T15:34:44+00:00",
+    "status": "remediated_observed",
+    "en": "unreconciled divergence in the independent cross-check",
+    "pt": "divergência não reconciliada no cross-check independente",
+    "digests": {
+     "b1bd71e7-d0ad-4214-9053-cbd58e9564a7": "bbe0f3b0f8ca62e0aefe25b64cc0f2dcd3d87b1ba0f94d559dce1a5b42962919",
+     "5f903d78-25ae-4a3f-a2bd-9a93351c59fb": "fd023cef9807ced64726d1a59c3939344adb4e6dc1a8356ba6effe19c68aa152",
+     "49fa9ca0-f609-4ae3-a6f7-b97bd0945a3a": "02626d088cb7e0394f4126a531ddb8113c3c00d27a66f11a9ac9e9439049e5bd",
+     "c189442a-18f0-44eb-9c89-3b48147a4d65": "ed69257dd4edb06cf4257c9668e00d57596eaab092e31a85a649789144b4c798",
+     "bd1d3783-b389-49d8-a828-a56e193d0671": "38719645dfad1108cdbeab37d863f501c880b9bc3add6d92f11adf4908aa2edf"
+    },
+    "first_change_seen": "2026-11-04T12:57:07+00:00",
+    "key": "L4:cross_check:relacao-de-empreendimentos-de-geracao-distribuida",
+    "dataset": "relacao-de-empreendimentos-de-geracao-distribuida",
+    "outcome": "remediated_observed",
+    "at": "2026-11-05T13:08:19+00:00"
+   },
+   {
+    "layer": "L4",
+    "first_reported": "2026-11-06T12:54:07+00:00",
+    "count": 1,
+    "evaluated_at": "2026-11-06T06:23:58+00:00",
+    "status": "remediated_observed",
+    "en": "unreconciled divergence in the independent cross-check",
+    "pt": "divergência não reconciliada no cross-check independente",
+    "digests": {
+     "b1bd71e7-d0ad-4214-9053-cbd58e9564a7": "bbe0f3b0f8ca62e0aefe25b64cc0f2dcd3d87b1ba0f94d559dce1a5b42962919",
+     "5f903d78-25ae-4a3f-a2bd-9a93351c59fb": "fd023cef9807ced64726d1a59c3939344adb4e6dc1a8356ba6effe19c68aa152",
+     "49fa9ca0-f609-4ae3-a6f7-b97bd0945a3a": "02626d088cb7e0394f4126a531ddb8113c3c00d27a66f11a9ac9e9439049e5bd",
+     "c189442a-18f0-44eb-9c89-3b48147a4d65": "ed69257dd4edb06cf4257c9668e00d57596eaab092e31a85a649789144b4c798",
+     "bd1d3783-b389-49d8-a828-a56e193d0671": "38719645dfad1108cdbeab37d863f501c880b9bc3add6d92f11adf4908aa2edf"
+    },
+    "first_change_seen": "2026-11-07T11:41:30+00:00",
+    "key": "L4:cross_check:relacao-de-empreendimentos-de-geracao-distribuida",
+    "dataset": "relacao-de-empreendimentos-de-geracao-distribuida",
+    "outcome": "remediated_observed",
+    "at": "2026-11-09T13:50:17+00:00"
+   },
+   {
+    "layer": "L4",
+    "first_reported": "2026-11-10T12:09:33+00:00",
+    "count": 1,
+    "evaluated_at": "2026-11-10T01:26:17+00:00",
+    "status": "remediated_observed",
+    "en": "unreconciled divergence in the independent cross-check",
+    "pt": "divergência não reconciliada no cross-check independente",
+    "digests": {
+     "b1bd71e7-d0ad-4214-9053-cbd58e9564a7": "4d8d7c0871582542f35108bcd1f39282d6c944e20b46da61dee940ec047485ba",
+     "5f903d78-25ae-4a3f-a2bd-9a93351c59fb": "e8a0c51d3f399b2e295c0d50390fc100bced70dce0dadbfc8adf2f9acc0871ba",
+     "49fa9ca0-f609-4ae3-a6f7-b97bd0945a3a": "02626d088cb7e0394f4126a531ddb8113c3c00d27a66f11a9ac9e9439049e5bd",
+     "c189442a-18f0-44eb-9c89-3b48147a4d65": "7b000078ea47b763fae735efd1c4395fabfac987b783b80d967b1fd84590f699",
+     "bd1d3783-b389-49d8-a828-a56e193d0671": "d858c475b115e530d958e8fb03ecdb6ce25f7c8a20e39409a68d34296327c13d"
+    },
+    "first_change_seen": "2026-11-11T12:40:22+00:00",
+    "key": "L4:cross_check:relacao-de-empreendimentos-de-geracao-distribuida",
+    "dataset": "relacao-de-empreendimentos-de-geracao-distribuida",
+    "outcome": "remediated_observed",
+    "at": "2026-11-11T12:40:22+00:00"
+   },
+   {
+    "layer": "L4",
+    "first_reported": "2026-12-08T16:36:45+00:00",
+    "count": 1,
+    "evaluated_at": "2026-12-08T01:49:16+00:00",
+    "status": "remediated_observed",
+    "en": "unreconciled divergence in the independent cross-check",
+    "pt": "divergência não reconciliada no cross-check independente",
+    "digests": {
+     "b1bd71e7-d0ad-4214-9053-cbd58e9564a7": "eed5987b07e43ccbf204c76110a41329cd8388e430f302f9318b28585d217ead",
+     "5f903d78-25ae-4a3f-a2bd-9a93351c59fb": "e8a0c51d3f399b2e295c0d50390fc100bced70dce0dadbfc8adf2f9acc0871ba",
+     "49fa9ca0-f609-4ae3-a6f7-b97bd0945a3a": "02626d088cb7e0394f4126a531ddb8113c3c00d27a66f11a9ac9e9439049e5bd",
+     "c189442a-18f0-44eb-9c89-3b48147a4d65": "7b000078ea47b763fae735efd1c4395fabfac987b783b80d967b1fd84590f699",
+     "bd1d3783-b389-49d8-a828-a56e193d0671": "d858c475b115e530d958e8fb03ecdb6ce25f7c8a20e39409a68d34296327c13d"
+    },
+    "first_change_seen": "2026-12-09T18:52:48+00:00",
+    "key": "L4:cross_check:relacao-de-empreendimentos-de-geracao-distribuida",
+    "dataset": "relacao-de-empreendimentos-de-geracao-distribuida",
+    "outcome": "remediated_observed",
+    "at": "2026-12-10T20:47:45+00:00"
+   },
+   {
+    "layer": "L4",
+    "first_reported": "2026-12-11T21:54:14+00:00",
+    "count": 1,
+    "evaluated_at": "2026-12-11T09:06:30+00:00",
+    "status": "remediated_observed",
+    "en": "unreconciled divergence in the independent cross-check",
+    "pt": "divergência não reconciliada no cross-check independente",
+    "digests": {
+     "b1bd71e7-d0ad-4214-9053-cbd58e9564a7": "61895086db5fc998f45022d8cd518b4f4b5437f1a56a874f07f9f237f4056793",
+     "5f903d78-25ae-4a3f-a2bd-9a93351c59fb": "e8a0c51d3f399b2e295c0d50390fc100bced70dce0dadbfc8adf2f9acc0871ba",
+     "49fa9ca0-f609-4ae3-a6f7-b97bd0945a3a": "02626d088cb7e0394f4126a531ddb8113c3c00d27a66f11a9ac9e9439049e5bd",
+     "c189442a-18f0-44eb-9c89-3b48147a4d65": "7b000078ea47b763fae735efd1c4395fabfac987b783b80d967b1fd84590f699",
+     "bd1d3783-b389-49d8-a828-a56e193d0671": "d858c475b115e530d958e8fb03ecdb6ce25f7c8a20e39409a68d34296327c13d"
+    },
+    "first_change_seen": "2026-12-12T20:40:43+00:00",
+    "key": "L4:cross_check:relacao-de-empreendimentos-de-geracao-distribuida",
+    "dataset": "relacao-de-empreendimentos-de-geracao-distribuida",
+    "outcome": "remediated_observed",
+    "at": "2026-12-12T20:40:43+00:00"
+   },
+   {
+    "layer": "L4",
+    "first_reported": "2026-12-14T22:24:57+00:00",
+    "count": 1,
+    "evaluated_at": "2026-12-14T07:41:05+00:00",
+    "status": "remediated_observed",
+    "en": "unreconciled divergence in the independent cross-check",
+    "pt": "divergência não reconciliada no cross-check independente",
+    "digests": {
+     "b1bd71e7-d0ad-4214-9053-cbd58e9564a7": "61895086db5fc998f45022d8cd518b4f4b5437f1a56a874f07f9f237f4056793",
+     "5f903d78-25ae-4a3f-a2bd-9a93351c59fb": "e8a0c51d3f399b2e295c0d50390fc100bced70dce0dadbfc8adf2f9acc0871ba",
+     "49fa9ca0-f609-4ae3-a6f7-b97bd0945a3a": "02626d088cb7e0394f4126a531ddb8113c3c00d27a66f11a9ac9e9439049e5bd",
+     "c189442a-18f0-44eb-9c89-3b48147a4d65": "7b000078ea47b763fae735efd1c4395fabfac987b783b80d967b1fd84590f699",
+     "bd1d3783-b389-49d8-a828-a56e193d0671": "d858c475b115e530d958e8fb03ecdb6ce25f7c8a20e39409a68d34296327c13d"
+    },
+    "first_change_seen": "2026-12-16T01:04:49+00:00",
+    "key": "L4:cross_check:relacao-de-empreendimentos-de-geracao-distribuida",
+    "dataset": "relacao-de-empreendimentos-de-geracao-distribuida",
+    "outcome": "remediated_observed",
+    "at": "2026-12-20T10:45:49+00:00"
+   },
+   {
+    "layer": "L4",
+    "first_reported": "2026-12-21T12:53:56+00:00",
+    "count": 1,
+    "evaluated_at": "2026-12-21T05:17:19+00:00",
+    "status": "remediated_observed",
+    "en": "unreconciled divergence in the independent cross-check",
+    "pt": "divergência não reconciliada no cross-check independente",
+    "digests": {
+     "b1bd71e7-d0ad-4214-9053-cbd58e9564a7": "f9f192c88d5f4fbbd697b9e5877593dcf7b6e1ba6165936e97b517c5652dccff",
+     "5f903d78-25ae-4a3f-a2bd-9a93351c59fb": "b4b0634f814d6c2955a2c6185ba584bb169190b5921be282da776eb62b3deaf1",
+     "49fa9ca0-f609-4ae3-a6f7-b97bd0945a3a": "3f0d544b7fc5e6417a19f27b8a088dc34a3b08508a7a9b5c698400df7e5d95a0",
+     "c189442a-18f0-44eb-9c89-3b48147a4d65": "4f26b89192f960c027037010ca246ae9a1905dc73c934ea854826c9864d5d33f",
+     "bd1d3783-b389-49d8-a828-a56e193d0671": "f52ac7ba9cf4995a28be0ee4f35940175553a6cf136e97204132fba6412184f4"
+    },
+    "first_change_seen": "2026-12-22T12:37:11+00:00",
+    "key": "L4:cross_check:relacao-de-empreendimentos-de-geracao-distribuida",
+    "dataset": "relacao-de-empreendimentos-de-geracao-distribuida",
+    "outcome": "remediated_observed",
+    "at": "2026-12-22T12:37:11+00:00"
+   },
+   {
+    "layer": "L4",
+    "first_reported": "2026-12-23T12:14:05+00:00",
+    "count": 1,
+    "evaluated_at": "2026-12-23T05:48:57+00:00",
+    "status": "remediated_observed",
+    "en": "unreconciled divergence in the independent cross-check",
+    "pt": "divergência não reconciliada no cross-check independente",
+    "digests": {
+     "b1bd71e7-d0ad-4214-9053-cbd58e9564a7": "02b85de2398dcfd1a398ab89103888754e06f69d446001a106ea6e329eab42b9",
+     "5f903d78-25ae-4a3f-a2bd-9a93351c59fb": "8a9dd844bbe1d75ac94a4d1ef6a5674586b995b30ed63fcaaaa8060446409383",
+     "49fa9ca0-f609-4ae3-a6f7-b97bd0945a3a": "7596c94951f55b520d0b0be710cb4731853a033d722ac694962cc1ab17179e6f",
+     "c189442a-18f0-44eb-9c89-3b48147a4d65": "21ea832d46bdfc2dc579b5bd6aad7d42bb6960b09bb071ad7345cc36906697d1",
+     "bd1d3783-b389-49d8-a828-a56e193d0671": "e6a5ea1e37893d17d8f033b84e0adf3182d2539a6b0b077b46bc72e1876ba17c"
+    },
+    "first_change_seen": "2026-12-24T12:22:11+00:00",
+    "key": "L4:cross_check:relacao-de-empreendimentos-de-geracao-distribuida",
+    "dataset": "relacao-de-empreendimentos-de-geracao-distribuida",
+    "outcome": "remediated_observed",
+    "at": "2026-12-24T12:22:11+00:00"
+   }
+  ]
+ },
+ "sources": {
+  "L1": {
+   "status": "ok",
+   "reason": null,
+   "generated_at": "2026-12-21T13:30:31+00:00",
+   "files": [
+    {
+     "path": "results/layer1_summary.json",
+     "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer1-aneel/main/results/layer1_summary.json",
+     "commit": {
+      "sha": "a0c9e40baa889c0392fc07f62bd8033414da030d",
+      "date": "2026-12-21T13:30:32Z"
+     }
+    },
+    {
+     "path": "results/validation.json",
+     "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer1-aneel/main/results/validation.json",
+     "commit": {
+      "sha": "a0c9e40baa889c0392fc07f62bd8033414da030d",
+      "date": "2026-12-21T13:30:32Z"
+     }
+    }
+   ],
+   "dashboard": "https://lsp3cesarschool.github.io/5ltep-layer1-aneel/"
+  },
+  "L2": {
+   "status": "ok",
+   "reason": null,
+   "generated_at": "2026-12-23T11:43:08+00:00",
+   "files": [
+    {
+     "path": "docs/data/layer2.json",
+     "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer2-aneel/main/docs/data/layer2.json",
+     "commit": {
+      "sha": "a497d340e26288229169a42126d04692ffacc552",
+      "date": "2026-12-23T11:43:30Z"
+     }
+    }
+   ],
+   "dashboard": "https://lsp3cesarschool.github.io/5ltep-layer2-aneel/"
+  },
+  "L3": {
+   "status": "ok",
+   "reason": null,
+   "generated_at": "2026-12-05T15:27:57+00:00",
+   "files": [
+    {
+     "path": "docs/data/index.json",
+     "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer3-aneel/main/docs/data/index.json",
+     "commit": {
+      "sha": "ce996edce7ddbc28816b73f06896bf4e49af3c1a",
+      "date": "2026-09-29T19:25:30Z"
+     }
+    },
+    {
+     "path": "results/aneel-autos-infracao/layer3_summary.json",
+     "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer3-aneel/main/results/aneel-autos-infracao/layer3_summary.json",
+     "commit": {
+      "sha": "52698c7c5bf26e0f98105588753f2a0f22ddbee9",
+      "date": "2026-12-05T15:27:58Z"
+     }
+    }
+   ],
+   "dashboard": "https://lsp3cesarschool.github.io/5ltep-layer3-aneel/"
+  },
+  "L4": {
+   "status": "ok",
+   "reason": null,
+   "generated_at": "2026-12-27T05:29:39.499998+00:00",
+   "files": [
+    {
+     "path": "docs/data/layer4.json",
+     "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/layer4.json",
+     "commit": {
+      "sha": "721ec6fbf0f47c1480f279dab7e630e6006a912e",
+      "date": "2026-12-27T05:29:40Z"
+     }
+    },
+    {
+     "path": "docs/data/cross_check.json",
+     "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/cross_check.json",
+     "commit": {
+      "sha": "2a66420f6b3522315cdb9817914900e63d931951",
+      "date": "2026-12-27T10:36:36Z"
+     }
+    },
+    {
+     "path": "data/hash_store.json",
+     "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/data/hash_store.json",
+     "commit": {
+      "sha": "721ec6fbf0f47c1480f279dab7e630e6006a912e",
+      "date": "2026-12-27T05:29:40Z"
+     }
+    }
+   ],
+   "dashboard": "https://lsp3cesarschool.github.io/5ltep-layer4-aneel/"
+  }
+ },
+ "policy": {
+  "policy_version": "1.1.0",
+  "aggregation": "arithmetic",
+  "weights": {
+   "L1": 0.3,
+   "L2": 0.3,
+   "L3": 0.2,
+   "L4": 0.2
+  },
+  "cutoff": 0.85,
+  "critical_floor": 0.7,
+  "integrity_factor": 0.5,
+  "integrity_types": [
+   "RETRO_ALTER"
+  ],
+  "scope_types": [
+   "SCHEMA_DRIFT"
+  ],
+  "unrecorded_change": "finding",
+  "cadence_days": {
+   "L1": 7,
+   "L2": 7,
+   "L3": 31,
+   "L4": 0.25
+  },
+  "validity_days": {
+   "L1": 14.0,
+   "L2": 14.0,
+   "L3": 62.0,
+   "L4": 0.5
+  },
+  "l4_window_days": 30,
+  "findings_window_days": 90,
+  "simultaneous_event_min_datasets": 3
+ },
+ "portal": {
+  "portal_url": "https://dadosabertos.aneel.gov.br",
+  "name": "ANEEL",
+  "title": "ANEEL open data portal (Dados Abertos ANEEL)",
+  "repository": "lsp3cesarschool/5ltep-layer5-aneel"
+ },
+ "notice": {
+  "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
+  "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
+ },
+ "generated_at": "2026-12-27T11:44:23+00:00",
+ "engine": {
+  "repository": "lsp3cesarschool/5ltep-layer5-aneel",
+  "commit": "e6a41410e136da671dbb6f7c537b7e1ac6a14e77",
+  "run_id": "52103457830"
+ },
+ "ficha": {
+  "id": "sha256:5a102c49f80ff2cf7999759f104a6356561388fd7b02fda1e9c31c552c09b8e2",
+  "page": "https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=relacao-de-empreendimentos-de-geracao-distribuida",
+  "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-aneel/main/docs/data/fichas/relacao-de-empreendimentos-de-geracao-distribuida.json",
+  "how_to_cite": {
+   "en": "5L-TEP Layer 5 record of 'relacao-de-empreendimentos-de-geracao-distribuida' (ANEEL), 2026-12-27, sha256:5a102c49f80ff2cf…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=relacao-de-empreendimentos-de-geracao-distribuida",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'relacao-de-empreendimentos-de-geracao-distribuida' (ANEEL), 2026-12-27, sha256:5a102c49f80ff2cf…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=relacao-de-empreendimentos-de-geracao-distribuida"
+  }
+ }
+}

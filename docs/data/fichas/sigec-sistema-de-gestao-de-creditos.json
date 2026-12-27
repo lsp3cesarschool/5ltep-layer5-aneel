@@ -1,0 +1,851 @@
+{
+ "dataset": {
+  "name": "sigec-sistema-de-gestao-de-creditos",
+  "title": "SIGEC - Sistema de Gestão de Créditos",
+  "id": "da3d8da5-bdc0-471a-b57e-09e49f557c9a",
+  "resources": 5,
+  "last_change": "2026-12-27T05:29:15+00:00",
+  "last_type": "CONTENT_MOD",
+  "entity": "https://dadosabertos.aneel.gov.br/dataset/da3d8da5-bdc0-471a-b57e-09e49f557c9a#5563d2ec715f",
+  "portal_page": "https://dadosabertos.aneel.gov.br/dataset/sigec-sistema-de-gestao-de-creditos"
+ },
+ "qs": {
+  "kind": "none",
+  "factor": 1.0,
+  "coverage": 0.2,
+  "valid_layers": [
+   "L4"
+  ],
+  "integrity": [],
+  "band": null
+ },
+ "layers": {
+  "L1": {
+   "status": "missing",
+   "reason": "l1_level0",
+   "rate": null,
+   "evaluated_at": "2026-12-21T12:01:07+00:00",
+   "current": null,
+   "facts": {
+    "level": 0,
+    "tables": 2,
+    "verifiable": 0,
+    "conformant": 0
+   },
+   "signals": []
+  },
+  "L2": {
+   "status": "missing",
+   "reason": "not_reached",
+   "rate": null,
+   "evaluated_at": null,
+   "current": null,
+   "facts": {},
+   "signals": []
+  },
+  "L3": {
+   "status": "missing",
+   "reason": "not_reached",
+   "rate": null,
+   "evaluated_at": null,
+   "current": null,
+   "facts": {},
+   "signals": []
+  },
+  "L4": {
+   "status": "valid",
+   "reason": null,
+   "rate": 1.0,
+   "evaluated_at": "2026-12-27T05:29:15+00:00",
+   "current": true,
+   "facts": {
+    "observations": 43,
+    "critical_in_window": 0,
+    "entity": "https://dadosabertos.aneel.gov.br/dataset/da3d8da5-bdc0-471a-b57e-09e49f557c9a#5563d2ec715f"
+   },
+   "signals": [
+    {
+     "key": "L4:cross_check:sigec-sistema-de-gestao-de-creditos",
+     "count": 1,
+     "en": "unreconciled divergence in the independent cross-check",
+     "pt": "divergência não reconciliada no cross-check independente"
+    }
+   ]
+  }
+ },
+ "findings": [
+  {
+   "layer": "L4",
+   "kind": "signal",
+   "key": "L4:cross_check:sigec-sistema-de-gestao-de-creditos",
+   "count": 1,
+   "when": null,
+   "en": "unreconciled divergence in the independent cross-check",
+   "pt": "divergência não reconciliada no cross-check independente"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-12-26T12:50:05+00:00",
+   "count": 6,
+   "en": "CONTENT_MOD in 6 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 6 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-12-26T05:39:37+00:00",
+   "count": 3,
+   "en": "CONTENT_MOD in 3 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 3 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-12-25T05:44:12+00:00",
+   "count": 4,
+   "en": "CONTENT_MOD in 4 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 4 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-12-23T05:48:57+00:00",
+   "count": 3,
+   "en": "CONTENT_MOD in 3 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 3 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-12-22T22:55:53+00:00",
+   "count": 7,
+   "en": "CONTENT_MOD in 7 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 7 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-12-21T14:54:54+00:00",
+   "count": 6,
+   "en": "CONTENT_MOD in 6 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 6 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-12-20T11:57:35+00:00",
+   "count": 7,
+   "en": "CONTENT_MOD in 7 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 7 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-12-19T11:52:14+00:00",
+   "count": 7,
+   "en": "CONTENT_MOD in 7 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 7 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-12-19T04:55:17+00:00",
+   "count": 3,
+   "en": "CONTENT_MOD in 3 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 3 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-12-18T12:29:36+00:00",
+   "count": 7,
+   "en": "CONTENT_MOD in 7 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 7 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-12-16T05:51:33+00:00",
+   "count": 9,
+   "en": "CONTENT_MOD in 9 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 9 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-12-15T09:58:26+00:00",
+   "count": 16,
+   "en": "CONTENT_MOD in 16 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 16 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-12-14T07:41:05+00:00",
+   "count": 4,
+   "en": "CONTENT_MOD in 4 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 4 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-12-13T13:10:22+00:00",
+   "count": 7,
+   "en": "CONTENT_MOD in 7 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 7 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-12-12T05:44:06+00:00",
+   "count": 12,
+   "en": "CONTENT_MOD in 12 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 12 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-12-10T14:16:19+00:00",
+   "count": 9,
+   "en": "CONTENT_MOD in 9 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 9 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-12-09T20:36:35+00:00",
+   "count": 8,
+   "en": "CONTENT_MOD in 8 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 8 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-12-09T03:36:03+00:00",
+   "count": 7,
+   "en": "CONTENT_MOD in 7 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 7 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-12-08T01:49:16+00:00",
+   "count": 51,
+   "en": "CONTENT_MOD in 51 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 51 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-11-12T15:02:05+00:00",
+   "count": 6,
+   "en": "CONTENT_MOD in 6 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 6 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-11-10T14:45:18+00:00",
+   "count": 7,
+   "en": "CONTENT_MOD in 7 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 7 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-11-08T13:13:17+00:00",
+   "count": 7,
+   "en": "CONTENT_MOD in 7 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 7 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-11-07T12:51:21+00:00",
+   "count": 7,
+   "en": "CONTENT_MOD in 7 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 7 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-11-07T05:47:42+00:00",
+   "count": 3,
+   "en": "CONTENT_MOD in 3 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 3 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-11-05T06:29:28+00:00",
+   "count": 9,
+   "en": "CONTENT_MOD in 9 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 9 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-11-04T23:33:48+00:00",
+   "count": 7,
+   "en": "CONTENT_MOD in 7 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 7 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-11-03T23:13:44+00:00",
+   "count": 9,
+   "en": "CONTENT_MOD in 9 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 9 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-11-01T05:49:42+00:00",
+   "count": 20,
+   "en": "CONTENT_MOD in 20 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 20 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-10-31T12:11:14+00:00",
+   "count": 7,
+   "en": "CONTENT_MOD in 7 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 7 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-10-30T12:41:28+00:00",
+   "count": 6,
+   "en": "CONTENT_MOD in 6 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 6 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-10-29T12:49:31+00:00",
+   "count": 6,
+   "en": "CONTENT_MOD in 6 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 6 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-10-27T12:00:24+00:00",
+   "count": 5,
+   "en": "CONTENT_MOD in 5 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 5 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-10-26T12:47:27+00:00",
+   "count": 11,
+   "en": "CONTENT_MOD in 11 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 11 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-10-25T11:13:42+00:00",
+   "count": 3,
+   "en": "CONTENT_MOD in 3 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 3 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-10-24T15:49:48+00:00",
+   "count": 7,
+   "en": "CONTENT_MOD in 7 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 7 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-10-23T11:28:51+00:00",
+   "count": 6,
+   "en": "CONTENT_MOD in 6 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 6 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-10-21T11:38:50+00:00",
+   "count": 5,
+   "en": "CONTENT_MOD in 5 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 5 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-10-20T04:38:03+00:00",
+   "count": 3,
+   "en": "CONTENT_MOD in 3 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 3 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-10-18T10:53:49+00:00",
+   "count": 7,
+   "en": "CONTENT_MOD in 7 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 7 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-10-17T10:32:09+00:00",
+   "count": 5,
+   "en": "CONTENT_MOD in 5 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 5 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-10-13T14:03:28+00:00",
+   "count": 6,
+   "en": "CONTENT_MOD in 6 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 6 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-10-10T05:39:46+00:00",
+   "count": 4,
+   "en": "CONTENT_MOD in 4 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 4 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-10-08T05:51:26+00:00",
+   "count": 4,
+   "en": "CONTENT_MOD in 4 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 4 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-10-05T05:25:16+00:00",
+   "count": 3,
+   "en": "CONTENT_MOD in 3 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 3 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+  }
+ ],
+ "outcomes": {
+  "open": [
+   {
+    "key": "L4:cross_check:sigec-sistema-de-gestao-de-creditos",
+    "layer": "L4",
+    "first_reported": "2026-12-27T11:44:23+00:00",
+    "count": 1,
+    "evaluated_at": "2026-12-27T05:29:15+00:00",
+    "status": "reported",
+    "en": "unreconciled divergence in the independent cross-check",
+    "pt": "divergência não reconciliada no cross-check independente",
+    "digests": {
+     "eca732ac-4f08-401f-b1cf-f9eff88a9b20": "87248dea4453e6c17b40df03e5e2b88055363fb43b9d8988c33883b277383192",
+     "0bf361e5-dc58-4380-95f0-b61a55ec3423": "e052672062ecdf43ba35052ff1a98ddf82316306399cde08267a5a9ce94d4fb2"
+    }
+   }
+  ],
+  "closed": [
+   {
+    "layer": "L4",
+    "first_reported": "2026-10-13T19:19:22+00:00",
+    "count": 1,
+    "evaluated_at": "2026-10-13T14:03:28+00:00",
+    "status": "remediated_observed",
+    "en": "unreconciled divergence in the independent cross-check",
+    "pt": "divergência não reconciliada no cross-check independente",
+    "digests": {
+     "eca732ac-4f08-401f-b1cf-f9eff88a9b20": "ff8275abca1ba50908a5d2ec88e4e10789bf5f982dd629ee396c1b2644d8469f",
+     "0bf361e5-dc58-4380-95f0-b61a55ec3423": "90a56fdc2439eb418b72e0be7a73b1bde482ffb744d6f3eb7e15c4ca18b9fb70"
+    },
+    "first_change_seen": "2026-10-14T10:08:10+00:00",
+    "key": "L4:cross_check:sigec-sistema-de-gestao-de-creditos",
+    "dataset": "sigec-sistema-de-gestao-de-creditos",
+    "outcome": "remediated_observed",
+    "at": "2026-10-14T10:08:10+00:00"
+   },
+   {
+    "layer": "L4",
+    "first_reported": "2026-10-17T09:17:59+00:00",
+    "count": 1,
+    "evaluated_at": "2026-10-17T04:12:08+00:00",
+    "status": "remediated_observed",
+    "en": "unreconciled divergence in the independent cross-check",
+    "pt": "divergência não reconciliada no cross-check independente",
+    "digests": {
+     "eca732ac-4f08-401f-b1cf-f9eff88a9b20": "ff8275abca1ba50908a5d2ec88e4e10789bf5f982dd629ee396c1b2644d8469f",
+     "0bf361e5-dc58-4380-95f0-b61a55ec3423": "90a56fdc2439eb418b72e0be7a73b1bde482ffb744d6f3eb7e15c4ca18b9fb70"
+    },
+    "first_change_seen": "2026-10-18T09:31:50+00:00",
+    "key": "L4:cross_check:sigec-sistema-de-gestao-de-creditos",
+    "dataset": "sigec-sistema-de-gestao-de-creditos",
+    "outcome": "remediated_observed",
+    "at": "2026-10-19T10:42:30+00:00"
+   },
+   {
+    "layer": "L4",
+    "first_reported": "2026-10-21T10:04:42+00:00",
+    "count": 1,
+    "evaluated_at": "2026-10-21T04:31:07+00:00",
+    "status": "remediated_observed",
+    "en": "unreconciled divergence in the independent cross-check",
+    "pt": "divergência não reconciliada no cross-check independente",
+    "digests": {
+     "eca732ac-4f08-401f-b1cf-f9eff88a9b20": "8d5459b6a1a6d534a9cc69bfcfe405adac1a5bd9fbd900f4ed40b56b9fba0725",
+     "0bf361e5-dc58-4380-95f0-b61a55ec3423": "a60caf7891a82be53e5cd3d46af0c291209f61f59ec2ec16a37e5091f24580fb"
+    },
+    "first_change_seen": "2026-10-22T10:07:06+00:00",
+    "key": "L4:cross_check:sigec-sistema-de-gestao-de-creditos",
+    "dataset": "sigec-sistema-de-gestao-de-creditos",
+    "outcome": "remediated_observed",
+    "at": "2026-10-22T10:07:06+00:00"
+   },
+   {
+    "layer": "L4",
+    "first_reported": "2026-10-23T10:00:04+00:00",
+    "count": 1,
+    "evaluated_at": "2026-10-23T04:35:02+00:00",
+    "status": "remediated_observed",
+    "en": "unreconciled divergence in the independent cross-check",
+    "pt": "divergência não reconciliada no cross-check independente",
+    "digests": {
+     "eca732ac-4f08-401f-b1cf-f9eff88a9b20": "8d5459b6a1a6d534a9cc69bfcfe405adac1a5bd9fbd900f4ed40b56b9fba0725",
+     "0bf361e5-dc58-4380-95f0-b61a55ec3423": "a60caf7891a82be53e5cd3d46af0c291209f61f59ec2ec16a37e5091f24580fb"
+    },
+    "first_change_seen": "2026-10-24T09:28:57+00:00",
+    "key": "L4:cross_check:sigec-sistema-de-gestao-de-creditos",
+    "dataset": "sigec-sistema-de-gestao-de-creditos",
+    "outcome": "remediated_observed",
+    "at": "2026-10-28T11:18:05+00:00"
+   },
+   {
+    "layer": "L4",
+    "first_reported": "2026-10-29T11:28:49+00:00",
+    "count": 1,
+    "evaluated_at": "2026-10-29T05:34:55+00:00",
+    "status": "remediated_observed",
+    "en": "unreconciled divergence in the independent cross-check",
+    "pt": "divergência não reconciliada no cross-check independente",
+    "digests": {
+     "eca732ac-4f08-401f-b1cf-f9eff88a9b20": "28e12d5af3d35cf21e97aada6b5209190a6fce8e25d4edc95d460d3c5bc56bfd",
+     "0bf361e5-dc58-4380-95f0-b61a55ec3423": "987edf6d5ce594c0a07ee5dffe3171fff1d9f42d5ff7e122ef330a497fd29e5d"
+    },
+    "first_change_seen": "2026-10-30T11:21:26+00:00",
+    "key": "L4:cross_check:sigec-sistema-de-gestao-de-creditos",
+    "dataset": "sigec-sistema-de-gestao-de-creditos",
+    "outcome": "remediated_observed",
+    "at": "2026-11-01T11:48:05+00:00"
+   },
+   {
+    "layer": "L4",
+    "first_reported": "2026-11-03T12:44:34+00:00",
+    "count": 1,
+    "evaluated_at": "2026-11-02T15:34:44+00:00",
+    "status": "remediated_observed",
+    "en": "unreconciled divergence in the independent cross-check",
+    "pt": "divergência não reconciliada no cross-check independente",
+    "digests": {
+     "eca732ac-4f08-401f-b1cf-f9eff88a9b20": "28e12d5af3d35cf21e97aada6b5209190a6fce8e25d4edc95d460d3c5bc56bfd",
+     "0bf361e5-dc58-4380-95f0-b61a55ec3423": "987edf6d5ce594c0a07ee5dffe3171fff1d9f42d5ff7e122ef330a497fd29e5d"
+    },
+    "first_change_seen": "2026-11-04T12:57:07+00:00",
+    "key": "L4:cross_check:sigec-sistema-de-gestao-de-creditos",
+    "dataset": "sigec-sistema-de-gestao-de-creditos",
+    "outcome": "remediated_observed",
+    "at": "2026-11-05T13:08:19+00:00"
+   },
+   {
+    "layer": "L4",
+    "first_reported": "2026-11-07T11:41:30+00:00",
+    "count": 1,
+    "evaluated_at": "2026-11-07T05:47:42+00:00",
+    "status": "remediated_observed",
+    "en": "unreconciled divergence in the independent cross-check",
+    "pt": "divergência não reconciliada no cross-check independente",
+    "digests": {
+     "eca732ac-4f08-401f-b1cf-f9eff88a9b20": "28e12d5af3d35cf21e97aada6b5209190a6fce8e25d4edc95d460d3c5bc56bfd",
+     "0bf361e5-dc58-4380-95f0-b61a55ec3423": "987edf6d5ce594c0a07ee5dffe3171fff1d9f42d5ff7e122ef330a497fd29e5d"
+    },
+    "first_change_seen": "2026-11-08T11:53:42+00:00",
+    "key": "L4:cross_check:sigec-sistema-de-gestao-de-creditos",
+    "dataset": "sigec-sistema-de-gestao-de-creditos",
+    "outcome": "remediated_observed",
+    "at": "2026-11-09T13:50:17+00:00"
+   },
+   {
+    "layer": "L4",
+    "first_reported": "2026-11-10T12:09:33+00:00",
+    "count": 1,
+    "evaluated_at": "2026-11-10T01:26:17+00:00",
+    "status": "remediated_observed",
+    "en": "unreconciled divergence in the independent cross-check",
+    "pt": "divergência não reconciliada no cross-check independente",
+    "digests": {
+     "eca732ac-4f08-401f-b1cf-f9eff88a9b20": "27a43b159f90bc41a9f250020dc4d049bb75711e911bd9dd40f28c2a94492832",
+     "0bf361e5-dc58-4380-95f0-b61a55ec3423": "5684aee71bc566f2af91be7872a6f3aa40d7adb7f625f05b46dd306c2cea097d"
+    },
+    "first_change_seen": "2026-11-11T12:40:22+00:00",
+    "key": "L4:cross_check:sigec-sistema-de-gestao-de-creditos",
+    "dataset": "sigec-sistema-de-gestao-de-creditos",
+    "outcome": "remediated_observed",
+    "at": "2026-11-11T12:40:22+00:00"
+   },
+   {
+    "layer": "L4",
+    "first_reported": "2026-11-12T13:43:33+00:00",
+    "count": 1,
+    "evaluated_at": "2026-11-12T00:30:56+00:00",
+    "status": "remediated_observed",
+    "en": "unreconciled divergence in the independent cross-check",
+    "pt": "divergência não reconciliada no cross-check independente",
+    "digests": {
+     "eca732ac-4f08-401f-b1cf-f9eff88a9b20": "27a43b159f90bc41a9f250020dc4d049bb75711e911bd9dd40f28c2a94492832",
+     "0bf361e5-dc58-4380-95f0-b61a55ec3423": "5684aee71bc566f2af91be7872a6f3aa40d7adb7f625f05b46dd306c2cea097d"
+    },
+    "first_change_seen": "2026-11-13T13:02:23+00:00",
+    "key": "L4:cross_check:sigec-sistema-de-gestao-de-creditos",
+    "dataset": "sigec-sistema-de-gestao-de-creditos",
+    "outcome": "remediated_observed",
+    "at": "2026-11-13T13:02:23+00:00"
+   },
+   {
+    "layer": "L4",
+    "first_reported": "2026-12-08T16:36:45+00:00",
+    "count": 1,
+    "evaluated_at": "2026-12-08T01:49:16+00:00",
+    "status": "remediated_observed",
+    "en": "unreconciled divergence in the independent cross-check",
+    "pt": "divergência não reconciliada no cross-check independente",
+    "digests": {
+     "eca732ac-4f08-401f-b1cf-f9eff88a9b20": "27a43b159f90bc41a9f250020dc4d049bb75711e911bd9dd40f28c2a94492832",
+     "0bf361e5-dc58-4380-95f0-b61a55ec3423": "5684aee71bc566f2af91be7872a6f3aa40d7adb7f625f05b46dd306c2cea097d"
+    },
+    "first_change_seen": "2026-12-09T18:52:48+00:00",
+    "key": "L4:cross_check:sigec-sistema-de-gestao-de-creditos",
+    "dataset": "sigec-sistema-de-gestao-de-creditos",
+    "outcome": "remediated_observed",
+    "at": "2026-12-10T20:47:45+00:00"
+   },
+   {
+    "layer": "L4",
+    "first_reported": "2026-12-11T21:54:14+00:00",
+    "count": 1,
+    "evaluated_at": "2026-12-11T09:06:30+00:00",
+    "status": "remediated_observed",
+    "en": "unreconciled divergence in the independent cross-check",
+    "pt": "divergência não reconciliada no cross-check independente",
+    "digests": {
+     "eca732ac-4f08-401f-b1cf-f9eff88a9b20": "27a43b159f90bc41a9f250020dc4d049bb75711e911bd9dd40f28c2a94492832",
+     "0bf361e5-dc58-4380-95f0-b61a55ec3423": "5684aee71bc566f2af91be7872a6f3aa40d7adb7f625f05b46dd306c2cea097d"
+    },
+    "first_change_seen": "2026-12-12T20:40:43+00:00",
+    "key": "L4:cross_check:sigec-sistema-de-gestao-de-creditos",
+    "dataset": "sigec-sistema-de-gestao-de-creditos",
+    "outcome": "remediated_observed",
+    "at": "2026-12-12T20:40:43+00:00"
+   },
+   {
+    "layer": "L4",
+    "first_reported": "2026-12-18T11:13:54+00:00",
+    "count": 1,
+    "evaluated_at": "2026-12-18T05:02:58+00:00",
+    "status": "remediated_observed",
+    "en": "unreconciled divergence in the independent cross-check",
+    "pt": "divergência não reconciliada no cross-check independente",
+    "digests": {
+     "eca732ac-4f08-401f-b1cf-f9eff88a9b20": "d0573bef7b13f7a151efe0885d5e805e82d1c32046ca617d91e9cf8121b0884a",
+     "0bf361e5-dc58-4380-95f0-b61a55ec3423": "b8dec9f3c33451cb7f71cb09d85d550d6536881ae17a044654c147d02af6c16a"
+    },
+    "first_change_seen": "2026-12-19T10:42:33+00:00",
+    "key": "L4:cross_check:sigec-sistema-de-gestao-de-creditos",
+    "dataset": "sigec-sistema-de-gestao-de-creditos",
+    "outcome": "remediated_observed",
+    "at": "2026-12-20T10:45:49+00:00"
+   },
+   {
+    "layer": "L4",
+    "first_reported": "2026-12-21T12:53:56+00:00",
+    "count": 1,
+    "evaluated_at": "2026-12-21T05:17:19+00:00",
+    "status": "remediated_observed",
+    "en": "unreconciled divergence in the independent cross-check",
+    "pt": "divergência não reconciliada no cross-check independente",
+    "digests": {
+     "eca732ac-4f08-401f-b1cf-f9eff88a9b20": "d0573bef7b13f7a151efe0885d5e805e82d1c32046ca617d91e9cf8121b0884a",
+     "0bf361e5-dc58-4380-95f0-b61a55ec3423": "b8dec9f3c33451cb7f71cb09d85d550d6536881ae17a044654c147d02af6c16a"
+    },
+    "first_change_seen": "2026-12-22T12:37:11+00:00",
+    "key": "L4:cross_check:sigec-sistema-de-gestao-de-creditos",
+    "dataset": "sigec-sistema-de-gestao-de-creditos",
+    "outcome": "remediated_observed",
+    "at": "2026-12-23T12:14:05+00:00"
+   }
+  ]
+ },
+ "sources": {
+  "L1": {
+   "status": "ok",
+   "reason": null,
+   "generated_at": "2026-12-21T13:30:31+00:00",
+   "files": [
+    {
+     "path": "results/layer1_summary.json",
+     "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer1-aneel/main/results/layer1_summary.json",
+     "commit": {
+      "sha": "a0c9e40baa889c0392fc07f62bd8033414da030d",
+      "date": "2026-12-21T13:30:32Z"
+     }
+    },
+    {
+     "path": "results/validation.json",
+     "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer1-aneel/main/results/validation.json",
+     "commit": {
+      "sha": "a0c9e40baa889c0392fc07f62bd8033414da030d",
+      "date": "2026-12-21T13:30:32Z"
+     }
+    }
+   ],
+   "dashboard": "https://lsp3cesarschool.github.io/5ltep-layer1-aneel/"
+  },
+  "L2": {
+   "status": "ok",
+   "reason": null,
+   "generated_at": "2026-12-23T11:43:08+00:00",
+   "files": [
+    {
+     "path": "docs/data/layer2.json",
+     "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer2-aneel/main/docs/data/layer2.json",
+     "commit": {
+      "sha": "a497d340e26288229169a42126d04692ffacc552",
+      "date": "2026-12-23T11:43:30Z"
+     }
+    }
+   ],
+   "dashboard": "https://lsp3cesarschool.github.io/5ltep-layer2-aneel/"
+  },
+  "L3": {
+   "status": "ok",
+   "reason": null,
+   "generated_at": "2026-12-05T15:27:57+00:00",
+   "files": [
+    {
+     "path": "docs/data/index.json",
+     "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer3-aneel/main/docs/data/index.json",
+     "commit": {
+      "sha": "ce996edce7ddbc28816b73f06896bf4e49af3c1a",
+      "date": "2026-09-29T19:25:30Z"
+     }
+    },
+    {
+     "path": "results/aneel-autos-infracao/layer3_summary.json",
+     "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer3-aneel/main/results/aneel-autos-infracao/layer3_summary.json",
+     "commit": {
+      "sha": "52698c7c5bf26e0f98105588753f2a0f22ddbee9",
+      "date": "2026-12-05T15:27:58Z"
+     }
+    }
+   ],
+   "dashboard": "https://lsp3cesarschool.github.io/5ltep-layer3-aneel/"
+  },
+  "L4": {
+   "status": "ok",
+   "reason": null,
+   "generated_at": "2026-12-27T05:29:39.499998+00:00",
+   "files": [
+    {
+     "path": "docs/data/layer4.json",
+     "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/layer4.json",
+     "commit": {
+      "sha": "721ec6fbf0f47c1480f279dab7e630e6006a912e",
+      "date": "2026-12-27T05:29:40Z"
+     }
+    },
+    {
+     "path": "docs/data/cross_check.json",
+     "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/cross_check.json",
+     "commit": {
+      "sha": "2a66420f6b3522315cdb9817914900e63d931951",
+      "date": "2026-12-27T10:36:36Z"
+     }
+    },
+    {
+     "path": "data/hash_store.json",
+     "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/data/hash_store.json",
+     "commit": {
+      "sha": "721ec6fbf0f47c1480f279dab7e630e6006a912e",
+      "date": "2026-12-27T05:29:40Z"
+     }
+    }
+   ],
+   "dashboard": "https://lsp3cesarschool.github.io/5ltep-layer4-aneel/"
+  }
+ },
+ "policy": {
+  "policy_version": "1.1.0",
+  "aggregation": "arithmetic",
+  "weights": {
+   "L1": 0.3,
+   "L2": 0.3,
+   "L3": 0.2,
+   "L4": 0.2
+  },
+  "cutoff": 0.85,
+  "critical_floor": 0.7,
+  "integrity_factor": 0.5,
+  "integrity_types": [
+   "RETRO_ALTER"
+  ],
+  "scope_types": [
+   "SCHEMA_DRIFT"
+  ],
+  "unrecorded_change": "finding",
+  "cadence_days": {
+   "L1": 7,
+   "L2": 7,
+   "L3": 31,
+   "L4": 0.25
+  },
+  "validity_days": {
+   "L1": 14.0,
+   "L2": 14.0,
+   "L3": 62.0,
+   "L4": 0.5
+  },
+  "l4_window_days": 30,
+  "findings_window_days": 90,
+  "simultaneous_event_min_datasets": 3
+ },
+ "portal": {
+  "portal_url": "https://dadosabertos.aneel.gov.br",
+  "name": "ANEEL",
+  "title": "ANEEL open data portal (Dados Abertos ANEEL)",
+  "repository": "lsp3cesarschool/5ltep-layer5-aneel"
+ },
+ "notice": {
+  "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
+  "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
+ },
+ "generated_at": "2026-12-27T11:44:23+00:00",
+ "engine": {
+  "repository": "lsp3cesarschool/5ltep-layer5-aneel",
+  "commit": "e6a41410e136da671dbb6f7c537b7e1ac6a14e77",
+  "run_id": "52103457830"
+ },
+ "ficha": {
+  "id": "sha256:f102300905eb15ac72f499c244e2e41af04bf5ddac5521c79766d628a6fdddf3",
+  "page": "https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=sigec-sistema-de-gestao-de-creditos",
+  "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-aneel/main/docs/data/fichas/sigec-sistema-de-gestao-de-creditos.json",
+  "how_to_cite": {
+   "en": "5L-TEP Layer 5 record of 'sigec-sistema-de-gestao-de-creditos' (ANEEL), 2026-12-27, sha256:f102300905eb15ac…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=sigec-sistema-de-gestao-de-creditos",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'sigec-sistema-de-gestao-de-creditos' (ANEEL), 2026-12-27, sha256:f102300905eb15ac…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=sigec-sistema-de-gestao-de-creditos"
+  }
+ }
+}
