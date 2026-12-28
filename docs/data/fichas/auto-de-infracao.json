@@ -4,7 +4,7 @@
   "title": "Auto de Infração",
   "id": "4d690c9d-8158-4b04-ae44-7d3de8616271",
   "resources": 3,
-  "last_change": "2026-12-26T21:39:46+00:00",
+  "last_change": "2026-12-27T22:05:06+00:00",
   "last_type": "NOT_FINGERPRINTED",
   "entity": "https://dadosabertos.aneel.gov.br/dataset/4d690c9d-8158-4b04-ae44-7d3de8616271#2ea7c09b860a",
   "portal_page": "https://dadosabertos.aneel.gov.br/dataset/auto-de-infracao"
@@ -102,14 +102,21 @@
    "status": "valid",
    "reason": null,
    "rate": 1.0,
-   "evaluated_at": "2026-12-27T05:29:15+00:00",
+   "evaluated_at": "2026-12-27T22:05:06+00:00",
    "current": true,
    "facts": {
-    "observations": 43,
+    "observations": 45,
     "critical_in_window": 0,
     "entity": "https://dadosabertos.aneel.gov.br/dataset/4d690c9d-8158-4b04-ae44-7d3de8616271#2ea7c09b860a"
    },
-   "signals": []
+   "signals": [
+    {
+     "key": "L4:cross_check:auto-de-infracao",
+     "count": 1,
+     "en": "unreconciled divergence in the independent cross-check",
+     "pt": "divergência não reconciliada no cross-check independente"
+    }
+   ]
   }
  },
  "findings": [
@@ -139,6 +146,15 @@
    "when": null,
    "en": "1 anomaly flag(s) in the window ['2025-11', '2026-10']",
    "pt": "1 anomalia(s) sinalizada(s) na janela ['2025-11', '2026-10']"
+  },
+  {
+   "layer": "L4",
+   "kind": "signal",
+   "key": "L4:cross_check:auto-de-infracao",
+   "count": 1,
+   "when": null,
+   "en": "unreconciled divergence in the independent cross-check",
+   "pt": "divergência não reconciliada no cross-check independente"
   },
   {
    "layer": "L4",
@@ -232,6 +248,19 @@
      "f221158a-93a3-423f-b794-4312b6985a24": "0804ce21f23dd52474ae65ff4554cf0ab0107acf1afec75230505fa8b5f19444"
     },
     "first_change_seen": "2026-12-24T12:22:11+00:00"
+   },
+   {
+    "key": "L4:cross_check:auto-de-infracao",
+    "layer": "L4",
+    "first_reported": "2026-12-28T14:08:44+00:00",
+    "count": 1,
+    "evaluated_at": "2026-12-27T22:05:06+00:00",
+    "status": "reported",
+    "en": "unreconciled divergence in the independent cross-check",
+    "pt": "divergência não reconciliada no cross-check independente",
+    "digests": {
+     "f221158a-93a3-423f-b794-4312b6985a24": "0804ce21f23dd52474ae65ff4554cf0ab0107acf1afec75230505fa8b5f19444"
+    }
    }
   ],
   "closed": [
@@ -475,30 +504,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-27T05:29:39.499998+00:00",
+   "generated_at": "2026-12-28T05:59:21.978867+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/layer4.json",
      "commit": {
-      "sha": "721ec6fbf0f47c1480f279dab7e630e6006a912e",
-      "date": "2026-12-27T05:29:40Z"
+      "sha": "dddb1796527c40fb1b75f06fa55975bb254bc054",
+      "date": "2026-12-28T05:59:22Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "2a66420f6b3522315cdb9817914900e63d931951",
-      "date": "2026-12-27T10:36:36Z"
+      "sha": "daba2e3104fd319c1be10146cc566691fc12f5c3",
+      "date": "2026-12-28T12:02:35Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/data/hash_store.json",
      "commit": {
-      "sha": "721ec6fbf0f47c1480f279dab7e630e6006a912e",
-      "date": "2026-12-27T05:29:40Z"
+      "sha": "ced2dc2069dfd79001b2ff5a71b0c472ed213c62",
+      "date": "2026-12-27T22:06:08Z"
      }
     }
    ],
@@ -550,19 +579,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-27T11:44:23+00:00",
+ "generated_at": "2026-12-28T14:08:44+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-aneel",
-  "commit": "e6a41410e136da671dbb6f7c537b7e1ac6a14e77",
-  "run_id": "52103457830"
+  "commit": "533225a39ab8b909a81723e63a65031e5fcfb21f",
+  "run_id": "52311759511"
  },
  "ficha": {
-  "id": "sha256:f82900fd7644bbb89fc106c7b1950d70a3c83e4d3956abc0883c1dc9dbe5bb7f",
+  "id": "sha256:0fc8698644daf837ab9a5ceb1ee3001474eb479b9d656fa241222f462e61259e",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=auto-de-infracao",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-aneel/main/docs/data/fichas/auto-de-infracao.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'auto-de-infracao' (ANEEL), 2026-12-27, sha256:f82900fd7644bbb8…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=auto-de-infracao",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'auto-de-infracao' (ANEEL), 2026-12-27, sha256:f82900fd7644bbb8…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=auto-de-infracao"
+   "en": "5L-TEP Layer 5 record of 'auto-de-infracao' (ANEEL), 2026-12-28, sha256:0fc8698644daf837…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=auto-de-infracao",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'auto-de-infracao' (ANEEL), 2026-12-28, sha256:0fc8698644daf837…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=auto-de-infracao"
   }
  }
 }

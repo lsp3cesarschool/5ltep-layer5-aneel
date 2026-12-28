@@ -64,10 +64,10 @@
    "status": "valid",
    "reason": null,
    "rate": 1.0,
-   "evaluated_at": "2026-12-27T05:29:15+00:00",
+   "evaluated_at": "2026-12-27T22:05:06+00:00",
    "current": true,
    "facts": {
-    "observations": 43,
+    "observations": 45,
     "critical_in_window": 0,
     "entity": "https://dadosabertos.aneel.gov.br/dataset/43dd358f-0ee2-4eb5-80f6-73461bd7d2d1#aaffa1299ff6"
    },
@@ -164,30 +164,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-27T05:29:39.499998+00:00",
+   "generated_at": "2026-12-28T05:59:21.978867+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/layer4.json",
      "commit": {
-      "sha": "721ec6fbf0f47c1480f279dab7e630e6006a912e",
-      "date": "2026-12-27T05:29:40Z"
+      "sha": "dddb1796527c40fb1b75f06fa55975bb254bc054",
+      "date": "2026-12-28T05:59:22Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "2a66420f6b3522315cdb9817914900e63d931951",
-      "date": "2026-12-27T10:36:36Z"
+      "sha": "daba2e3104fd319c1be10146cc566691fc12f5c3",
+      "date": "2026-12-28T12:02:35Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/data/hash_store.json",
      "commit": {
-      "sha": "721ec6fbf0f47c1480f279dab7e630e6006a912e",
-      "date": "2026-12-27T05:29:40Z"
+      "sha": "ced2dc2069dfd79001b2ff5a71b0c472ed213c62",
+      "date": "2026-12-27T22:06:08Z"
      }
     }
    ],
@@ -239,19 +239,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-27T11:44:23+00:00",
+ "generated_at": "2026-12-28T14:08:44+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-aneel",
-  "commit": "e6a41410e136da671dbb6f7c537b7e1ac6a14e77",
-  "run_id": "52103457830"
+  "commit": "533225a39ab8b909a81723e63a65031e5fcfb21f",
+  "run_id": "52311759511"
  },
  "ficha": {
-  "id": "sha256:282a1d9d224fd67e4b46fbbed075338760e64cebe9b47af091c8f91853b428a6",
+  "id": "sha256:0bef17cbadbf751a1919539f7e59e7d2f7b9bdf2b2653755656526ab50a89d14",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=reunioes-publicas-da-diretoria",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-aneel/main/docs/data/fichas/reunioes-publicas-da-diretoria.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'reunioes-publicas-da-diretoria' (ANEEL), 2026-12-27, sha256:282a1d9d224fd67e…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=reunioes-publicas-da-diretoria",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'reunioes-publicas-da-diretoria' (ANEEL), 2026-12-27, sha256:282a1d9d224fd67e…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=reunioes-publicas-da-diretoria"
+   "en": "5L-TEP Layer 5 record of 'reunioes-publicas-da-diretoria' (ANEEL), 2026-12-28, sha256:0bef17cbadbf751a…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=reunioes-publicas-da-diretoria",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'reunioes-publicas-da-diretoria' (ANEEL), 2026-12-28, sha256:0bef17cbadbf751a…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=reunioes-publicas-da-diretoria"
   }
  }
 }

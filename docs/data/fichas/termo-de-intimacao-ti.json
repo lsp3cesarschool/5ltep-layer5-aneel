@@ -4,7 +4,7 @@
   "title": "Termo de Intimação (TI)",
   "id": "e8d03b9e-3717-46dc-b0c4-c33d3bf80b10",
   "resources": 2,
-  "last_change": "2026-12-25T22:44:21+00:00",
+  "last_change": "2026-12-27T13:00:12+00:00",
   "last_type": "NOT_FINGERPRINTED",
   "entity": "https://dadosabertos.aneel.gov.br/dataset/e8d03b9e-3717-46dc-b0c4-c33d3bf80b10#72a1e6f1b12b",
   "portal_page": "https://dadosabertos.aneel.gov.br/dataset/termo-de-intimacao-ti"
@@ -64,17 +64,33 @@
    "status": "valid",
    "reason": null,
    "rate": 1.0,
-   "evaluated_at": "2026-12-27T05:29:15+00:00",
+   "evaluated_at": "2026-12-27T22:05:06+00:00",
    "current": true,
    "facts": {
-    "observations": 43,
+    "observations": 45,
     "critical_in_window": 0,
     "entity": "https://dadosabertos.aneel.gov.br/dataset/e8d03b9e-3717-46dc-b0c4-c33d3bf80b10#72a1e6f1b12b"
    },
-   "signals": []
+   "signals": [
+    {
+     "key": "L4:cross_check:termo-de-intimacao-ti",
+     "count": 1,
+     "en": "unreconciled divergence in the independent cross-check",
+     "pt": "divergência não reconciliada no cross-check independente"
+    }
+   ]
   }
  },
  "findings": [
+  {
+   "layer": "L4",
+   "kind": "signal",
+   "key": "L4:cross_check:termo-de-intimacao-ti",
+   "count": 1,
+   "when": null,
+   "en": "unreconciled divergence in the independent cross-check",
+   "pt": "divergência não reconciliada no cross-check independente"
+  },
   {
    "layer": "L4",
    "kind": "simultaneous",
@@ -125,7 +141,21 @@
   }
  ],
  "outcomes": {
-  "open": [],
+  "open": [
+   {
+    "key": "L4:cross_check:termo-de-intimacao-ti",
+    "layer": "L4",
+    "first_reported": "2026-12-28T14:08:44+00:00",
+    "count": 1,
+    "evaluated_at": "2026-12-27T22:05:06+00:00",
+    "status": "reported",
+    "en": "unreconciled divergence in the independent cross-check",
+    "pt": "divergência não reconciliada no cross-check independente",
+    "digests": {
+     "186f7895-2d71-4c68-93c9-57de0e5c5498": "62e43e1192d003a8a06a2c976726b71f3bfb0719b828ad8d49c4158e388044fd"
+    }
+   }
+  ],
   "closed": [
    {
     "layer": "L4",
@@ -265,30 +295,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-27T05:29:39.499998+00:00",
+   "generated_at": "2026-12-28T05:59:21.978867+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/layer4.json",
      "commit": {
-      "sha": "721ec6fbf0f47c1480f279dab7e630e6006a912e",
-      "date": "2026-12-27T05:29:40Z"
+      "sha": "dddb1796527c40fb1b75f06fa55975bb254bc054",
+      "date": "2026-12-28T05:59:22Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "2a66420f6b3522315cdb9817914900e63d931951",
-      "date": "2026-12-27T10:36:36Z"
+      "sha": "daba2e3104fd319c1be10146cc566691fc12f5c3",
+      "date": "2026-12-28T12:02:35Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/data/hash_store.json",
      "commit": {
-      "sha": "721ec6fbf0f47c1480f279dab7e630e6006a912e",
-      "date": "2026-12-27T05:29:40Z"
+      "sha": "ced2dc2069dfd79001b2ff5a71b0c472ed213c62",
+      "date": "2026-12-27T22:06:08Z"
      }
     }
    ],
@@ -340,19 +370,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-27T11:44:23+00:00",
+ "generated_at": "2026-12-28T14:08:44+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-aneel",
-  "commit": "e6a41410e136da671dbb6f7c537b7e1ac6a14e77",
-  "run_id": "52103457830"
+  "commit": "533225a39ab8b909a81723e63a65031e5fcfb21f",
+  "run_id": "52311759511"
  },
  "ficha": {
-  "id": "sha256:dea59a956fd78809a249f3aa2223a0ee3e68ddd571c4a49680ba3ea24e34440e",
+  "id": "sha256:4469b6ac92a005750b2279371ba9c63072986081b09baa255b5758f44a6e0d31",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=termo-de-intimacao-ti",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-aneel/main/docs/data/fichas/termo-de-intimacao-ti.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'termo-de-intimacao-ti' (ANEEL), 2026-12-27, sha256:dea59a956fd78809…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=termo-de-intimacao-ti",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'termo-de-intimacao-ti' (ANEEL), 2026-12-27, sha256:dea59a956fd78809…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=termo-de-intimacao-ti"
+   "en": "5L-TEP Layer 5 record of 'termo-de-intimacao-ti' (ANEEL), 2026-12-28, sha256:4469b6ac92a00575…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=termo-de-intimacao-ti",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'termo-de-intimacao-ti' (ANEEL), 2026-12-28, sha256:4469b6ac92a00575…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=termo-de-intimacao-ti"
   }
  }
 }
