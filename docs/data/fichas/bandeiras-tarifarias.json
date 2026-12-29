@@ -4,9 +4,9 @@
   "title": "Bandeiras Tarifárias",
   "id": "7f43a020-6dc5-44b8-80b4-d97eaa94436c",
   "resources": 6,
-  "last_change": "2026-12-27T22:05:06+00:00",
+  "last_change": "2026-12-29T01:45:11+00:00",
   "last_type": "NOT_FINGERPRINTED",
-  "entity": "https://dadosabertos.aneel.gov.br/dataset/7f43a020-6dc5-44b8-80b4-d97eaa94436c#c211c04b0512",
+  "entity": "https://dadosabertos.aneel.gov.br/dataset/7f43a020-6dc5-44b8-80b4-d97eaa94436c#76a84d1d9177",
   "portal_page": "https://dadosabertos.aneel.gov.br/dataset/bandeiras-tarifarias"
  },
  "qs": {
@@ -24,7 +24,7 @@
    "status": "missing",
    "reason": "l1_level0",
    "rate": null,
-   "evaluated_at": "2026-12-14T22:19:25+00:00",
+   "evaluated_at": "2026-12-28T12:47:13+00:00",
    "current": null,
    "facts": {
     "level": 0,
@@ -56,32 +56,24 @@
    "status": "valid",
    "reason": null,
    "rate": 1.0,
-   "evaluated_at": "2026-12-27T22:05:06+00:00",
+   "evaluated_at": "2026-12-29T01:45:11+00:00",
    "current": true,
    "facts": {
-    "observations": 45,
+    "observations": 47,
     "critical_in_window": 0,
-    "entity": "https://dadosabertos.aneel.gov.br/dataset/7f43a020-6dc5-44b8-80b4-d97eaa94436c#c211c04b0512"
+    "entity": "https://dadosabertos.aneel.gov.br/dataset/7f43a020-6dc5-44b8-80b4-d97eaa94436c#76a84d1d9177"
    },
-   "signals": [
-    {
-     "key": "L4:cross_check:bandeiras-tarifarias",
-     "count": 1,
-     "en": "unreconciled divergence in the independent cross-check",
-     "pt": "divergência não reconciliada no cross-check independente"
-    }
-   ]
+   "signals": []
   }
  },
  "findings": [
   {
    "layer": "L4",
-   "kind": "signal",
-   "key": "L4:cross_check:bandeiras-tarifarias",
-   "count": 1,
-   "when": null,
-   "en": "unreconciled divergence in the independent cross-check",
-   "pt": "divergência não reconciliada no cross-check independente"
+   "kind": "simultaneous",
+   "when": "2026-12-28T16:17:52+00:00",
+   "count": 12,
+   "en": "CONTENT_MOD in 12 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 12 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
   },
   {
    "layer": "L4",
@@ -165,23 +157,7 @@
   }
  ],
  "outcomes": {
-  "open": [
-   {
-    "key": "L4:cross_check:bandeiras-tarifarias",
-    "layer": "L4",
-    "first_reported": "2026-12-28T14:08:44+00:00",
-    "count": 1,
-    "evaluated_at": "2026-12-27T22:05:06+00:00",
-    "status": "reported",
-    "en": "unreconciled divergence in the independent cross-check",
-    "pt": "divergência não reconciliada no cross-check independente",
-    "digests": {
-     "5879ca80-b3bd-45b1-a135-d9b77c1d5b36": "a470305069a3b2571cfe1b41c11ef638ad0cd1bcabeeae955a20d670bf375cfa",
-     "0591b8f6-fe54-437b-b72b-1aa2efd46e42": "168e190f6ae8345ce7634ba70f6c2ea72e8ab9b7b08b0868ba84de5829cb36bb",
-     "e62b61dd-0a27-41b6-b1d2-19faa6c61501": "64ed8791af3fe32fe17e179a0c695ec69e1c955da410096ee2b6999b84e41832"
-    }
-   }
-  ],
+  "open": [],
   "closed": [
    {
     "layer": "L4",
@@ -277,6 +253,25 @@
     "dataset": "bandeiras-tarifarias",
     "outcome": "remediated_observed",
     "at": "2026-12-16T01:04:49+00:00"
+   },
+   {
+    "layer": "L4",
+    "first_reported": "2026-12-28T14:08:44+00:00",
+    "count": 1,
+    "evaluated_at": "2026-12-27T22:05:06+00:00",
+    "status": "remediated_observed",
+    "en": "unreconciled divergence in the independent cross-check",
+    "pt": "divergência não reconciliada no cross-check independente",
+    "digests": {
+     "5879ca80-b3bd-45b1-a135-d9b77c1d5b36": "a470305069a3b2571cfe1b41c11ef638ad0cd1bcabeeae955a20d670bf375cfa",
+     "0591b8f6-fe54-437b-b72b-1aa2efd46e42": "168e190f6ae8345ce7634ba70f6c2ea72e8ab9b7b08b0868ba84de5829cb36bb",
+     "e62b61dd-0a27-41b6-b1d2-19faa6c61501": "64ed8791af3fe32fe17e179a0c695ec69e1c955da410096ee2b6999b84e41832"
+    },
+    "first_change_seen": "2026-12-29T13:28:05+00:00",
+    "key": "L4:cross_check:bandeiras-tarifarias",
+    "dataset": "bandeiras-tarifarias",
+    "outcome": "remediated_observed",
+    "at": "2026-12-29T13:28:05+00:00"
    }
   ]
  },
@@ -284,22 +279,22 @@
   "L1": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-21T13:30:31+00:00",
+   "generated_at": "2026-12-28T15:06:50+00:00",
    "files": [
     {
      "path": "results/layer1_summary.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer1-aneel/main/results/layer1_summary.json",
      "commit": {
-      "sha": "a0c9e40baa889c0392fc07f62bd8033414da030d",
-      "date": "2026-12-21T13:30:32Z"
+      "sha": "5f27e9cb82cd4dffe18248fc1f66c644f39cf9b3",
+      "date": "2026-12-28T15:06:50Z"
      }
     },
     {
      "path": "results/validation.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer1-aneel/main/results/validation.json",
      "commit": {
-      "sha": "a0c9e40baa889c0392fc07f62bd8033414da030d",
-      "date": "2026-12-21T13:30:32Z"
+      "sha": "5f27e9cb82cd4dffe18248fc1f66c644f39cf9b3",
+      "date": "2026-12-28T15:06:50Z"
      }
     }
    ],
@@ -348,30 +343,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-28T05:59:21.978867+00:00",
+   "generated_at": "2026-12-29T01:45:37.805724+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/layer4.json",
      "commit": {
-      "sha": "dddb1796527c40fb1b75f06fa55975bb254bc054",
-      "date": "2026-12-28T05:59:22Z"
+      "sha": "56ba5ada0fce8c941f4c266949cb17cad44162c9",
+      "date": "2026-12-29T01:45:38Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "daba2e3104fd319c1be10146cc566691fc12f5c3",
-      "date": "2026-12-28T12:02:35Z"
+      "sha": "8d44579afdc5c072752e31c5d9767d2f25a8b250",
+      "date": "2026-12-29T11:26:41Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/data/hash_store.json",
      "commit": {
-      "sha": "ced2dc2069dfd79001b2ff5a71b0c472ed213c62",
-      "date": "2026-12-27T22:06:08Z"
+      "sha": "56ba5ada0fce8c941f4c266949cb17cad44162c9",
+      "date": "2026-12-29T01:45:38Z"
      }
     }
    ],
@@ -423,19 +418,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-28T14:08:44+00:00",
+ "generated_at": "2026-12-29T13:28:05+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-aneel",
-  "commit": "533225a39ab8b909a81723e63a65031e5fcfb21f",
-  "run_id": "52311759511"
+  "commit": "4928e1164ef81d9ed83fb00fda0d1471421d7231",
+  "run_id": "52530700779"
  },
  "ficha": {
-  "id": "sha256:a62c110589929daff6f247cde24c2aeb3d535d1d1e09df82e5b75e3e287cd6b5",
+  "id": "sha256:c514198d75521056fffd9d4b24ab5096d6717b8058fb8e12c192737b0248caca",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=bandeiras-tarifarias",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-aneel/main/docs/data/fichas/bandeiras-tarifarias.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'bandeiras-tarifarias' (ANEEL), 2026-12-28, sha256:a62c110589929daf…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=bandeiras-tarifarias",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'bandeiras-tarifarias' (ANEEL), 2026-12-28, sha256:a62c110589929daf…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=bandeiras-tarifarias"
+   "en": "5L-TEP Layer 5 record of 'bandeiras-tarifarias' (ANEEL), 2026-12-29, sha256:c514198d75521056…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=bandeiras-tarifarias",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'bandeiras-tarifarias' (ANEEL), 2026-12-29, sha256:c514198d75521056…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=bandeiras-tarifarias"
   }
  }
 }
