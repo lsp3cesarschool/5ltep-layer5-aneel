@@ -4,7 +4,7 @@
   "title": "Capacidade Instalada por Unidade da Federação",
   "id": "cec20fdd-97e4-40a8-870f-c63339f5d8b7",
   "resources": 2,
-  "last_change": "2026-12-29T01:45:11+00:00",
+  "last_change": "2026-12-30T05:59:50+00:00",
   "last_type": "NOT_FINGERPRINTED",
   "entity": "https://dadosabertos.aneel.gov.br/dataset/cec20fdd-97e4-40a8-870f-c63339f5d8b7#b0fa367e9e91",
   "portal_page": "https://dadosabertos.aneel.gov.br/dataset/capacidade-instalada-por-unidade-da-federacao"
@@ -64,10 +64,10 @@
    "status": "valid",
    "reason": null,
    "rate": 1.0,
-   "evaluated_at": "2026-12-29T01:45:11+00:00",
+   "evaluated_at": "2026-12-30T05:59:50+00:00",
    "current": true,
    "facts": {
-    "observations": 47,
+    "observations": 50,
     "critical_in_window": 0,
     "entity": "https://dadosabertos.aneel.gov.br/dataset/cec20fdd-97e4-40a8-870f-c63339f5d8b7#b0fa367e9e91"
    },
@@ -107,14 +107,14 @@
   "L2": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-23T11:43:08+00:00",
+   "generated_at": "2026-12-30T12:06:55+00:00",
    "files": [
     {
      "path": "docs/data/layer2.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer2-aneel/main/docs/data/layer2.json",
      "commit": {
-      "sha": "a497d340e26288229169a42126d04692ffacc552",
-      "date": "2026-12-23T11:43:30Z"
+      "sha": "d4d085f9651d35aa97905e6c913742e71b85f9d8",
+      "date": "2026-12-30T12:07:20Z"
      }
     }
    ],
@@ -147,30 +147,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-29T01:45:37.805724+00:00",
+   "generated_at": "2026-12-30T06:00:52.618099+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/layer4.json",
      "commit": {
-      "sha": "56ba5ada0fce8c941f4c266949cb17cad44162c9",
-      "date": "2026-12-29T01:45:38Z"
+      "sha": "84400a00647fc4e691a5d14cf2998f5b5f8176aa",
+      "date": "2026-12-30T06:00:53Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "8d44579afdc5c072752e31c5d9767d2f25a8b250",
-      "date": "2026-12-29T11:26:41Z"
+      "sha": "d7f03846e13fbb6450853e4cbe8697ab9769f87d",
+      "date": "2026-12-30T11:01:17Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/data/hash_store.json",
      "commit": {
-      "sha": "56ba5ada0fce8c941f4c266949cb17cad44162c9",
-      "date": "2026-12-29T01:45:38Z"
+      "sha": "84400a00647fc4e691a5d14cf2998f5b5f8176aa",
+      "date": "2026-12-30T06:00:53Z"
      }
     }
    ],
@@ -222,19 +222,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-29T13:28:05+00:00",
+ "generated_at": "2026-12-30T12:45:57+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-aneel",
-  "commit": "4928e1164ef81d9ed83fb00fda0d1471421d7231",
-  "run_id": "52530700779"
+  "commit": "96bf1c0420624463fe41f260f78ccb18752a8335",
+  "run_id": "52752821089"
  },
  "ficha": {
-  "id": "sha256:240ffeb64d529d23d66e29b210a75539bacca63dee2ad4327194bfc332a4eda6",
+  "id": "sha256:67bf6a9028192381080b4afe9c34412edc113644eb8d5c7947ea445f6b179fb8",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=capacidade-instalada-por-unidade-da-federacao",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-aneel/main/docs/data/fichas/capacidade-instalada-por-unidade-da-federacao.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'capacidade-instalada-por-unidade-da-federacao' (ANEEL), 2026-12-29, sha256:240ffeb64d529d23…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=capacidade-instalada-por-unidade-da-federacao",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'capacidade-instalada-por-unidade-da-federacao' (ANEEL), 2026-12-29, sha256:240ffeb64d529d23…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=capacidade-instalada-por-unidade-da-federacao"
+   "en": "5L-TEP Layer 5 record of 'capacidade-instalada-por-unidade-da-federacao' (ANEEL), 2026-12-30, sha256:67bf6a9028192381…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=capacidade-instalada-por-unidade-da-federacao",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'capacidade-instalada-por-unidade-da-federacao' (ANEEL), 2026-12-30, sha256:67bf6a9028192381…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=capacidade-instalada-por-unidade-da-federacao"
   }
  }
 }

@@ -4,9 +4,9 @@
   "title": "SIGA - Sistema de Informações de Geração da ANEEL",
   "id": "6d90b77c-c5f5-4d81-bdec-7bc619494bb9",
   "resources": 5,
-  "last_change": "2026-12-29T01:45:11+00:00",
+  "last_change": "2026-12-29T23:25:37+00:00",
   "last_type": "NOT_FINGERPRINTED",
-  "entity": "https://dadosabertos.aneel.gov.br/dataset/6d90b77c-c5f5-4d81-bdec-7bc619494bb9#a1769975f3ed",
+  "entity": "https://dadosabertos.aneel.gov.br/dataset/6d90b77c-c5f5-4d81-bdec-7bc619494bb9#34cedc8ffb56",
   "portal_page": "https://dadosabertos.aneel.gov.br/dataset/siga-sistema-de-informacoes-de-geracao-da-aneel"
  },
  "qs": {
@@ -46,8 +46,8 @@
    "status": "valid",
    "reason": null,
    "rate": 0.9886403905973147,
-   "evaluated_at": "2026-12-23T11:43:06+00:00",
-   "current": false,
+   "evaluated_at": "2026-12-30T12:06:53+00:00",
+   "current": true,
    "facts": {
     "rules": [
      "cgh-above-5000-kw",
@@ -93,21 +93,14 @@
    "status": "valid",
    "reason": null,
    "rate": 1.0,
-   "evaluated_at": "2026-12-29T01:45:11+00:00",
+   "evaluated_at": "2026-12-30T05:59:50+00:00",
    "current": true,
    "facts": {
-    "observations": 47,
+    "observations": 50,
     "critical_in_window": 0,
-    "entity": "https://dadosabertos.aneel.gov.br/dataset/6d90b77c-c5f5-4d81-bdec-7bc619494bb9#a1769975f3ed"
+    "entity": "https://dadosabertos.aneel.gov.br/dataset/6d90b77c-c5f5-4d81-bdec-7bc619494bb9#34cedc8ffb56"
    },
-   "signals": [
-    {
-     "key": "L4:cross_check:siga-sistema-de-informacoes-de-geracao-da-aneel",
-     "count": 1,
-     "en": "unreconciled divergence in the independent cross-check",
-     "pt": "divergência não reconciliada no cross-check independente"
-    }
-   ]
+   "signals": []
   }
  },
  "findings": [
@@ -140,12 +133,11 @@
   },
   {
    "layer": "L4",
-   "kind": "signal",
-   "key": "L4:cross_check:siga-sistema-de-informacoes-de-geracao-da-aneel",
-   "count": 1,
-   "when": null,
-   "en": "unreconciled divergence in the independent cross-check",
-   "pt": "divergência não reconciliada no cross-check independente"
+   "kind": "simultaneous",
+   "when": "2026-12-29T14:53:14+00:00",
+   "count": 7,
+   "en": "CONTENT_MOD in 7 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 7 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
   },
   {
    "layer": "L4",
@@ -644,7 +636,7 @@
     "first_reported": "2026-12-23T12:14:05+00:00",
     "count": 73,
     "evaluated_at": "2026-12-23T11:43:06+00:00",
-    "status": "not_reassessed",
+    "status": "changed_signal_persists",
     "en": "73 signal(s) of rule 'Small hydropower plant (PCH) outside 5,000-30,000 kW' in 534 check(s)",
     "pt": "73 sinal(is) da regra 'Pequena central hidrelétrica (PCH) fora da faixa de 5.000 a 30.000 kW' em 534 verificação(ões)",
     "digests": {
@@ -659,7 +651,7 @@
     "first_reported": "2026-12-23T12:14:05+00:00",
     "count": 5,
     "evaluated_at": "2026-12-23T11:43:06+00:00",
-    "status": "not_reassessed",
+    "status": "changed_signal_persists",
     "en": "5 signal(s) of rule 'Physical guarantee above the granted power' in 24767 check(s)",
     "pt": "5 sinal(is) da regra 'Garantia física maior que a potência outorgada' em 24767 verificação(ões)",
     "digests": {
@@ -674,7 +666,7 @@
     "first_reported": "2026-12-23T12:14:05+00:00",
     "count": 499,
     "evaluated_at": "2026-12-23T11:43:06+00:00",
-    "status": "not_reassessed",
+    "status": "changed_signal_persists",
     "en": "499 signal(s) of rule 'Plant coordinates missing or outside Brazil' in 24767 check(s)",
     "pt": "499 sinal(is) da regra 'Coordenada da usina ausente ou fora do Brasil' em 24767 verificação(ões)",
     "digests": {
@@ -682,21 +674,6 @@
      "2f65a1b0-19b8-4360-8238-b34ab4693d55": "ea535661bca05d4be6965739004157e31e3934d53c0e468c361c95ecc1404ac6"
     },
     "first_change_seen": "2026-12-24T12:22:11+00:00"
-   },
-   {
-    "key": "L4:cross_check:siga-sistema-de-informacoes-de-geracao-da-aneel",
-    "layer": "L4",
-    "first_reported": "2026-12-28T14:08:44+00:00",
-    "count": 1,
-    "evaluated_at": "2026-12-27T22:05:06+00:00",
-    "status": "changed_signal_persists",
-    "en": "unreconciled divergence in the independent cross-check",
-    "pt": "divergência não reconciliada no cross-check independente",
-    "digests": {
-     "11ec447d-698d-4ab8-977f-b424d5deee6a": "13ca5deb86617ded0735ca74b9b39b8033a7fb4450e8586824e492e53efa7825",
-     "2f65a1b0-19b8-4360-8238-b34ab4693d55": "ea535661bca05d4be6965739004157e31e3934d53c0e468c361c95ecc1404ac6"
-    },
-    "first_change_seen": "2026-12-29T13:28:05+00:00"
    }
   ],
   "closed": [
@@ -987,6 +964,24 @@
     "dataset": "siga-sistema-de-informacoes-de-geracao-da-aneel",
     "outcome": "remediated_observed",
     "at": "2026-12-27T11:44:23+00:00"
+   },
+   {
+    "layer": "L4",
+    "first_reported": "2026-12-28T14:08:44+00:00",
+    "count": 1,
+    "evaluated_at": "2026-12-27T22:05:06+00:00",
+    "status": "remediated_observed",
+    "en": "unreconciled divergence in the independent cross-check",
+    "pt": "divergência não reconciliada no cross-check independente",
+    "digests": {
+     "11ec447d-698d-4ab8-977f-b424d5deee6a": "13ca5deb86617ded0735ca74b9b39b8033a7fb4450e8586824e492e53efa7825",
+     "2f65a1b0-19b8-4360-8238-b34ab4693d55": "ea535661bca05d4be6965739004157e31e3934d53c0e468c361c95ecc1404ac6"
+    },
+    "first_change_seen": "2026-12-29T13:28:05+00:00",
+    "key": "L4:cross_check:siga-sistema-de-informacoes-de-geracao-da-aneel",
+    "dataset": "siga-sistema-de-informacoes-de-geracao-da-aneel",
+    "outcome": "remediated_observed",
+    "at": "2026-12-30T12:45:57+00:00"
    }
   ]
  },
@@ -1018,14 +1013,14 @@
   "L2": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-23T11:43:08+00:00",
+   "generated_at": "2026-12-30T12:06:55+00:00",
    "files": [
     {
      "path": "docs/data/layer2.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer2-aneel/main/docs/data/layer2.json",
      "commit": {
-      "sha": "a497d340e26288229169a42126d04692ffacc552",
-      "date": "2026-12-23T11:43:30Z"
+      "sha": "d4d085f9651d35aa97905e6c913742e71b85f9d8",
+      "date": "2026-12-30T12:07:20Z"
      }
     }
    ],
@@ -1058,30 +1053,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-29T01:45:37.805724+00:00",
+   "generated_at": "2026-12-30T06:00:52.618099+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/layer4.json",
      "commit": {
-      "sha": "56ba5ada0fce8c941f4c266949cb17cad44162c9",
-      "date": "2026-12-29T01:45:38Z"
+      "sha": "84400a00647fc4e691a5d14cf2998f5b5f8176aa",
+      "date": "2026-12-30T06:00:53Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "8d44579afdc5c072752e31c5d9767d2f25a8b250",
-      "date": "2026-12-29T11:26:41Z"
+      "sha": "d7f03846e13fbb6450853e4cbe8697ab9769f87d",
+      "date": "2026-12-30T11:01:17Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/data/hash_store.json",
      "commit": {
-      "sha": "56ba5ada0fce8c941f4c266949cb17cad44162c9",
-      "date": "2026-12-29T01:45:38Z"
+      "sha": "84400a00647fc4e691a5d14cf2998f5b5f8176aa",
+      "date": "2026-12-30T06:00:53Z"
      }
     }
    ],
@@ -1133,19 +1128,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-29T13:28:05+00:00",
+ "generated_at": "2026-12-30T12:45:57+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-aneel",
-  "commit": "4928e1164ef81d9ed83fb00fda0d1471421d7231",
-  "run_id": "52530700779"
+  "commit": "96bf1c0420624463fe41f260f78ccb18752a8335",
+  "run_id": "52752821089"
  },
  "ficha": {
-  "id": "sha256:8c9d5636bad538524b220aea56dfb00410585b9fe1e5bceba2c62ccb74acf089",
+  "id": "sha256:f8c5b9a5749ea4637970263a6323c5913bb16eaf60a53dc58373456397f3c1be",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=siga-sistema-de-informacoes-de-geracao-da-aneel",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-aneel/main/docs/data/fichas/siga-sistema-de-informacoes-de-geracao-da-aneel.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'siga-sistema-de-informacoes-de-geracao-da-aneel' (ANEEL), 2026-12-29, sha256:8c9d5636bad53852…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=siga-sistema-de-informacoes-de-geracao-da-aneel",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'siga-sistema-de-informacoes-de-geracao-da-aneel' (ANEEL), 2026-12-29, sha256:8c9d5636bad53852…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=siga-sistema-de-informacoes-de-geracao-da-aneel"
+   "en": "5L-TEP Layer 5 record of 'siga-sistema-de-informacoes-de-geracao-da-aneel' (ANEEL), 2026-12-30, sha256:f8c5b9a5749ea463…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=siga-sistema-de-informacoes-de-geracao-da-aneel",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'siga-sistema-de-informacoes-de-geracao-da-aneel' (ANEEL), 2026-12-30, sha256:f8c5b9a5749ea463…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=siga-sistema-de-informacoes-de-geracao-da-aneel"
   }
  }
 }

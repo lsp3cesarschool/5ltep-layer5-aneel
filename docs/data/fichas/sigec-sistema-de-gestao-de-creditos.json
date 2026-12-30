@@ -4,9 +4,9 @@
   "title": "SIGEC - Sistema de Gestão de Créditos",
   "id": "da3d8da5-bdc0-471a-b57e-09e49f557c9a",
   "resources": 5,
-  "last_change": "2026-12-29T01:45:11+00:00",
-  "last_type": "NOT_FINGERPRINTED",
-  "entity": "https://dadosabertos.aneel.gov.br/dataset/da3d8da5-bdc0-471a-b57e-09e49f557c9a#594f26c76492",
+  "last_change": "2026-12-30T05:59:50+00:00",
+  "last_type": "CONTENT_MOD",
+  "entity": "https://dadosabertos.aneel.gov.br/dataset/da3d8da5-bdc0-471a-b57e-09e49f557c9a#1e1ede3e425a",
   "portal_page": "https://dadosabertos.aneel.gov.br/dataset/sigec-sistema-de-gestao-de-creditos"
  },
  "qs": {
@@ -56,32 +56,24 @@
    "status": "valid",
    "reason": null,
    "rate": 1.0,
-   "evaluated_at": "2026-12-29T01:45:11+00:00",
+   "evaluated_at": "2026-12-30T05:59:50+00:00",
    "current": true,
    "facts": {
-    "observations": 47,
+    "observations": 50,
     "critical_in_window": 0,
-    "entity": "https://dadosabertos.aneel.gov.br/dataset/da3d8da5-bdc0-471a-b57e-09e49f557c9a#594f26c76492"
+    "entity": "https://dadosabertos.aneel.gov.br/dataset/da3d8da5-bdc0-471a-b57e-09e49f557c9a#1e1ede3e425a"
    },
-   "signals": [
-    {
-     "key": "L4:cross_check:sigec-sistema-de-gestao-de-creditos",
-     "count": 1,
-     "en": "unreconciled divergence in the independent cross-check",
-     "pt": "divergência não reconciliada no cross-check independente"
-    }
-   ]
+   "signals": []
   }
  },
  "findings": [
   {
    "layer": "L4",
-   "kind": "signal",
-   "key": "L4:cross_check:sigec-sistema-de-gestao-de-creditos",
-   "count": 1,
-   "when": null,
-   "en": "unreconciled divergence in the independent cross-check",
-   "pt": "divergência não reconciliada no cross-check independente"
+   "kind": "simultaneous",
+   "when": "2026-12-29T14:53:14+00:00",
+   "count": 7,
+   "en": "CONTENT_MOD in 7 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 7 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
   },
   {
    "layer": "L4",
@@ -453,23 +445,7 @@
   }
  ],
  "outcomes": {
-  "open": [
-   {
-    "key": "L4:cross_check:sigec-sistema-de-gestao-de-creditos",
-    "layer": "L4",
-    "first_reported": "2026-12-27T11:44:23+00:00",
-    "count": 1,
-    "evaluated_at": "2026-12-27T05:29:15+00:00",
-    "status": "changed_signal_persists",
-    "en": "unreconciled divergence in the independent cross-check",
-    "pt": "divergência não reconciliada no cross-check independente",
-    "digests": {
-     "eca732ac-4f08-401f-b1cf-f9eff88a9b20": "87248dea4453e6c17b40df03e5e2b88055363fb43b9d8988c33883b277383192",
-     "0bf361e5-dc58-4380-95f0-b61a55ec3423": "e052672062ecdf43ba35052ff1a98ddf82316306399cde08267a5a9ce94d4fb2"
-    },
-    "first_change_seen": "2026-12-28T14:08:44+00:00"
-   }
-  ],
+  "open": [],
   "closed": [
    {
     "layer": "L4",
@@ -704,6 +680,24 @@
     "dataset": "sigec-sistema-de-gestao-de-creditos",
     "outcome": "remediated_observed",
     "at": "2026-12-23T12:14:05+00:00"
+   },
+   {
+    "layer": "L4",
+    "first_reported": "2026-12-27T11:44:23+00:00",
+    "count": 1,
+    "evaluated_at": "2026-12-27T05:29:15+00:00",
+    "status": "remediated_observed",
+    "en": "unreconciled divergence in the independent cross-check",
+    "pt": "divergência não reconciliada no cross-check independente",
+    "digests": {
+     "eca732ac-4f08-401f-b1cf-f9eff88a9b20": "87248dea4453e6c17b40df03e5e2b88055363fb43b9d8988c33883b277383192",
+     "0bf361e5-dc58-4380-95f0-b61a55ec3423": "e052672062ecdf43ba35052ff1a98ddf82316306399cde08267a5a9ce94d4fb2"
+    },
+    "first_change_seen": "2026-12-28T14:08:44+00:00",
+    "key": "L4:cross_check:sigec-sistema-de-gestao-de-creditos",
+    "dataset": "sigec-sistema-de-gestao-de-creditos",
+    "outcome": "remediated_observed",
+    "at": "2026-12-30T12:45:57+00:00"
    }
   ]
  },
@@ -735,14 +729,14 @@
   "L2": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-23T11:43:08+00:00",
+   "generated_at": "2026-12-30T12:06:55+00:00",
    "files": [
     {
      "path": "docs/data/layer2.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer2-aneel/main/docs/data/layer2.json",
      "commit": {
-      "sha": "a497d340e26288229169a42126d04692ffacc552",
-      "date": "2026-12-23T11:43:30Z"
+      "sha": "d4d085f9651d35aa97905e6c913742e71b85f9d8",
+      "date": "2026-12-30T12:07:20Z"
      }
     }
    ],
@@ -775,30 +769,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-29T01:45:37.805724+00:00",
+   "generated_at": "2026-12-30T06:00:52.618099+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/layer4.json",
      "commit": {
-      "sha": "56ba5ada0fce8c941f4c266949cb17cad44162c9",
-      "date": "2026-12-29T01:45:38Z"
+      "sha": "84400a00647fc4e691a5d14cf2998f5b5f8176aa",
+      "date": "2026-12-30T06:00:53Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "8d44579afdc5c072752e31c5d9767d2f25a8b250",
-      "date": "2026-12-29T11:26:41Z"
+      "sha": "d7f03846e13fbb6450853e4cbe8697ab9769f87d",
+      "date": "2026-12-30T11:01:17Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/data/hash_store.json",
      "commit": {
-      "sha": "56ba5ada0fce8c941f4c266949cb17cad44162c9",
-      "date": "2026-12-29T01:45:38Z"
+      "sha": "84400a00647fc4e691a5d14cf2998f5b5f8176aa",
+      "date": "2026-12-30T06:00:53Z"
      }
     }
    ],
@@ -850,19 +844,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-29T13:28:05+00:00",
+ "generated_at": "2026-12-30T12:45:57+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-aneel",
-  "commit": "4928e1164ef81d9ed83fb00fda0d1471421d7231",
-  "run_id": "52530700779"
+  "commit": "96bf1c0420624463fe41f260f78ccb18752a8335",
+  "run_id": "52752821089"
  },
  "ficha": {
-  "id": "sha256:5cd17baeb33df63e433f7e94978bdbacd60e73d0d26924c73c3e809d4e167078",
+  "id": "sha256:8c71dbb873841190537e5944202f89bb2186cff1f1322c3bff885fd040537339",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=sigec-sistema-de-gestao-de-creditos",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-aneel/main/docs/data/fichas/sigec-sistema-de-gestao-de-creditos.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'sigec-sistema-de-gestao-de-creditos' (ANEEL), 2026-12-29, sha256:5cd17baeb33df63e…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=sigec-sistema-de-gestao-de-creditos",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'sigec-sistema-de-gestao-de-creditos' (ANEEL), 2026-12-29, sha256:5cd17baeb33df63e…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=sigec-sistema-de-gestao-de-creditos"
+   "en": "5L-TEP Layer 5 record of 'sigec-sistema-de-gestao-de-creditos' (ANEEL), 2026-12-30, sha256:8c71dbb873841190…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=sigec-sistema-de-gestao-de-creditos",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'sigec-sistema-de-gestao-de-creditos' (ANEEL), 2026-12-30, sha256:8c71dbb873841190…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=sigec-sistema-de-gestao-de-creditos"
   }
  }
 }
