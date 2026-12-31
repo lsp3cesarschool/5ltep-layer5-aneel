@@ -56,10 +56,10 @@
    "status": "valid",
    "reason": null,
    "rate": 1.0,
-   "evaluated_at": "2026-12-30T05:59:50+00:00",
+   "evaluated_at": "2026-12-31T06:00:26+00:00",
    "current": true,
    "facts": {
-    "observations": 50,
+    "observations": 52,
     "critical_in_window": 0,
     "entity": "https://dadosabertos.aneel.gov.br/dataset/77ec79dc-9ef0-4e50-8dfc-7c3bc7c26caf#da6561a4bccd"
    },
@@ -139,30 +139,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-30T06:00:52.618099+00:00",
+   "generated_at": "2026-12-31T06:01:45.624783+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/layer4.json",
      "commit": {
-      "sha": "84400a00647fc4e691a5d14cf2998f5b5f8176aa",
-      "date": "2026-12-30T06:00:53Z"
+      "sha": "c113aabb39ad67e4e274301c93f74dd8f5541b2a",
+      "date": "2026-12-31T06:01:46Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "d7f03846e13fbb6450853e4cbe8697ab9769f87d",
-      "date": "2026-12-30T11:01:17Z"
+      "sha": "cc9fcf6e88980c6909d7fcb6aae1de786f27e704",
+      "date": "2026-12-31T11:23:22Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/data/hash_store.json",
      "commit": {
-      "sha": "84400a00647fc4e691a5d14cf2998f5b5f8176aa",
-      "date": "2026-12-30T06:00:53Z"
+      "sha": "c113aabb39ad67e4e274301c93f74dd8f5541b2a",
+      "date": "2026-12-31T06:01:46Z"
      }
     }
    ],
@@ -214,19 +214,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-30T12:45:57+00:00",
+ "generated_at": "2026-12-31T13:00:51+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-aneel",
-  "commit": "96bf1c0420624463fe41f260f78ccb18752a8335",
-  "run_id": "52752821089"
+  "commit": "6c1e7fda2095f8f26bfa371c23136c49406092fc",
+  "run_id": "52969157718"
  },
  "ficha": {
-  "id": "sha256:6d0e945c3f6a6085faef6186b47727e881eb659b22b0651c681b074c8d3c5722",
+  "id": "sha256:e59274b5f2b3f6975d3d87c5a70e98f8ad1a8d1e358c751efafb5285dd1f29aa",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=projetos-res-n-316-2008-219-2006-e-anteriores",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-aneel/main/docs/data/fichas/projetos-res-n-316-2008-219-2006-e-anteriores.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'projetos-res-n-316-2008-219-2006-e-anteriores' (ANEEL), 2026-12-30, sha256:6d0e945c3f6a6085…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=projetos-res-n-316-2008-219-2006-e-anteriores",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'projetos-res-n-316-2008-219-2006-e-anteriores' (ANEEL), 2026-12-30, sha256:6d0e945c3f6a6085…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=projetos-res-n-316-2008-219-2006-e-anteriores"
+   "en": "5L-TEP Layer 5 record of 'projetos-res-n-316-2008-219-2006-e-anteriores' (ANEEL), 2026-12-31, sha256:e59274b5f2b3f697…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=projetos-res-n-316-2008-219-2006-e-anteriores",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'projetos-res-n-316-2008-219-2006-e-anteriores' (ANEEL), 2026-12-31, sha256:e59274b5f2b3f697…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=projetos-res-n-316-2008-219-2006-e-anteriores"
   }
  }
 }

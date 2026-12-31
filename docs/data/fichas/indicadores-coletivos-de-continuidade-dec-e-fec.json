@@ -4,7 +4,7 @@
   "title": "Indicadores Coletivos de Continuidade (DEC e FEC)",
   "id": "d5f0712e-62f6-4736-8dff-9991f10758a7",
   "resources": 17,
-  "last_change": "2026-12-30T05:59:50+00:00",
+  "last_change": "2026-12-31T06:00:26+00:00",
   "last_type": "NOT_FINGERPRINTED",
   "entity": "https://dadosabertos.aneel.gov.br/dataset/d5f0712e-62f6-4736-8dff-9991f10758a7#bfa7c193fc39",
   "portal_page": "https://dadosabertos.aneel.gov.br/dataset/indicadores-coletivos-de-continuidade-dec-e-fec"
@@ -64,10 +64,10 @@
    "status": "valid",
    "reason": null,
    "rate": 1.0,
-   "evaluated_at": "2026-12-30T05:59:50+00:00",
+   "evaluated_at": "2026-12-31T06:00:26+00:00",
    "current": true,
    "facts": {
-    "observations": 50,
+    "observations": 52,
     "critical_in_window": 0,
     "entity": "https://dadosabertos.aneel.gov.br/dataset/d5f0712e-62f6-4736-8dff-9991f10758a7#bfa7c193fc39"
    },
@@ -244,30 +244,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-30T06:00:52.618099+00:00",
+   "generated_at": "2026-12-31T06:01:45.624783+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/layer4.json",
      "commit": {
-      "sha": "84400a00647fc4e691a5d14cf2998f5b5f8176aa",
-      "date": "2026-12-30T06:00:53Z"
+      "sha": "c113aabb39ad67e4e274301c93f74dd8f5541b2a",
+      "date": "2026-12-31T06:01:46Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "d7f03846e13fbb6450853e4cbe8697ab9769f87d",
-      "date": "2026-12-30T11:01:17Z"
+      "sha": "cc9fcf6e88980c6909d7fcb6aae1de786f27e704",
+      "date": "2026-12-31T11:23:22Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/data/hash_store.json",
      "commit": {
-      "sha": "84400a00647fc4e691a5d14cf2998f5b5f8176aa",
-      "date": "2026-12-30T06:00:53Z"
+      "sha": "c113aabb39ad67e4e274301c93f74dd8f5541b2a",
+      "date": "2026-12-31T06:01:46Z"
      }
     }
    ],
@@ -319,19 +319,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-30T12:45:57+00:00",
+ "generated_at": "2026-12-31T13:00:51+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-aneel",
-  "commit": "96bf1c0420624463fe41f260f78ccb18752a8335",
-  "run_id": "52752821089"
+  "commit": "6c1e7fda2095f8f26bfa371c23136c49406092fc",
+  "run_id": "52969157718"
  },
  "ficha": {
-  "id": "sha256:a3f1f57f44a3a5c3c9dae73d00d854f2118fa6cbf9b699e827a94081d38d8842",
+  "id": "sha256:0cfd9dfa78e22c333c5a8683b39fb3711aea8bc24e99a1f18a92720f3a420ce0",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=indicadores-coletivos-de-continuidade-dec-e-fec",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-aneel/main/docs/data/fichas/indicadores-coletivos-de-continuidade-dec-e-fec.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'indicadores-coletivos-de-continuidade-dec-e-fec' (ANEEL), 2026-12-30, sha256:a3f1f57f44a3a5c3…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=indicadores-coletivos-de-continuidade-dec-e-fec",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'indicadores-coletivos-de-continuidade-dec-e-fec' (ANEEL), 2026-12-30, sha256:a3f1f57f44a3a5c3…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=indicadores-coletivos-de-continuidade-dec-e-fec"
+   "en": "5L-TEP Layer 5 record of 'indicadores-coletivos-de-continuidade-dec-e-fec' (ANEEL), 2026-12-31, sha256:0cfd9dfa78e22c33…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=indicadores-coletivos-de-continuidade-dec-e-fec",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'indicadores-coletivos-de-continuidade-dec-e-fec' (ANEEL), 2026-12-31, sha256:0cfd9dfa78e22c33…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=indicadores-coletivos-de-continuidade-dec-e-fec"
   }
  }
 }
