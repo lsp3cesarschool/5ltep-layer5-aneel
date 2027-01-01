@@ -4,9 +4,9 @@
   "title": "SIGA - Sistema de Informações de Geração da ANEEL",
   "id": "6d90b77c-c5f5-4d81-bdec-7bc619494bb9",
   "resources": 5,
-  "last_change": "2026-12-31T06:00:26+00:00",
-  "last_type": "NOT_FINGERPRINTED",
-  "entity": "https://dadosabertos.aneel.gov.br/dataset/6d90b77c-c5f5-4d81-bdec-7bc619494bb9#cc296528c34a",
+  "last_change": "2026-12-31T14:18:18+00:00",
+  "last_type": "CONTENT_MOD",
+  "entity": "https://dadosabertos.aneel.gov.br/dataset/6d90b77c-c5f5-4d81-bdec-7bc619494bb9#a5865e9ed508",
   "portal_page": "https://dadosabertos.aneel.gov.br/dataset/siga-sistema-de-informacoes-de-geracao-da-aneel"
  },
  "qs": {
@@ -93,21 +93,14 @@
    "status": "valid",
    "reason": null,
    "rate": 1.0,
-   "evaluated_at": "2026-12-31T06:00:26+00:00",
+   "evaluated_at": "2026-12-31T14:18:18+00:00",
    "current": true,
    "facts": {
-    "observations": 52,
+    "observations": 53,
     "critical_in_window": 0,
-    "entity": "https://dadosabertos.aneel.gov.br/dataset/6d90b77c-c5f5-4d81-bdec-7bc619494bb9#cc296528c34a"
+    "entity": "https://dadosabertos.aneel.gov.br/dataset/6d90b77c-c5f5-4d81-bdec-7bc619494bb9#a5865e9ed508"
    },
-   "signals": [
-    {
-     "key": "L4:cross_check:siga-sistema-de-informacoes-de-geracao-da-aneel",
-     "count": 1,
-     "en": "unreconciled divergence in the independent cross-check",
-     "pt": "divergência não reconciliada no cross-check independente"
-    }
-   ]
+   "signals": []
   }
  },
  "findings": [
@@ -140,12 +133,11 @@
   },
   {
    "layer": "L4",
-   "kind": "signal",
-   "key": "L4:cross_check:siga-sistema-de-informacoes-de-geracao-da-aneel",
-   "count": 1,
-   "when": null,
-   "en": "unreconciled divergence in the independent cross-check",
-   "pt": "divergência não reconciliada no cross-check independente"
+   "kind": "simultaneous",
+   "when": "2026-12-31T14:18:18+00:00",
+   "count": 8,
+   "en": "CONTENT_MOD in 8 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 8 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
   },
   {
    "layer": "L4",
@@ -642,14 +634,6 @@
    "count": 12,
    "en": "CONTENT_MOD in 12 datasets in the same monitoring cycle (probably one operational event)",
    "pt": "CONTENT_MOD em 12 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
-  },
-  {
-   "layer": "L4",
-   "kind": "simultaneous",
-   "when": "2026-10-03T11:33:04+00:00",
-   "count": 6,
-   "en": "CONTENT_MOD in 6 datasets in the same monitoring cycle (probably one operational event)",
-   "pt": "CONTENT_MOD em 6 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
   }
  ],
  "outcomes": {
@@ -698,20 +682,6 @@
      "2f65a1b0-19b8-4360-8238-b34ab4693d55": "ea535661bca05d4be6965739004157e31e3934d53c0e468c361c95ecc1404ac6"
     },
     "first_change_seen": "2026-12-24T12:22:11+00:00"
-   },
-   {
-    "key": "L4:cross_check:siga-sistema-de-informacoes-de-geracao-da-aneel",
-    "layer": "L4",
-    "first_reported": "2026-12-31T13:00:51+00:00",
-    "count": 1,
-    "evaluated_at": "2026-12-31T06:00:26+00:00",
-    "status": "reported",
-    "en": "unreconciled divergence in the independent cross-check",
-    "pt": "divergência não reconciliada no cross-check independente",
-    "digests": {
-     "11ec447d-698d-4ab8-977f-b424d5deee6a": "13ca5deb86617ded0735ca74b9b39b8033a7fb4450e8586824e492e53efa7825",
-     "2f65a1b0-19b8-4360-8238-b34ab4693d55": "ea535661bca05d4be6965739004157e31e3934d53c0e468c361c95ecc1404ac6"
-    }
    }
   ],
   "closed": [
@@ -1020,6 +990,24 @@
     "dataset": "siga-sistema-de-informacoes-de-geracao-da-aneel",
     "outcome": "remediated_observed",
     "at": "2026-12-30T12:45:57+00:00"
+   },
+   {
+    "layer": "L4",
+    "first_reported": "2026-12-31T13:00:51+00:00",
+    "count": 1,
+    "evaluated_at": "2026-12-31T06:00:26+00:00",
+    "status": "remediated_observed",
+    "en": "unreconciled divergence in the independent cross-check",
+    "pt": "divergência não reconciliada no cross-check independente",
+    "digests": {
+     "11ec447d-698d-4ab8-977f-b424d5deee6a": "13ca5deb86617ded0735ca74b9b39b8033a7fb4450e8586824e492e53efa7825",
+     "2f65a1b0-19b8-4360-8238-b34ab4693d55": "ea535661bca05d4be6965739004157e31e3934d53c0e468c361c95ecc1404ac6"
+    },
+    "first_change_seen": "2027-01-01T13:35:37+00:00",
+    "key": "L4:cross_check:siga-sistema-de-informacoes-de-geracao-da-aneel",
+    "dataset": "siga-sistema-de-informacoes-de-geracao-da-aneel",
+    "outcome": "remediated_observed",
+    "at": "2027-01-01T13:35:37+00:00"
    }
   ]
  },
@@ -1091,30 +1079,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-31T06:01:45.624783+00:00",
+   "generated_at": "2027-01-01T06:34:15.059000+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/layer4.json",
      "commit": {
-      "sha": "c113aabb39ad67e4e274301c93f74dd8f5541b2a",
-      "date": "2026-12-31T06:01:46Z"
+      "sha": "599873c2ff528bf8525a98eee05f6d8eb792fff6",
+      "date": "2027-01-01T06:34:15Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "cc9fcf6e88980c6909d7fcb6aae1de786f27e704",
-      "date": "2026-12-31T11:23:22Z"
+      "sha": "704a3094aa3686f7adaa598d1798afe00636d912",
+      "date": "2027-01-01T11:36:09Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/data/hash_store.json",
      "commit": {
-      "sha": "c113aabb39ad67e4e274301c93f74dd8f5541b2a",
-      "date": "2026-12-31T06:01:46Z"
+      "sha": "2078a877e25fcd2a3baab1a4f502d16f24b83cdb",
+      "date": "2026-12-31T14:18:40Z"
      }
     }
    ],
@@ -1166,19 +1154,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-31T13:00:51+00:00",
+ "generated_at": "2027-01-01T13:35:37+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-aneel",
-  "commit": "6c1e7fda2095f8f26bfa371c23136c49406092fc",
-  "run_id": "52969157718"
+  "commit": "d0a2c63a3d7ea3070fc1bc38ce9ecf1d7e12f2dc",
+  "run_id": "53145900929"
  },
  "ficha": {
-  "id": "sha256:60bb44fe9023754513130ad4dbd487aa38e4b995ea27d6a94daa610f5ace7058",
+  "id": "sha256:6dbab7f9ec927328588b5e4d476aa1786c318b29bdcfb9e909eb45cc49293e9f",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=siga-sistema-de-informacoes-de-geracao-da-aneel",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-aneel/main/docs/data/fichas/siga-sistema-de-informacoes-de-geracao-da-aneel.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'siga-sistema-de-informacoes-de-geracao-da-aneel' (ANEEL), 2026-12-31, sha256:60bb44fe90237545…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=siga-sistema-de-informacoes-de-geracao-da-aneel",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'siga-sistema-de-informacoes-de-geracao-da-aneel' (ANEEL), 2026-12-31, sha256:60bb44fe90237545…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=siga-sistema-de-informacoes-de-geracao-da-aneel"
+   "en": "5L-TEP Layer 5 record of 'siga-sistema-de-informacoes-de-geracao-da-aneel' (ANEEL), 2027-01-01, sha256:6dbab7f9ec927328…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=siga-sistema-de-informacoes-de-geracao-da-aneel",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'siga-sistema-de-informacoes-de-geracao-da-aneel' (ANEEL), 2027-01-01, sha256:6dbab7f9ec927328…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=siga-sistema-de-informacoes-de-geracao-da-aneel"
   }
  }
 }
