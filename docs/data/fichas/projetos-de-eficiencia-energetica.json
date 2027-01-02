@@ -156,22 +156,22 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2027-01-01T06:34:15.059000+00:00",
+   "generated_at": "2027-01-02T05:52:59.543977+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/layer4.json",
      "commit": {
-      "sha": "599873c2ff528bf8525a98eee05f6d8eb792fff6",
-      "date": "2027-01-01T06:34:15Z"
+      "sha": "9578d6571bbaf8c0eeee4588db7d8c60a121b0fc",
+      "date": "2027-01-02T05:53:00Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-aneel/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "704a3094aa3686f7adaa598d1798afe00636d912",
-      "date": "2027-01-01T11:36:09Z"
+      "sha": "3af097365bab83fcae0a28d5949187bf697823e0",
+      "date": "2027-01-02T10:41:20Z"
      }
     },
     {
@@ -231,19 +231,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2027-01-01T13:35:37+00:00",
+ "generated_at": "2027-01-02T12:07:47+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-aneel",
-  "commit": "d0a2c63a3d7ea3070fc1bc38ce9ecf1d7e12f2dc",
-  "run_id": "53145900929"
+  "commit": "ab367bbfad0e310179f6139b2ef3ffd14e03a4dc",
+  "run_id": "53295125111"
  },
  "ficha": {
-  "id": "sha256:512562b9438803d9f92f9cc7b860bd987f59a1551615cdd8bb23e8a3a1090fc5",
+  "id": "sha256:22830a6bbcb3b5fe938fba740192ebb6dc484d2fb7bbf9480422d821e6cc6175",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=projetos-de-eficiencia-energetica",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-aneel/main/docs/data/fichas/projetos-de-eficiencia-energetica.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'projetos-de-eficiencia-energetica' (ANEEL), 2027-01-01, sha256:512562b9438803d9…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=projetos-de-eficiencia-energetica",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'projetos-de-eficiencia-energetica' (ANEEL), 2027-01-01, sha256:512562b9438803d9…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=projetos-de-eficiencia-energetica"
+   "en": "5L-TEP Layer 5 record of 'projetos-de-eficiencia-energetica' (ANEEL), 2027-01-02, sha256:22830a6bbcb3b5fe…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=projetos-de-eficiencia-energetica",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'projetos-de-eficiencia-energetica' (ANEEL), 2027-01-02, sha256:22830a6bbcb3b5fe…, https://lsp3cesarschool.github.io/5ltep-layer5-aneel/ficha.html?d=projetos-de-eficiencia-energetica"
   }
  }
 }
